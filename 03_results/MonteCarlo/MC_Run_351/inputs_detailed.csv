@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+351,351,Trade Tariff (%),China,Europe,0.2467716171214982
+351,351,Trade Tariff (%),China,North America,0.2973731017584189
+351,351,Trade Tariff (%),China,Malaysia,0.3394459057329623
+351,351,Trade Tariff (%),China,Vietnam,0.39183619626601107
+351,351,Trade Tariff (%),China,South Korea,0.24318050422095921
+351,351,Trade Tariff (%),China,India,0.21554678418382195
+351,351,Trade Tariff (%),China,Thailand,0.24291057885493705
+351,351,Trade Tariff (%),China,Rest of Asia,0.36133301955055824
+351,351,Trade Tariff (%),China,Rest of World,0.25241219846125423
+351,351,Trade Tariff (%),Europe,China,0.4738197574297059
+351,351,Trade Tariff (%),Europe,North America,0.3018210950651559
+351,351,Trade Tariff (%),Europe,Malaysia,0.38254252883931444
+351,351,Trade Tariff (%),Europe,Vietnam,0.002192893338110513
+351,351,Trade Tariff (%),Europe,South Korea,0.3686557679189553
+351,351,Trade Tariff (%),Europe,India,0.10431196753481992
+351,351,Trade Tariff (%),Europe,Thailand,0.25178678702802576
+351,351,Trade Tariff (%),Europe,Rest of Asia,0.4648546426983852
+351,351,Trade Tariff (%),Europe,Rest of World,0.38228252025120196
+351,351,Trade Tariff (%),North America,China,0.04379116425863705
+351,351,Trade Tariff (%),North America,Europe,0.022254249288607364
+351,351,Trade Tariff (%),North America,Malaysia,0.2902454196936621
+351,351,Trade Tariff (%),North America,Vietnam,0.28338274517492795
+351,351,Trade Tariff (%),North America,South Korea,0.07618213833942544
+351,351,Trade Tariff (%),North America,India,0.3583918153794234
+351,351,Trade Tariff (%),North America,Thailand,0.48688919145134746
+351,351,Trade Tariff (%),North America,Rest of Asia,0.481022402560016
+351,351,Trade Tariff (%),North America,Rest of World,0.3444833415336859
+351,351,Trade Tariff (%),Malaysia,China,0.39472490267790145
+351,351,Trade Tariff (%),Malaysia,Europe,0.459131797914339
+351,351,Trade Tariff (%),Malaysia,North America,0.1607766012423294
+351,351,Trade Tariff (%),Malaysia,Vietnam,0.45170586760832265
+351,351,Trade Tariff (%),Malaysia,South Korea,0.19496281111571961
+351,351,Trade Tariff (%),Malaysia,India,0.05722324493071784
+351,351,Trade Tariff (%),Malaysia,Thailand,0.07230529118149553
+351,351,Trade Tariff (%),Malaysia,Rest of Asia,0.1862825758693707
+351,351,Trade Tariff (%),Malaysia,Rest of World,0.46896109894774873
+351,351,Trade Tariff (%),Vietnam,China,0.30918536416962744
+351,351,Trade Tariff (%),Vietnam,Europe,0.20209685293848434
+351,351,Trade Tariff (%),Vietnam,North America,0.35629335703137366
+351,351,Trade Tariff (%),Vietnam,Malaysia,0.31219393603127715
+351,351,Trade Tariff (%),Vietnam,South Korea,0.24583656060576342
+351,351,Trade Tariff (%),Vietnam,India,0.434814049489488
+351,351,Trade Tariff (%),Vietnam,Thailand,0.0831444314828525
+351,351,Trade Tariff (%),Vietnam,Rest of Asia,0.27897001316436787
+351,351,Trade Tariff (%),Vietnam,Rest of World,0.1562404176862554
+351,351,Trade Tariff (%),South Korea,China,0.2569050487339132
+351,351,Trade Tariff (%),South Korea,Europe,0.3712910336866674
+351,351,Trade Tariff (%),South Korea,North America,0.006641231729532071
+351,351,Trade Tariff (%),South Korea,Malaysia,0.21002726742310496
+351,351,Trade Tariff (%),South Korea,Vietnam,0.29222015925328726
+351,351,Trade Tariff (%),South Korea,India,0.4220216870666939
+351,351,Trade Tariff (%),South Korea,Thailand,0.4561781150616464
+351,351,Trade Tariff (%),South Korea,Rest of Asia,0.4808068785162258
+351,351,Trade Tariff (%),South Korea,Rest of World,0.24756509666901816
+351,351,Trade Tariff (%),India,China,0.14991754229581417
+351,351,Trade Tariff (%),India,Europe,0.3108197667161966
+351,351,Trade Tariff (%),India,North America,0.4579552247760814
+351,351,Trade Tariff (%),India,Malaysia,0.08576000843797432
+351,351,Trade Tariff (%),India,Vietnam,0.29056826128850327
+351,351,Trade Tariff (%),India,South Korea,0.1890964212973424
+351,351,Trade Tariff (%),India,Thailand,0.06932598250019462
+351,351,Trade Tariff (%),India,Rest of Asia,0.3437805900189993
+351,351,Trade Tariff (%),India,Rest of World,0.36661959317816234
+351,351,Trade Tariff (%),Thailand,China,0.052191316235343066
+351,351,Trade Tariff (%),Thailand,Europe,0.28884905497499763
+351,351,Trade Tariff (%),Thailand,North America,0.08509621046458399
+351,351,Trade Tariff (%),Thailand,Malaysia,0.4261732227070764
+351,351,Trade Tariff (%),Thailand,Vietnam,0.2869760432334763
+351,351,Trade Tariff (%),Thailand,South Korea,0.13308088616716401
+351,351,Trade Tariff (%),Thailand,India,0.04494191101886541
+351,351,Trade Tariff (%),Thailand,Rest of Asia,0.27194109277345363
+351,351,Trade Tariff (%),Thailand,Rest of World,0.17754392653363765
+351,351,Trade Tariff (%),Rest of Asia,China,0.3103174735243915
+351,351,Trade Tariff (%),Rest of Asia,Europe,0.24832120427212473
+351,351,Trade Tariff (%),Rest of Asia,North America,0.35068564092968757
+351,351,Trade Tariff (%),Rest of Asia,Malaysia,0.3608770161686442
+351,351,Trade Tariff (%),Rest of Asia,Vietnam,0.2980042926314026
+351,351,Trade Tariff (%),Rest of Asia,South Korea,0.1894013100411489
+351,351,Trade Tariff (%),Rest of Asia,India,0.4359512676283014
+351,351,Trade Tariff (%),Rest of Asia,Thailand,0.3204201717055437
+351,351,Trade Tariff (%),Rest of Asia,Rest of World,0.23431856724957872
+351,351,Trade Tariff (%),Rest of World,China,0.49992279646494964
+351,351,Trade Tariff (%),Rest of World,Europe,0.3494099624142186
+351,351,Trade Tariff (%),Rest of World,North America,0.09923126975816221
+351,351,Trade Tariff (%),Rest of World,Malaysia,0.19190890381334086
+351,351,Trade Tariff (%),Rest of World,Vietnam,0.015897258633868705
+351,351,Trade Tariff (%),Rest of World,South Korea,0.49873655517039783
+351,351,Trade Tariff (%),Rest of World,India,0.056852180149334186
+351,351,Trade Tariff (%),Rest of World,Thailand,0.4141842011880876
+351,351,Trade Tariff (%),Rest of World,Rest of Asia,0.41599799240459545
+351,351,Max Premium (USD/W),,China,0.10741557007616652
+351,351,Max Premium (USD/W),,Europe,0.05348741066425594
+351,351,Max Premium (USD/W),,North America,0.02680331995554532
+351,351,Max Premium (USD/W),,Malaysia,0.020787508934965813
+351,351,Max Premium (USD/W),,Vietnam,0.14783193120612476
+351,351,Max Premium (USD/W),,South Korea,0.050399776699605846
+351,351,Max Premium (USD/W),,India,0.11181357724635457
+351,351,Max Premium (USD/W),,Thailand,0.10171865487332399
+351,351,Max Premium (USD/W),,Rest of Asia,0.07876428989481557
+351,351,Max Premium (USD/W),,Rest of World,0.1384856689094005
+351,351,Production Capacity Module (GW),China,,1038.4179277518112
+351,351,Production Capacity Module (GW),Europe,,24.350211933446985
+351,351,Production Capacity Module (GW),North America,,29.412643246106256
+351,351,Production Capacity Module (GW),Malaysia,,21.550967667518055
+351,351,Production Capacity Module (GW),Vietnam,,31.802427069030212
+351,351,Production Capacity Module (GW),South Korea,,5.0018317389770175
+351,351,Production Capacity Module (GW),India,,34.53680761851087
+351,351,Production Capacity Module (GW),Thailand,,22.78288456889268
+351,351,Production Capacity Module (GW),Rest of Asia,,0.0
+351,351,Production Capacity Module (GW),Rest of World,,344.8001803540772
+351,351,Utilization Rate Max,China,,0.8979398812530923
+351,351,Utilization Rate Max,Europe,,0.9030895471971246
+351,351,Utilization Rate Max,North America,,0.9340651684682543
+351,351,Utilization Rate Max,Malaysia,,0.8241273303416202
+351,351,Utilization Rate Max,Vietnam,,0.9669996633244416
+351,351,Utilization Rate Max,South Korea,,0.845593100664817
+351,351,Utilization Rate Max,India,,0.896537677748692
+351,351,Utilization Rate Max,Thailand,,0.8514680521437412
+351,351,Utilization Rate Max,Rest of Asia,,0.9391081028395264
+351,351,Utilization Rate Max,Rest of World,,0.9441426900867612
+351,351,U1,,China,0.03715230039428083
+351,351,U1,,Europe,0.5238540565139401
+351,351,U1,,North America,0.28793764913397824
+351,351,U1,,Malaysia,0.3700700774434325
+351,351,U1,,Vietnam,0.14229653939582795
+351,351,U1,,South Korea,0.33579907480458815
+351,351,U1,,India,0.39946371246770224
+351,351,U1,,Thailand,0.5217863824565317
+351,351,U1,,Rest of Asia,0.4657411608607524
+351,351,U1,,Rest of World,0.2751971407802079
+351,351,U2,,China,0.933362554617399
+351,351,U2,,Europe,0.33707291152267754
+351,351,U2,,North America,0.17361841660507354
+351,351,U2,,Malaysia,0.269119156126229
+351,351,U2,,Vietnam,0.2782098294711961
+351,351,U2,,South Korea,0.16094881391600105
+351,351,U2,,India,0.14837639219357932
+351,351,U2,,Thailand,0.1385642712145302
+351,351,U2,,Rest of Asia,0.3709327723401987
+351,351,U2,,Rest of World,0.5205231674082469
+351,351,U3,,China,0.029485144988320153
+351,351,U3,,Europe,0.13907303196338228
+351,351,U3,,North America,0.5384439342609483
+351,351,U3,,Malaysia,0.36081076643033844
+351,351,U3,,Vietnam,0.579493631132976
+351,351,U3,,South Korea,0.5032521112794108
+351,351,U3,,India,0.4521598953387184
+351,351,U3,,Thailand,0.33964934632893806
+351,351,U3,,Rest of Asia,0.1633260667990488
+351,351,U3,,Rest of World,0.20427969181154518
+351,351,Assembly Cost - Electricity,Europe,,0.005119194620558147
+351,351,Assembly Cost - Labor,Europe,,0.024042635682296597
+351,351,Assembly Cost - Depreciation,Europe,,0.007833071772282787
+351,351,Assembly Cost - Operating Margin,Europe,,0.0114814688818685
+351,351,Assembly Cost - Maintenance,Europe,,0.0033528475436139836
+351,351,Assembly Cost - RD SGA,Europe,,0.014986487754928548

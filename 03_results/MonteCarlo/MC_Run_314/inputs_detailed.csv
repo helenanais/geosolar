@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+314,314,Trade Tariff (%),China,Europe,0.1978296336069762
+314,314,Trade Tariff (%),China,North America,0.19085990745029213
+314,314,Trade Tariff (%),China,Malaysia,0.029448572395602335
+314,314,Trade Tariff (%),China,Vietnam,0.11794080132142787
+314,314,Trade Tariff (%),China,South Korea,0.2506688896149535
+314,314,Trade Tariff (%),China,India,0.019895089977912783
+314,314,Trade Tariff (%),China,Thailand,0.4669732510997508
+314,314,Trade Tariff (%),China,Rest of Asia,0.06584963458110721
+314,314,Trade Tariff (%),China,Rest of World,0.42669916139035674
+314,314,Trade Tariff (%),Europe,China,0.048287774798512595
+314,314,Trade Tariff (%),Europe,North America,0.37098660847860454
+314,314,Trade Tariff (%),Europe,Malaysia,0.16421547669276904
+314,314,Trade Tariff (%),Europe,Vietnam,0.42852302086485367
+314,314,Trade Tariff (%),Europe,South Korea,0.08140721378000465
+314,314,Trade Tariff (%),Europe,India,0.21478680440491132
+314,314,Trade Tariff (%),Europe,Thailand,0.13567236511985348
+314,314,Trade Tariff (%),Europe,Rest of Asia,0.3760645066443368
+314,314,Trade Tariff (%),Europe,Rest of World,0.01716536841198918
+314,314,Trade Tariff (%),North America,China,0.43196030545787706
+314,314,Trade Tariff (%),North America,Europe,0.14130391193603814
+314,314,Trade Tariff (%),North America,Malaysia,0.11617335516479738
+314,314,Trade Tariff (%),North America,Vietnam,0.11597876206542668
+314,314,Trade Tariff (%),North America,South Korea,0.11085893951351361
+314,314,Trade Tariff (%),North America,India,0.42379141779910456
+314,314,Trade Tariff (%),North America,Thailand,0.3151006570438234
+314,314,Trade Tariff (%),North America,Rest of Asia,0.18147614954778257
+314,314,Trade Tariff (%),North America,Rest of World,0.36892184164386366
+314,314,Trade Tariff (%),Malaysia,China,0.39103499346514603
+314,314,Trade Tariff (%),Malaysia,Europe,0.07771799215150743
+314,314,Trade Tariff (%),Malaysia,North America,0.20041109452619243
+314,314,Trade Tariff (%),Malaysia,Vietnam,0.040522882478900346
+314,314,Trade Tariff (%),Malaysia,South Korea,0.4011863957717472
+314,314,Trade Tariff (%),Malaysia,India,0.4127219392421478
+314,314,Trade Tariff (%),Malaysia,Thailand,0.2073279173825453
+314,314,Trade Tariff (%),Malaysia,Rest of Asia,0.4420793366890928
+314,314,Trade Tariff (%),Malaysia,Rest of World,0.05343655890974586
+314,314,Trade Tariff (%),Vietnam,China,0.018552365652620473
+314,314,Trade Tariff (%),Vietnam,Europe,0.3849937761692754
+314,314,Trade Tariff (%),Vietnam,North America,0.08824172425181004
+314,314,Trade Tariff (%),Vietnam,Malaysia,0.191065551555199
+314,314,Trade Tariff (%),Vietnam,South Korea,0.22307947053312505
+314,314,Trade Tariff (%),Vietnam,India,0.4260255466510013
+314,314,Trade Tariff (%),Vietnam,Thailand,0.4694855053088295
+314,314,Trade Tariff (%),Vietnam,Rest of Asia,0.4477750142024291
+314,314,Trade Tariff (%),Vietnam,Rest of World,0.3899315915512923
+314,314,Trade Tariff (%),South Korea,China,0.3647291121889296
+314,314,Trade Tariff (%),South Korea,Europe,0.2880661632342827
+314,314,Trade Tariff (%),South Korea,North America,0.458216675440818
+314,314,Trade Tariff (%),South Korea,Malaysia,0.32214327849730817
+314,314,Trade Tariff (%),South Korea,Vietnam,0.3010764551168413
+314,314,Trade Tariff (%),South Korea,India,0.01189952635357977
+314,314,Trade Tariff (%),South Korea,Thailand,0.4367818017411667
+314,314,Trade Tariff (%),South Korea,Rest of Asia,0.3683798482351174
+314,314,Trade Tariff (%),South Korea,Rest of World,0.41664879011802447
+314,314,Trade Tariff (%),India,China,0.3785995842109314
+314,314,Trade Tariff (%),India,Europe,0.28384435606726255
+314,314,Trade Tariff (%),India,North America,0.26989043482248987
+314,314,Trade Tariff (%),India,Malaysia,0.2653699991920115
+314,314,Trade Tariff (%),India,Vietnam,0.0953611032480512
+314,314,Trade Tariff (%),India,South Korea,0.07743422521042986
+314,314,Trade Tariff (%),India,Thailand,0.20058871963505365
+314,314,Trade Tariff (%),India,Rest of Asia,0.2496554595012207
+314,314,Trade Tariff (%),India,Rest of World,0.36874264880733626
+314,314,Trade Tariff (%),Thailand,China,0.07620747726725852
+314,314,Trade Tariff (%),Thailand,Europe,0.014967369053922652
+314,314,Trade Tariff (%),Thailand,North America,0.049143716017784556
+314,314,Trade Tariff (%),Thailand,Malaysia,0.15272726288421984
+314,314,Trade Tariff (%),Thailand,Vietnam,0.14659416389504726
+314,314,Trade Tariff (%),Thailand,South Korea,0.4876148205511661
+314,314,Trade Tariff (%),Thailand,India,0.22362933353646003
+314,314,Trade Tariff (%),Thailand,Rest of Asia,0.3186687610392558
+314,314,Trade Tariff (%),Thailand,Rest of World,0.3570863344691306
+314,314,Trade Tariff (%),Rest of Asia,China,0.18581743713718119
+314,314,Trade Tariff (%),Rest of Asia,Europe,0.3169239034918173
+314,314,Trade Tariff (%),Rest of Asia,North America,0.3874400419466716
+314,314,Trade Tariff (%),Rest of Asia,Malaysia,0.29381634109712756
+314,314,Trade Tariff (%),Rest of Asia,Vietnam,0.15044336484363513
+314,314,Trade Tariff (%),Rest of Asia,South Korea,0.10293143166304097
+314,314,Trade Tariff (%),Rest of Asia,India,0.4583786758148527
+314,314,Trade Tariff (%),Rest of Asia,Thailand,0.1907468132003594
+314,314,Trade Tariff (%),Rest of Asia,Rest of World,0.2891563281393352
+314,314,Trade Tariff (%),Rest of World,China,0.34885224266653664
+314,314,Trade Tariff (%),Rest of World,Europe,0.41003566431983923
+314,314,Trade Tariff (%),Rest of World,North America,0.33275062640882425
+314,314,Trade Tariff (%),Rest of World,Malaysia,0.16894985836206516
+314,314,Trade Tariff (%),Rest of World,Vietnam,0.23472996232403098
+314,314,Trade Tariff (%),Rest of World,South Korea,0.284310931743206
+314,314,Trade Tariff (%),Rest of World,India,0.49471412696466466
+314,314,Trade Tariff (%),Rest of World,Thailand,0.3072985286780152
+314,314,Trade Tariff (%),Rest of World,Rest of Asia,0.09687570981192128
+314,314,Max Premium (USD/W),,China,0.06658361575563682
+314,314,Max Premium (USD/W),,Europe,0.09233358903205138
+314,314,Max Premium (USD/W),,North America,0.1469701415431169
+314,314,Max Premium (USD/W),,Malaysia,0.0861261870687687
+314,314,Max Premium (USD/W),,Vietnam,0.043956956657465095
+314,314,Max Premium (USD/W),,South Korea,0.09983651466995196
+314,314,Max Premium (USD/W),,India,0.14066886250934468
+314,314,Max Premium (USD/W),,Thailand,0.1486043661471418
+314,314,Max Premium (USD/W),,Rest of Asia,0.0417063709957792
+314,314,Max Premium (USD/W),,Rest of World,0.13226340111847898
+314,314,Production Capacity Module (GW),China,,925.6104486043325
+314,314,Production Capacity Module (GW),Europe,,20.174146962124773
+314,314,Production Capacity Module (GW),North America,,27.223115102810596
+314,314,Production Capacity Module (GW),Malaysia,,18.16519039004748
+314,314,Production Capacity Module (GW),Vietnam,,29.011810836559537
+314,314,Production Capacity Module (GW),South Korea,,4.995953247206425
+314,314,Production Capacity Module (GW),India,,35.82885476686924
+314,314,Production Capacity Module (GW),Thailand,,30.15851389835205
+314,314,Production Capacity Module (GW),Rest of Asia,,0.0
+314,314,Production Capacity Module (GW),Rest of World,,396.9026637429171
+314,314,Utilization Rate Max,China,,0.8353832544270157
+314,314,Utilization Rate Max,Europe,,0.8243791372921375
+314,314,Utilization Rate Max,North America,,0.99226127647936
+314,314,Utilization Rate Max,Malaysia,,0.9646289412594308
+314,314,Utilization Rate Max,Vietnam,,0.9445988498125437
+314,314,Utilization Rate Max,South Korea,,0.9338082794715664
+314,314,Utilization Rate Max,India,,0.9516262536394772
+314,314,Utilization Rate Max,Thailand,,0.8493989088472744
+314,314,Utilization Rate Max,Rest of Asia,,0.8146683075845533
+314,314,Utilization Rate Max,Rest of World,,0.9569832648797811
+314,314,U1,,China,0.5178721351066096
+314,314,U1,,Europe,0.6036876888931607
+314,314,U1,,North America,0.36444883179505
+314,314,U1,,Malaysia,0.15261969967671365
+314,314,U1,,Vietnam,0.48468308079294636
+314,314,U1,,South Korea,0.48519463463114354
+314,314,U1,,India,0.3637925818385915
+314,314,U1,,Thailand,0.4558502689483895
+314,314,U1,,Rest of Asia,0.4968912171879257
+314,314,U1,,Rest of World,0.4897342388297785
+314,314,U2,,China,0.33242255374091595
+314,314,U2,,Europe,0.273284323744822
+314,314,U2,,North America,0.3271047963497079
+314,314,U2,,Malaysia,0.3642119446558796
+314,314,U2,,Vietnam,0.281012210469204
+314,314,U2,,South Korea,0.44492623822990535
+314,314,U2,,India,0.13035379360706878
+314,314,U2,,Thailand,0.04008855150653035
+314,314,U2,,Rest of Asia,0.17064932439251393
+314,314,U2,,Rest of World,0.05551802801274396
+314,314,U3,,China,0.1497053111524744
+314,314,U3,,Europe,0.12302798736201741
+314,314,U3,,North America,0.3084463718552421
+314,314,U3,,Malaysia,0.4831683556674067
+314,314,U3,,Vietnam,0.23430470873784962
+314,314,U3,,South Korea,0.06987912713895121
+314,314,U3,,India,0.5058536245543397
+314,314,U3,,Thailand,0.5040611795450801
+314,314,U3,,Rest of Asia,0.33245945841956037
+314,314,U3,,Rest of World,0.4547477331574774
+314,314,Assembly Cost - Electricity,Europe,,0.006601381069407805
+314,314,Assembly Cost - Labor,Europe,,0.02664465631771153
+314,314,Assembly Cost - Depreciation,Europe,,0.006970646952485893
+314,314,Assembly Cost - Operating Margin,Europe,,0.010603820124327807
+314,314,Assembly Cost - Maintenance,Europe,,0.002333253664624031
+314,314,Assembly Cost - RD SGA,Europe,,0.01924656339409173

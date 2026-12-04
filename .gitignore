@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# model runs (published results are in 03_results/)
+02_model/output/
+
+# figure and table output
+04_figures/output/

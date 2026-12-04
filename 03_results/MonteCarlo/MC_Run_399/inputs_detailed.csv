@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+399,399,Trade Tariff (%),China,Europe,0.24297472493421146
+399,399,Trade Tariff (%),China,North America,0.3193464834806379
+399,399,Trade Tariff (%),China,Malaysia,0.2636405055326007
+399,399,Trade Tariff (%),China,Vietnam,0.40850912696501074
+399,399,Trade Tariff (%),China,South Korea,0.36426798546346584
+399,399,Trade Tariff (%),China,India,0.2704539814411526
+399,399,Trade Tariff (%),China,Thailand,0.41720867680317514
+399,399,Trade Tariff (%),China,Rest of Asia,0.3610668170066674
+399,399,Trade Tariff (%),China,Rest of World,0.4040386337444691
+399,399,Trade Tariff (%),Europe,China,0.4347826615492618
+399,399,Trade Tariff (%),Europe,North America,0.45386940277546317
+399,399,Trade Tariff (%),Europe,Malaysia,0.2214818205718257
+399,399,Trade Tariff (%),Europe,Vietnam,0.4363914756657451
+399,399,Trade Tariff (%),Europe,South Korea,0.27877046702208136
+399,399,Trade Tariff (%),Europe,India,0.34839202059119456
+399,399,Trade Tariff (%),Europe,Thailand,0.24637815066499025
+399,399,Trade Tariff (%),Europe,Rest of Asia,0.10905314871090577
+399,399,Trade Tariff (%),Europe,Rest of World,0.42657441123208195
+399,399,Trade Tariff (%),North America,China,0.2509138861055532
+399,399,Trade Tariff (%),North America,Europe,0.2720264153506893
+399,399,Trade Tariff (%),North America,Malaysia,0.19332695716051945
+399,399,Trade Tariff (%),North America,Vietnam,0.37331858006840957
+399,399,Trade Tariff (%),North America,South Korea,0.46034487456899476
+399,399,Trade Tariff (%),North America,India,0.20827427185072744
+399,399,Trade Tariff (%),North America,Thailand,0.44555992987736587
+399,399,Trade Tariff (%),North America,Rest of Asia,0.4746927444823967
+399,399,Trade Tariff (%),North America,Rest of World,0.22607931724494978
+399,399,Trade Tariff (%),Malaysia,China,0.014676250471403751
+399,399,Trade Tariff (%),Malaysia,Europe,0.4709703834856774
+399,399,Trade Tariff (%),Malaysia,North America,0.3090266682766962
+399,399,Trade Tariff (%),Malaysia,Vietnam,0.2564164653634912
+399,399,Trade Tariff (%),Malaysia,South Korea,0.31753885656429004
+399,399,Trade Tariff (%),Malaysia,India,0.45225739371166224
+399,399,Trade Tariff (%),Malaysia,Thailand,0.37703207572566594
+399,399,Trade Tariff (%),Malaysia,Rest of Asia,0.3381256614791775
+399,399,Trade Tariff (%),Malaysia,Rest of World,0.14681245896140843
+399,399,Trade Tariff (%),Vietnam,China,0.3219951487899993
+399,399,Trade Tariff (%),Vietnam,Europe,0.0032129467946307444
+399,399,Trade Tariff (%),Vietnam,North America,0.02823391975893036
+399,399,Trade Tariff (%),Vietnam,Malaysia,0.4383189070672435
+399,399,Trade Tariff (%),Vietnam,South Korea,0.08152744923141736
+399,399,Trade Tariff (%),Vietnam,India,0.4801589569648272
+399,399,Trade Tariff (%),Vietnam,Thailand,0.49864971668915614
+399,399,Trade Tariff (%),Vietnam,Rest of Asia,0.034946319670434545
+399,399,Trade Tariff (%),Vietnam,Rest of World,0.22357420386345533
+399,399,Trade Tariff (%),South Korea,China,0.11860398187873017
+399,399,Trade Tariff (%),South Korea,Europe,0.4747934742318276
+399,399,Trade Tariff (%),South Korea,North America,0.11947476028207937
+399,399,Trade Tariff (%),South Korea,Malaysia,0.22482400948914033
+399,399,Trade Tariff (%),South Korea,Vietnam,0.35945639482263486
+399,399,Trade Tariff (%),South Korea,India,0.1144478736473234
+399,399,Trade Tariff (%),South Korea,Thailand,0.16476265127496248
+399,399,Trade Tariff (%),South Korea,Rest of Asia,0.3946325760894783
+399,399,Trade Tariff (%),South Korea,Rest of World,0.3980448008211092
+399,399,Trade Tariff (%),India,China,0.392484218536574
+399,399,Trade Tariff (%),India,Europe,0.4220824166327404
+399,399,Trade Tariff (%),India,North America,0.018383954193931573
+399,399,Trade Tariff (%),India,Malaysia,0.2167463956681172
+399,399,Trade Tariff (%),India,Vietnam,0.4922248655794583
+399,399,Trade Tariff (%),India,South Korea,0.33111118041969706
+399,399,Trade Tariff (%),India,Thailand,0.2663987882956908
+399,399,Trade Tariff (%),India,Rest of Asia,0.10145177640312031
+399,399,Trade Tariff (%),India,Rest of World,0.3080261757018012
+399,399,Trade Tariff (%),Thailand,China,0.36974809339871834
+399,399,Trade Tariff (%),Thailand,Europe,0.1565874583833105
+399,399,Trade Tariff (%),Thailand,North America,0.2093338916073793
+399,399,Trade Tariff (%),Thailand,Malaysia,0.4545535756117154
+399,399,Trade Tariff (%),Thailand,Vietnam,0.3887820631037678
+399,399,Trade Tariff (%),Thailand,South Korea,0.3689717505034419
+399,399,Trade Tariff (%),Thailand,India,0.015515527574633314
+399,399,Trade Tariff (%),Thailand,Rest of Asia,0.07400439056657493
+399,399,Trade Tariff (%),Thailand,Rest of World,0.20923756212278405
+399,399,Trade Tariff (%),Rest of Asia,China,0.16827546881215538
+399,399,Trade Tariff (%),Rest of Asia,Europe,0.19451963326929683
+399,399,Trade Tariff (%),Rest of Asia,North America,0.4860646958701506
+399,399,Trade Tariff (%),Rest of Asia,Malaysia,0.15407612597688647
+399,399,Trade Tariff (%),Rest of Asia,Vietnam,0.13992705961103108
+399,399,Trade Tariff (%),Rest of Asia,South Korea,0.4720102501740735
+399,399,Trade Tariff (%),Rest of Asia,India,0.30384864295796815
+399,399,Trade Tariff (%),Rest of Asia,Thailand,0.12874348381128908
+399,399,Trade Tariff (%),Rest of Asia,Rest of World,0.4322843826683274
+399,399,Trade Tariff (%),Rest of World,China,0.32777862293811705
+399,399,Trade Tariff (%),Rest of World,Europe,0.03990710404529191
+399,399,Trade Tariff (%),Rest of World,North America,0.010831838019413176
+399,399,Trade Tariff (%),Rest of World,Malaysia,0.005291031501267474
+399,399,Trade Tariff (%),Rest of World,Vietnam,0.43820765455209
+399,399,Trade Tariff (%),Rest of World,South Korea,0.26723199956928123
+399,399,Trade Tariff (%),Rest of World,India,0.47170872661499325
+399,399,Trade Tariff (%),Rest of World,Thailand,0.38861344878287124
+399,399,Trade Tariff (%),Rest of World,Rest of Asia,0.05291576982419249
+399,399,Max Premium (USD/W),,China,0.11910741778421582
+399,399,Max Premium (USD/W),,Europe,0.06861481433601806
+399,399,Max Premium (USD/W),,North America,0.1354970337304432
+399,399,Max Premium (USD/W),,Malaysia,0.04888726786022703
+399,399,Max Premium (USD/W),,Vietnam,0.08743006788951184
+399,399,Max Premium (USD/W),,South Korea,0.057463679201258264
+399,399,Max Premium (USD/W),,India,0.12364786010013339
+399,399,Max Premium (USD/W),,Thailand,0.03646827544730741
+399,399,Max Premium (USD/W),,Rest of Asia,0.14795381285887646
+399,399,Max Premium (USD/W),,Rest of World,0.14319589459367138
+399,399,Production Capacity Module (GW),China,,1092.6277994947982
+399,399,Production Capacity Module (GW),Europe,,28.454886022153985
+399,399,Production Capacity Module (GW),North America,,22.84793814698873
+399,399,Production Capacity Module (GW),Malaysia,,18.921389048111074
+399,399,Production Capacity Module (GW),Vietnam,,34.003177452329865
+399,399,Production Capacity Module (GW),South Korea,,4.917862323291662
+399,399,Production Capacity Module (GW),India,,39.41555407948105
+399,399,Production Capacity Module (GW),Thailand,,24.2540375602916
+399,399,Production Capacity Module (GW),Rest of Asia,,0.0
+399,399,Production Capacity Module (GW),Rest of World,,389.06602495396714
+399,399,Utilization Rate Max,China,,0.9964094802570893
+399,399,Utilization Rate Max,Europe,,0.9318560794667702
+399,399,Utilization Rate Max,North America,,0.939056490180065
+399,399,Utilization Rate Max,Malaysia,,0.8356535340907818
+399,399,Utilization Rate Max,Vietnam,,0.8344638725713218
+399,399,Utilization Rate Max,South Korea,,0.9996580519022337
+399,399,Utilization Rate Max,India,,0.9107621772981926
+399,399,Utilization Rate Max,Thailand,,0.9164875019567188
+399,399,Utilization Rate Max,Rest of Asia,,0.9463337157043743
+399,399,Utilization Rate Max,Rest of World,,0.8421840184985391
+399,399,U1,,China,0.3340248179156833
+399,399,U1,,Europe,0.3812536775271427
+399,399,U1,,North America,0.4549460366241403
+399,399,U1,,Malaysia,0.060602475725683336
+399,399,U1,,Vietnam,0.13422502031898728
+399,399,U1,,South Korea,0.3496864739152965
+399,399,U1,,India,0.6011545569249168
+399,399,U1,,Thailand,0.4955446076647868
+399,399,U1,,Rest of Asia,0.539846099989663
+399,399,U1,,Rest of World,0.21344289854646067
+399,399,U2,,China,0.6001059401527087
+399,399,U2,,Europe,0.12884555565386768
+399,399,U2,,North America,0.21111408572306906
+399,399,U2,,Malaysia,0.5680415731730117
+399,399,U2,,Vietnam,0.4279717488469659
+399,399,U2,,South Korea,0.18336483763627173
+399,399,U2,,India,0.2384401347108145
+399,399,U2,,Thailand,0.2929458493820032
+399,399,U2,,Rest of Asia,0.3190723638254466
+399,399,U2,,Rest of World,0.3597843514993121
+399,399,U3,,China,0.06586924193160805
+399,399,U3,,Europe,0.48990076681898964
+399,399,U3,,North America,0.3339398776527907
+399,399,U3,,Malaysia,0.371355951101305
+399,399,U3,,Vietnam,0.43780323083404676
+399,399,U3,,South Korea,0.46694868844843185
+399,399,U3,,India,0.16040530836426875
+399,399,U3,,Thailand,0.21150954295321
+399,399,U3,,Rest of Asia,0.1410815361848903
+399,399,U3,,Rest of World,0.42677274995422737
+399,399,Assembly Cost - Electricity,Europe,,0.005092486516109973
+399,399,Assembly Cost - Labor,Europe,,0.02955030427871909
+399,399,Assembly Cost - Depreciation,Europe,,0.007919673904424765
+399,399,Assembly Cost - Operating Margin,Europe,,0.01345535592186549
+399,399,Assembly Cost - Maintenance,Europe,,0.0030736857396988664
+399,399,Assembly Cost - RD SGA,Europe,,0.016269901429447793

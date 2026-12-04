@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+319,319,Trade Tariff (%),China,Europe,0.08891387107949589
+319,319,Trade Tariff (%),China,North America,0.04706261754934482
+319,319,Trade Tariff (%),China,Malaysia,0.004669459414827493
+319,319,Trade Tariff (%),China,Vietnam,0.41424355345021197
+319,319,Trade Tariff (%),China,South Korea,0.2596220439926388
+319,319,Trade Tariff (%),China,India,0.036773893107074795
+319,319,Trade Tariff (%),China,Thailand,0.17763676085335572
+319,319,Trade Tariff (%),China,Rest of Asia,0.063709463710378
+319,319,Trade Tariff (%),China,Rest of World,0.21507364302433396
+319,319,Trade Tariff (%),Europe,China,0.025036252976206708
+319,319,Trade Tariff (%),Europe,North America,0.42500250187472915
+319,319,Trade Tariff (%),Europe,Malaysia,0.4141630187457853
+319,319,Trade Tariff (%),Europe,Vietnam,0.41229783330147884
+319,319,Trade Tariff (%),Europe,South Korea,0.10832397799736443
+319,319,Trade Tariff (%),Europe,India,0.03063238702644605
+319,319,Trade Tariff (%),Europe,Thailand,0.2363650777101972
+319,319,Trade Tariff (%),Europe,Rest of Asia,0.28009673817949493
+319,319,Trade Tariff (%),Europe,Rest of World,0.041702305342753154
+319,319,Trade Tariff (%),North America,China,0.08660940113423832
+319,319,Trade Tariff (%),North America,Europe,0.019124525754768917
+319,319,Trade Tariff (%),North America,Malaysia,0.05572103758188979
+319,319,Trade Tariff (%),North America,Vietnam,0.05921171129940844
+319,319,Trade Tariff (%),North America,South Korea,0.36680711903567664
+319,319,Trade Tariff (%),North America,India,0.07770894499609282
+319,319,Trade Tariff (%),North America,Thailand,0.1898493521644961
+319,319,Trade Tariff (%),North America,Rest of Asia,0.11509983395240159
+319,319,Trade Tariff (%),North America,Rest of World,0.4598270684740268
+319,319,Trade Tariff (%),Malaysia,China,0.22942382543690376
+319,319,Trade Tariff (%),Malaysia,Europe,0.14635829700450104
+319,319,Trade Tariff (%),Malaysia,North America,0.37280979968296085
+319,319,Trade Tariff (%),Malaysia,Vietnam,0.2982764975624737
+319,319,Trade Tariff (%),Malaysia,South Korea,0.2751037595591248
+319,319,Trade Tariff (%),Malaysia,India,0.39330855389246583
+319,319,Trade Tariff (%),Malaysia,Thailand,0.15173845806395714
+319,319,Trade Tariff (%),Malaysia,Rest of Asia,0.19441711666283845
+319,319,Trade Tariff (%),Malaysia,Rest of World,0.20837587816906
+319,319,Trade Tariff (%),Vietnam,China,0.20754184982081897
+319,319,Trade Tariff (%),Vietnam,Europe,0.3507836404757125
+319,319,Trade Tariff (%),Vietnam,North America,0.3072720664714704
+319,319,Trade Tariff (%),Vietnam,Malaysia,0.4458965651834354
+319,319,Trade Tariff (%),Vietnam,South Korea,0.029881883600021475
+319,319,Trade Tariff (%),Vietnam,India,0.33433926468654257
+319,319,Trade Tariff (%),Vietnam,Thailand,0.18187937104810376
+319,319,Trade Tariff (%),Vietnam,Rest of Asia,0.21753068411949816
+319,319,Trade Tariff (%),Vietnam,Rest of World,0.09093597876807807
+319,319,Trade Tariff (%),South Korea,China,0.13998698141940102
+319,319,Trade Tariff (%),South Korea,Europe,0.39506439023886564
+319,319,Trade Tariff (%),South Korea,North America,0.12275973144737184
+319,319,Trade Tariff (%),South Korea,Malaysia,0.03525877193386867
+319,319,Trade Tariff (%),South Korea,Vietnam,0.46524145570551323
+319,319,Trade Tariff (%),South Korea,India,0.27680814379974
+319,319,Trade Tariff (%),South Korea,Thailand,0.2325470386728451
+319,319,Trade Tariff (%),South Korea,Rest of Asia,0.3182149436176256
+319,319,Trade Tariff (%),South Korea,Rest of World,0.01570813556529027
+319,319,Trade Tariff (%),India,China,0.024433467905946027
+319,319,Trade Tariff (%),India,Europe,0.08310919174570147
+319,319,Trade Tariff (%),India,North America,0.003905191628697735
+319,319,Trade Tariff (%),India,Malaysia,0.1292457811546046
+319,319,Trade Tariff (%),India,Vietnam,0.1479880900590415
+319,319,Trade Tariff (%),India,South Korea,0.38214193447495126
+319,319,Trade Tariff (%),India,Thailand,0.04395625398603287
+319,319,Trade Tariff (%),India,Rest of Asia,0.4019031306480942
+319,319,Trade Tariff (%),India,Rest of World,0.22704960180000522
+319,319,Trade Tariff (%),Thailand,China,0.33394749388240313
+319,319,Trade Tariff (%),Thailand,Europe,0.4645769095574613
+319,319,Trade Tariff (%),Thailand,North America,0.11357586445375117
+319,319,Trade Tariff (%),Thailand,Malaysia,0.10217194288731224
+319,319,Trade Tariff (%),Thailand,Vietnam,0.3890461687843697
+319,319,Trade Tariff (%),Thailand,South Korea,0.24895893413754056
+319,319,Trade Tariff (%),Thailand,India,0.03125306182785226
+319,319,Trade Tariff (%),Thailand,Rest of Asia,0.2003170113469817
+319,319,Trade Tariff (%),Thailand,Rest of World,0.10614606827107786
+319,319,Trade Tariff (%),Rest of Asia,China,0.17963060988530266
+319,319,Trade Tariff (%),Rest of Asia,Europe,0.2477714188431424
+319,319,Trade Tariff (%),Rest of Asia,North America,0.3940903265540603
+319,319,Trade Tariff (%),Rest of Asia,Malaysia,0.48010148223631094
+319,319,Trade Tariff (%),Rest of Asia,Vietnam,0.3603396470983359
+319,319,Trade Tariff (%),Rest of Asia,South Korea,0.37039036689312427
+319,319,Trade Tariff (%),Rest of Asia,India,0.018596938239984095
+319,319,Trade Tariff (%),Rest of Asia,Thailand,0.16974955422393134
+319,319,Trade Tariff (%),Rest of Asia,Rest of World,0.3678613029531573
+319,319,Trade Tariff (%),Rest of World,China,0.33429861489651824
+319,319,Trade Tariff (%),Rest of World,Europe,0.20549378075187064
+319,319,Trade Tariff (%),Rest of World,North America,0.4593266932270708
+319,319,Trade Tariff (%),Rest of World,Malaysia,0.16414930479097428
+319,319,Trade Tariff (%),Rest of World,Vietnam,0.3584428210251792
+319,319,Trade Tariff (%),Rest of World,South Korea,0.421725899035772
+319,319,Trade Tariff (%),Rest of World,India,0.08348241816961666
+319,319,Trade Tariff (%),Rest of World,Thailand,0.25497710934778506
+319,319,Trade Tariff (%),Rest of World,Rest of Asia,0.48144677013365733
+319,319,Max Premium (USD/W),,China,0.07800280682027982
+319,319,Max Premium (USD/W),,Europe,0.07420356409207302
+319,319,Max Premium (USD/W),,North America,0.07193609650198395
+319,319,Max Premium (USD/W),,Malaysia,0.034157285694952466
+319,319,Max Premium (USD/W),,Vietnam,0.09639587621587914
+319,319,Max Premium (USD/W),,South Korea,0.05452427606786045
+319,319,Max Premium (USD/W),,India,0.09589017012772985
+319,319,Max Premium (USD/W),,Thailand,0.11289301052386497
+319,319,Max Premium (USD/W),,Rest of Asia,0.1417981523388567
+319,319,Max Premium (USD/W),,Rest of World,0.10561041406666617
+319,319,Production Capacity Module (GW),China,,1052.6581560861289
+319,319,Production Capacity Module (GW),Europe,,27.147901440859645
+319,319,Production Capacity Module (GW),North America,,28.298174454488894
+319,319,Production Capacity Module (GW),Malaysia,,16.759101626662577
+319,319,Production Capacity Module (GW),Vietnam,,32.6803419729197
+319,319,Production Capacity Module (GW),South Korea,,6.019587881607458
+319,319,Production Capacity Module (GW),India,,39.77341200405774
+319,319,Production Capacity Module (GW),Thailand,,25.41864205426838
+319,319,Production Capacity Module (GW),Rest of Asia,,0.0
+319,319,Production Capacity Module (GW),Rest of World,,304.2030928788234
+319,319,Utilization Rate Max,China,,0.8691924647214193
+319,319,Utilization Rate Max,Europe,,0.9670191967834388
+319,319,Utilization Rate Max,North America,,0.84926429257232
+319,319,Utilization Rate Max,Malaysia,,0.9363586471068331
+319,319,Utilization Rate Max,Vietnam,,0.8635098579033698
+319,319,Utilization Rate Max,South Korea,,0.8403401891372473
+319,319,Utilization Rate Max,India,,0.8327420694944784
+319,319,Utilization Rate Max,Thailand,,0.8452398152698526
+319,319,Utilization Rate Max,Rest of Asia,,0.8638741694317114
+319,319,Utilization Rate Max,Rest of World,,0.9927744548347557
+319,319,U1,,China,0.48519463463114354
+319,319,U1,,Europe,0.3637925818385915
+319,319,U1,,North America,0.4558502689483895
+319,319,U1,,Malaysia,0.4968912171879257
+319,319,U1,,Vietnam,0.4897342388297785
+319,319,U1,,South Korea,0.09542991899246367
+319,319,U1,,India,0.3958910686339629
+319,319,U1,,Thailand,0.27705431112624945
+319,319,U1,,Rest of Asia,0.30765230913877867
+319,319,U1,,Rest of World,0.414494391732512
+319,319,U2,,China,0.44492623822990535
+319,319,U2,,Europe,0.13035379360706878
+319,319,U2,,North America,0.04008855150653035
+319,319,U2,,Malaysia,0.17064932439251393
+319,319,U2,,Vietnam,0.05551802801274396
+319,319,U2,,South Korea,0.8131937171950734
+319,319,U2,,India,0.4186416601257255
+319,319,U2,,Thailand,0.4549982985149069
+319,319,U2,,Rest of Asia,0.49743233714395396
+319,319,U2,,Rest of World,0.43647573724840916
+319,319,U3,,China,0.06987912713895121
+319,319,U3,,Europe,0.5058536245543397
+319,319,U3,,North America,0.5040611795450801
+319,319,U3,,Malaysia,0.33245945841956037
+319,319,U3,,Vietnam,0.4547477331574774
+319,319,U3,,South Korea,0.09137636381246297
+319,319,U3,,India,0.18546727124031165
+319,319,U3,,Thailand,0.2679473903588437
+319,319,U3,,Rest of Asia,0.19491535371726734
+319,319,U3,,Rest of World,0.1490298710190788
+319,319,Assembly Cost - Electricity,Europe,,0.006554126182281426
+319,319,Assembly Cost - Labor,Europe,,0.028102572381347255
+319,319,Assembly Cost - Depreciation,Europe,,0.007198382847311106
+319,319,Assembly Cost - Operating Margin,Europe,,0.01059048175668369
+319,319,Assembly Cost - Maintenance,Europe,,0.0027760818703503145
+319,319,Assembly Cost - RD SGA,Europe,,0.018446149223467014

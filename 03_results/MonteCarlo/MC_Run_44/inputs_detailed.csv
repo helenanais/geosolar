@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+44,44,Trade Tariff (%),China,Europe,0.37153345525510756
+44,44,Trade Tariff (%),China,North America,0.03937453666088797
+44,44,Trade Tariff (%),China,Malaysia,0.2438226290083398
+44,44,Trade Tariff (%),China,Vietnam,0.2171943224364899
+44,44,Trade Tariff (%),China,South Korea,0.12302897283645814
+44,44,Trade Tariff (%),China,India,0.43082035913658534
+44,44,Trade Tariff (%),China,Thailand,0.010011279558992559
+44,44,Trade Tariff (%),China,Rest of Asia,0.225413354915725
+44,44,Trade Tariff (%),China,Rest of World,0.02371143717262908
+44,44,Trade Tariff (%),Europe,China,0.24886374808892475
+44,44,Trade Tariff (%),Europe,North America,0.42938700206400227
+44,44,Trade Tariff (%),Europe,Malaysia,0.1674078282075923
+44,44,Trade Tariff (%),Europe,Vietnam,0.4507950155752183
+44,44,Trade Tariff (%),Europe,South Korea,0.0614437769851397
+44,44,Trade Tariff (%),Europe,India,0.07871687346663159
+44,44,Trade Tariff (%),Europe,Thailand,0.3936926458183964
+44,44,Trade Tariff (%),Europe,Rest of Asia,0.3324695289145473
+44,44,Trade Tariff (%),Europe,Rest of World,0.3601020861992202
+44,44,Trade Tariff (%),North America,China,0.26962766168911945
+44,44,Trade Tariff (%),North America,Europe,0.23597372712743325
+44,44,Trade Tariff (%),North America,Malaysia,0.45034375186513415
+44,44,Trade Tariff (%),North America,Vietnam,0.18725625538292978
+44,44,Trade Tariff (%),North America,South Korea,0.2638932224548859
+44,44,Trade Tariff (%),North America,India,0.3472467122324976
+44,44,Trade Tariff (%),North America,Thailand,0.2127841313857285
+44,44,Trade Tariff (%),North America,Rest of Asia,0.31928833971925885
+44,44,Trade Tariff (%),North America,Rest of World,0.2971623423041532
+44,44,Trade Tariff (%),Malaysia,China,0.22714048951140364
+44,44,Trade Tariff (%),Malaysia,Europe,0.4578882083483644
+44,44,Trade Tariff (%),Malaysia,North America,0.3720337014687108
+44,44,Trade Tariff (%),Malaysia,Vietnam,0.4647429009200029
+44,44,Trade Tariff (%),Malaysia,South Korea,0.4455889946281966
+44,44,Trade Tariff (%),Malaysia,India,0.16016660309531927
+44,44,Trade Tariff (%),Malaysia,Thailand,0.34501317429004646
+44,44,Trade Tariff (%),Malaysia,Rest of Asia,0.029434039178861282
+44,44,Trade Tariff (%),Malaysia,Rest of World,0.10089193171672028
+44,44,Trade Tariff (%),Vietnam,China,0.36153088332724176
+44,44,Trade Tariff (%),Vietnam,Europe,0.3760049618368477
+44,44,Trade Tariff (%),Vietnam,North America,0.14769056372060502
+44,44,Trade Tariff (%),Vietnam,Malaysia,0.4792234602403025
+44,44,Trade Tariff (%),Vietnam,South Korea,0.0021816367634835965
+44,44,Trade Tariff (%),Vietnam,India,0.17487107011701747
+44,44,Trade Tariff (%),Vietnam,Thailand,0.09874118499265344
+44,44,Trade Tariff (%),Vietnam,Rest of Asia,0.21879425561075105
+44,44,Trade Tariff (%),Vietnam,Rest of World,0.4648078338368609
+44,44,Trade Tariff (%),South Korea,China,0.14012274057624952
+44,44,Trade Tariff (%),South Korea,Europe,0.21394194961044477
+44,44,Trade Tariff (%),South Korea,North America,0.23258248088191935
+44,44,Trade Tariff (%),South Korea,Malaysia,0.42756190730221727
+44,44,Trade Tariff (%),South Korea,Vietnam,0.49219342097081
+44,44,Trade Tariff (%),South Korea,India,0.23886378248635237
+44,44,Trade Tariff (%),South Korea,Thailand,0.2683521816846335
+44,44,Trade Tariff (%),South Korea,Rest of Asia,0.3911022911785415
+44,44,Trade Tariff (%),South Korea,Rest of World,0.4074126334065985
+44,44,Trade Tariff (%),India,China,0.0728275674354878
+44,44,Trade Tariff (%),India,Europe,0.1716148312519521
+44,44,Trade Tariff (%),India,North America,0.3478099515300049
+44,44,Trade Tariff (%),India,Malaysia,0.09410968950950244
+44,44,Trade Tariff (%),India,Vietnam,0.22771234578371086
+44,44,Trade Tariff (%),India,South Korea,0.4852115395758506
+44,44,Trade Tariff (%),India,Thailand,0.4971728947454911
+44,44,Trade Tariff (%),India,Rest of Asia,0.375254189316569
+44,44,Trade Tariff (%),India,Rest of World,0.2561444468957693
+44,44,Trade Tariff (%),Thailand,China,0.25738616917013263
+44,44,Trade Tariff (%),Thailand,Europe,0.03458606630907357
+44,44,Trade Tariff (%),Thailand,North America,0.48559118215634706
+44,44,Trade Tariff (%),Thailand,Malaysia,0.47741020379850097
+44,44,Trade Tariff (%),Thailand,Vietnam,0.3900081529815363
+44,44,Trade Tariff (%),Thailand,South Korea,0.42424731727022447
+44,44,Trade Tariff (%),Thailand,India,0.19968285200562097
+44,44,Trade Tariff (%),Thailand,Rest of Asia,0.3984619284638798
+44,44,Trade Tariff (%),Thailand,Rest of World,0.008835356971111596
+44,44,Trade Tariff (%),Rest of Asia,China,0.08372187755827992
+44,44,Trade Tariff (%),Rest of Asia,Europe,0.10028626510328437
+44,44,Trade Tariff (%),Rest of Asia,North America,0.1203792404091989
+44,44,Trade Tariff (%),Rest of Asia,Malaysia,0.03853499247691855
+44,44,Trade Tariff (%),Rest of Asia,Vietnam,0.3659170606479895
+44,44,Trade Tariff (%),Rest of Asia,South Korea,0.05157796931965303
+44,44,Trade Tariff (%),Rest of Asia,India,0.20733312639328605
+44,44,Trade Tariff (%),Rest of Asia,Thailand,0.11059278019423169
+44,44,Trade Tariff (%),Rest of Asia,Rest of World,0.4699612075933302
+44,44,Trade Tariff (%),Rest of World,China,0.25293022456159286
+44,44,Trade Tariff (%),Rest of World,Europe,0.30440275157284513
+44,44,Trade Tariff (%),Rest of World,North America,0.2918145633923549
+44,44,Trade Tariff (%),Rest of World,Malaysia,0.2469040693649459
+44,44,Trade Tariff (%),Rest of World,Vietnam,0.08340691511082338
+44,44,Trade Tariff (%),Rest of World,South Korea,0.3994103162235678
+44,44,Trade Tariff (%),Rest of World,India,0.40374000936272936
+44,44,Trade Tariff (%),Rest of World,Thailand,0.32786458243689204
+44,44,Trade Tariff (%),Rest of World,Rest of Asia,0.06422350269775917
+44,44,Max Premium (USD/W),,China,0.07396458419852386
+44,44,Max Premium (USD/W),,Europe,0.11649561335054943
+44,44,Max Premium (USD/W),,North America,0.10552815278626135
+44,44,Max Premium (USD/W),,Malaysia,0.04617118807456358
+44,44,Max Premium (USD/W),,Vietnam,0.125103428721635
+44,44,Max Premium (USD/W),,South Korea,0.12223231699326982
+44,44,Max Premium (USD/W),,India,0.07134215292753468
+44,44,Max Premium (USD/W),,Thailand,0.0863801105485776
+44,44,Max Premium (USD/W),,Rest of Asia,0.1235007403952632
+44,44,Max Premium (USD/W),,Rest of World,0.07789907446583358
+44,44,Production Capacity Module (GW),China,,1118.5897798661535
+44,44,Production Capacity Module (GW),Europe,,20.982844653368993
+44,44,Production Capacity Module (GW),North America,,27.668586632299625
+44,44,Production Capacity Module (GW),Malaysia,,16.964924697109584
+44,44,Production Capacity Module (GW),Vietnam,,40.75783657241165
+44,44,Production Capacity Module (GW),South Korea,,6.838345569265042
+44,44,Production Capacity Module (GW),India,,40.53973261636128
+44,44,Production Capacity Module (GW),Thailand,,26.617143615273797
+44,44,Production Capacity Module (GW),Rest of Asia,,0.0
+44,44,Production Capacity Module (GW),Rest of World,,372.00814515892523
+44,44,Utilization Rate Max,China,,0.8835371159119446
+44,44,Utilization Rate Max,Europe,,0.9537610612647486
+44,44,Utilization Rate Max,North America,,0.8846403500824064
+44,44,Utilization Rate Max,Malaysia,,0.9852207143053663
+44,44,Utilization Rate Max,Vietnam,,0.9363852969744797
+44,44,Utilization Rate Max,South Korea,,0.8736911182649377
+44,44,Utilization Rate Max,India,,0.971781971070564
+44,44,Utilization Rate Max,Thailand,,0.876099135996678
+44,44,Utilization Rate Max,Rest of Asia,,0.8189908527767216
+44,44,Utilization Rate Max,Rest of World,,0.8649781427273646
+44,44,U1,,China,0.49566745186443045
+44,44,U1,,Europe,0.5434118618467781
+44,44,U1,,North America,0.47000542724723404
+44,44,U1,,Malaysia,0.06246935905442144
+44,44,U1,,Vietnam,0.014649391916702077
+44,44,U1,,South Korea,0.20413207452799875
+44,44,U1,,India,0.5056456164157872
+44,44,U1,,Thailand,0.6352368033295359
+44,44,U1,,Rest of Asia,0.7765199495978209
+44,44,U1,,Rest of World,0.4545342162316181
+44,44,U2,,China,0.0622201671314221
+44,44,U2,,Europe,0.30194706443135744
+44,44,U2,,North America,0.38066212365123697
+44,44,U2,,Malaysia,0.5364010397096649
+44,44,U2,,Vietnam,0.7467583701127609
+44,44,U2,,South Korea,0.16757209469013742
+44,44,U2,,India,0.23317597703876886
+44,44,U2,,Thailand,0.042032711578640365
+44,44,U2,,Rest of Asia,0.02463962937792907
+44,44,U2,,Rest of World,0.30126404201769885
+44,44,U3,,China,0.44211238100414746
+44,44,U3,,Europe,0.15464107372186447
+44,44,U3,,North America,0.14933244910152899
+44,44,U3,,Malaysia,0.4011296012359136
+44,44,U3,,Vietnam,0.2385922379705371
+44,44,U3,,South Korea,0.6282958307818638
+44,44,U3,,India,0.261178406545444
+44,44,U3,,Thailand,0.3227304850918237
+44,44,U3,,Rest of Asia,0.19884042102424995
+44,44,U3,,Rest of World,0.24420174175068304
+44,44,Assembly Cost - Electricity,Europe,,0.0058246440741194115
+44,44,Assembly Cost - Labor,Europe,,0.02322240377759855
+44,44,Assembly Cost - Depreciation,Europe,,0.007667839302596832
+44,44,Assembly Cost - Operating Margin,Europe,,0.011871037849533174
+44,44,Assembly Cost - Maintenance,Europe,,0.0029535208123330743
+44,44,Assembly Cost - RD SGA,Europe,,0.01612598796976079

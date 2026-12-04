@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+325,325,Trade Tariff (%),China,Europe,0.35413096922645126
+325,325,Trade Tariff (%),China,North America,0.06514466912817168
+325,325,Trade Tariff (%),China,Malaysia,0.05925354599546556
+325,325,Trade Tariff (%),China,Vietnam,0.0018602555789280495
+325,325,Trade Tariff (%),China,South Korea,0.2847123599286639
+325,325,Trade Tariff (%),China,India,0.24092015544121398
+325,325,Trade Tariff (%),China,Thailand,0.170581335816951
+325,325,Trade Tariff (%),China,Rest of Asia,0.13235891464485627
+325,325,Trade Tariff (%),China,Rest of World,0.17385890891310196
+325,325,Trade Tariff (%),Europe,China,0.4603574495028408
+325,325,Trade Tariff (%),Europe,North America,0.49158099356594115
+325,325,Trade Tariff (%),Europe,Malaysia,0.4882432121241545
+325,325,Trade Tariff (%),Europe,Vietnam,0.021377552037726066
+325,325,Trade Tariff (%),Europe,South Korea,0.4040090974817632
+325,325,Trade Tariff (%),Europe,India,0.43334454503213726
+325,325,Trade Tariff (%),Europe,Thailand,0.25899163489912325
+325,325,Trade Tariff (%),Europe,Rest of Asia,0.35765959809657744
+325,325,Trade Tariff (%),Europe,Rest of World,0.0952739211106739
+325,325,Trade Tariff (%),North America,China,0.32181424304553263
+325,325,Trade Tariff (%),North America,Europe,0.2733437283641803
+325,325,Trade Tariff (%),North America,Malaysia,0.2797920080241147
+325,325,Trade Tariff (%),North America,Vietnam,0.09663370450318626
+325,325,Trade Tariff (%),North America,South Korea,0.16222977368343156
+325,325,Trade Tariff (%),North America,India,0.09095261634139795
+325,325,Trade Tariff (%),North America,Thailand,0.3086964718069943
+325,325,Trade Tariff (%),North America,Rest of Asia,0.14396886527024905
+325,325,Trade Tariff (%),North America,Rest of World,0.0671813985235043
+325,325,Trade Tariff (%),Malaysia,China,0.163385442330635
+325,325,Trade Tariff (%),Malaysia,Europe,0.08926011133405154
+325,325,Trade Tariff (%),Malaysia,North America,0.20866510552757883
+325,325,Trade Tariff (%),Malaysia,Vietnam,0.18827458757632498
+325,325,Trade Tariff (%),Malaysia,South Korea,0.2280669108606302
+325,325,Trade Tariff (%),Malaysia,India,0.12243088678099684
+325,325,Trade Tariff (%),Malaysia,Thailand,0.35248448400000143
+325,325,Trade Tariff (%),Malaysia,Rest of Asia,0.05991794153215618
+325,325,Trade Tariff (%),Malaysia,Rest of World,0.15947339826371865
+325,325,Trade Tariff (%),Vietnam,China,0.3888130663568704
+325,325,Trade Tariff (%),Vietnam,Europe,0.03219817106695194
+325,325,Trade Tariff (%),Vietnam,North America,0.4974702888617593
+325,325,Trade Tariff (%),Vietnam,Malaysia,0.04671035700542836
+325,325,Trade Tariff (%),Vietnam,South Korea,0.38225596955788066
+325,325,Trade Tariff (%),Vietnam,India,0.07735912658942118
+325,325,Trade Tariff (%),Vietnam,Thailand,0.2787368775904007
+325,325,Trade Tariff (%),Vietnam,Rest of Asia,0.29166547265248594
+325,325,Trade Tariff (%),Vietnam,Rest of World,0.27914689747890026
+325,325,Trade Tariff (%),South Korea,China,0.3612940662536689
+325,325,Trade Tariff (%),South Korea,Europe,0.349212874171824
+325,325,Trade Tariff (%),South Korea,North America,0.034024358230343776
+325,325,Trade Tariff (%),South Korea,Malaysia,0.2959541700422718
+325,325,Trade Tariff (%),South Korea,Vietnam,0.34990560102404844
+325,325,Trade Tariff (%),South Korea,India,0.30882145635222313
+325,325,Trade Tariff (%),South Korea,Thailand,0.3640892457086128
+325,325,Trade Tariff (%),South Korea,Rest of Asia,0.09310672009846971
+325,325,Trade Tariff (%),South Korea,Rest of World,0.044906243984901395
+325,325,Trade Tariff (%),India,China,0.19940492088447087
+325,325,Trade Tariff (%),India,Europe,0.11656545202435448
+325,325,Trade Tariff (%),India,North America,0.3829608401148912
+325,325,Trade Tariff (%),India,Malaysia,0.21141235168799444
+325,325,Trade Tariff (%),India,Vietnam,0.40066267139080924
+325,325,Trade Tariff (%),India,South Korea,0.21259975755756377
+325,325,Trade Tariff (%),India,Thailand,0.2591377015491027
+325,325,Trade Tariff (%),India,Rest of Asia,0.23054091126845982
+325,325,Trade Tariff (%),India,Rest of World,0.23994000162770163
+325,325,Trade Tariff (%),Thailand,China,0.07022317263574518
+325,325,Trade Tariff (%),Thailand,Europe,0.3830959712800956
+325,325,Trade Tariff (%),Thailand,North America,0.44163176116954417
+325,325,Trade Tariff (%),Thailand,Malaysia,0.42742132994993526
+325,325,Trade Tariff (%),Thailand,Vietnam,0.4598506507066401
+325,325,Trade Tariff (%),Thailand,South Korea,0.0976449394112297
+325,325,Trade Tariff (%),Thailand,India,0.46343643854108446
+325,325,Trade Tariff (%),Thailand,Rest of Asia,0.17810949944520793
+325,325,Trade Tariff (%),Thailand,Rest of World,0.04418880448015583
+325,325,Trade Tariff (%),Rest of Asia,China,0.417334533462667
+325,325,Trade Tariff (%),Rest of Asia,Europe,0.04839514478864748
+325,325,Trade Tariff (%),Rest of Asia,North America,0.02343821025990034
+325,325,Trade Tariff (%),Rest of Asia,Malaysia,0.34576665407457224
+325,325,Trade Tariff (%),Rest of Asia,Vietnam,0.46314150486923983
+325,325,Trade Tariff (%),Rest of Asia,South Korea,0.1609994305179528
+325,325,Trade Tariff (%),Rest of Asia,India,0.4923782652288643
+325,325,Trade Tariff (%),Rest of Asia,Thailand,0.2928371986582783
+325,325,Trade Tariff (%),Rest of Asia,Rest of World,0.4233513890569292
+325,325,Trade Tariff (%),Rest of World,China,0.012516317641115715
+325,325,Trade Tariff (%),Rest of World,Europe,0.08737270774694444
+325,325,Trade Tariff (%),Rest of World,North America,0.3955931980610652
+325,325,Trade Tariff (%),Rest of World,Malaysia,0.059587833078689756
+325,325,Trade Tariff (%),Rest of World,Vietnam,0.4510040317658957
+325,325,Trade Tariff (%),Rest of World,South Korea,0.40176953560340056
+325,325,Trade Tariff (%),Rest of World,India,0.22988411717015517
+325,325,Trade Tariff (%),Rest of World,Thailand,0.3678184981170704
+325,325,Trade Tariff (%),Rest of World,Rest of Asia,0.14985626862878054
+325,325,Max Premium (USD/W),,China,0.033702617175920165
+325,325,Max Premium (USD/W),,Europe,0.02549457427543257
+325,325,Max Premium (USD/W),,North America,0.0517370298379707
+325,325,Max Premium (USD/W),,Malaysia,0.029297217299030245
+325,325,Max Premium (USD/W),,Vietnam,0.14942379041723447
+325,325,Max Premium (USD/W),,South Korea,0.046172400871117555
+325,325,Max Premium (USD/W),,India,0.13471865721965956
+325,325,Max Premium (USD/W),,Thailand,0.051879484867527484
+325,325,Max Premium (USD/W),,Rest of Asia,0.03500642482634256
+325,325,Max Premium (USD/W),,Rest of World,0.09698625445270204
+325,325,Production Capacity Module (GW),China,,995.5207366047636
+325,325,Production Capacity Module (GW),Europe,,23.687218248845728
+325,325,Production Capacity Module (GW),North America,,21.630086710314615
+325,325,Production Capacity Module (GW),Malaysia,,17.383205696417487
+325,325,Production Capacity Module (GW),Vietnam,,28.87436823528723
+325,325,Production Capacity Module (GW),South Korea,,5.1518898383762775
+325,325,Production Capacity Module (GW),India,,46.20570881969768
+325,325,Production Capacity Module (GW),Thailand,,20.711904711905117
+325,325,Production Capacity Module (GW),Rest of Asia,,0.0
+325,325,Production Capacity Module (GW),Rest of World,,301.2090498443956
+325,325,Utilization Rate Max,China,,0.8407398388291215
+325,325,Utilization Rate Max,Europe,,0.834906724143563
+325,325,Utilization Rate Max,North America,,0.8830700193644726
+325,325,Utilization Rate Max,Malaysia,,0.9883476236313593
+325,325,Utilization Rate Max,Vietnam,,0.8933830561915046
+325,325,Utilization Rate Max,South Korea,,0.9919956410381536
+325,325,Utilization Rate Max,India,,0.9999627532608535
+325,325,Utilization Rate Max,Thailand,,0.9452634306879837
+325,325,Utilization Rate Max,Rest of Asia,,0.896845734908465
+325,325,Utilization Rate Max,Rest of World,,0.8253722067588888
+325,325,U1,,China,0.3958910686339629
+325,325,U1,,Europe,0.27705431112624945
+325,325,U1,,North America,0.30765230913877867
+325,325,U1,,Malaysia,0.414494391732512
+325,325,U1,,Vietnam,0.5541916311293914
+325,325,U1,,South Korea,0.32219651640902935
+325,325,U1,,India,0.5359619007270889
+325,325,U1,,Thailand,0.4668118948837877
+325,325,U1,,Rest of Asia,0.42144231159008916
+325,325,U1,,Rest of World,0.6030461591450005
+325,325,U2,,China,0.4186416601257255
+325,325,U2,,Europe,0.4549982985149069
+325,325,U2,,North America,0.49743233714395396
+325,325,U2,,Malaysia,0.43647573724840916
+325,325,U2,,Vietnam,0.3775935084279649
+325,325,U2,,South Korea,0.11943988224683041
+325,325,U2,,India,0.06566903418620433
+325,325,U2,,Thailand,0.3881225298336017
+325,325,U2,,Rest of Asia,0.5654623960115995
+325,325,U2,,Rest of World,0.08226426028938626
+325,325,U3,,China,0.18546727124031165
+325,325,U3,,Europe,0.2679473903588437
+325,325,U3,,North America,0.19491535371726734
+325,325,U3,,Malaysia,0.1490298710190788
+325,325,U3,,Vietnam,0.06821486044264363
+325,325,U3,,South Korea,0.5583636013441402
+325,325,U3,,India,0.39836906508670683
+325,325,U3,,Thailand,0.14506557528261071
+325,325,U3,,Rest of Asia,0.013095292398311252
+325,325,U3,,Rest of World,0.31468958056561325
+325,325,Assembly Cost - Electricity,Europe,,0.005163463142320974
+325,325,Assembly Cost - Labor,Europe,,0.023451585738392282
+325,325,Assembly Cost - Depreciation,Europe,,0.009184281319693762
+325,325,Assembly Cost - Operating Margin,Europe,,0.011215157001053213
+325,325,Assembly Cost - Maintenance,Europe,,0.003014715694946726
+325,325,Assembly Cost - RD SGA,Europe,,0.014493970260324786

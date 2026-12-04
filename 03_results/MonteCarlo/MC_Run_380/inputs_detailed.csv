@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+380,380,Trade Tariff (%),China,Europe,0.44375300864448014
+380,380,Trade Tariff (%),China,North America,0.21178986098268388
+380,380,Trade Tariff (%),China,Malaysia,0.11239063022874068
+380,380,Trade Tariff (%),China,Vietnam,0.16530641032078675
+380,380,Trade Tariff (%),China,South Korea,0.05969161171621129
+380,380,Trade Tariff (%),China,India,0.1299819873729136
+380,380,Trade Tariff (%),China,Thailand,0.22487502572209261
+380,380,Trade Tariff (%),China,Rest of Asia,0.1029728585485839
+380,380,Trade Tariff (%),China,Rest of World,0.02652639566890569
+380,380,Trade Tariff (%),Europe,China,0.4322051082522606
+380,380,Trade Tariff (%),Europe,North America,0.12784496698659448
+380,380,Trade Tariff (%),Europe,Malaysia,0.48013032287094315
+380,380,Trade Tariff (%),Europe,Vietnam,0.44933164770798817
+380,380,Trade Tariff (%),Europe,South Korea,0.2547415828460511
+380,380,Trade Tariff (%),Europe,India,0.40850501208907825
+380,380,Trade Tariff (%),Europe,Thailand,0.3459107507034297
+380,380,Trade Tariff (%),Europe,Rest of Asia,0.366371654149199
+380,380,Trade Tariff (%),Europe,Rest of World,0.13676562462945463
+380,380,Trade Tariff (%),North America,China,0.14871491334001985
+380,380,Trade Tariff (%),North America,Europe,0.20239357742553182
+380,380,Trade Tariff (%),North America,Malaysia,0.10508325729827278
+380,380,Trade Tariff (%),North America,Vietnam,0.05047283851046691
+380,380,Trade Tariff (%),North America,South Korea,0.26681455017700456
+380,380,Trade Tariff (%),North America,India,0.12566043474404914
+380,380,Trade Tariff (%),North America,Thailand,0.14230342833760173
+380,380,Trade Tariff (%),North America,Rest of Asia,0.04647695942735136
+380,380,Trade Tariff (%),North America,Rest of World,0.21464233605959637
+380,380,Trade Tariff (%),Malaysia,China,0.3205261001626372
+380,380,Trade Tariff (%),Malaysia,Europe,0.486930355526932
+380,380,Trade Tariff (%),Malaysia,North America,0.34219176676977897
+380,380,Trade Tariff (%),Malaysia,Vietnam,0.026943362483459354
+380,380,Trade Tariff (%),Malaysia,South Korea,0.1417720414186983
+380,380,Trade Tariff (%),Malaysia,India,0.3661467421300752
+380,380,Trade Tariff (%),Malaysia,Thailand,0.12861484819088248
+380,380,Trade Tariff (%),Malaysia,Rest of Asia,0.37193295937741677
+380,380,Trade Tariff (%),Malaysia,Rest of World,0.4932657735809126
+380,380,Trade Tariff (%),Vietnam,China,0.08280462062764432
+380,380,Trade Tariff (%),Vietnam,Europe,0.4437939379205288
+380,380,Trade Tariff (%),Vietnam,North America,0.0675162967082642
+380,380,Trade Tariff (%),Vietnam,Malaysia,0.13840266809876173
+380,380,Trade Tariff (%),Vietnam,South Korea,0.13608384755840874
+380,380,Trade Tariff (%),Vietnam,India,0.21471201495401787
+380,380,Trade Tariff (%),Vietnam,Thailand,0.15733057037059572
+380,380,Trade Tariff (%),Vietnam,Rest of Asia,0.07393561416428257
+380,380,Trade Tariff (%),Vietnam,Rest of World,0.06290589957711334
+380,380,Trade Tariff (%),South Korea,China,0.3555568087081948
+380,380,Trade Tariff (%),South Korea,Europe,0.23378687200505593
+380,380,Trade Tariff (%),South Korea,North America,0.263973126675765
+380,380,Trade Tariff (%),South Korea,Malaysia,0.1837909845638508
+380,380,Trade Tariff (%),South Korea,Vietnam,0.015549256201996098
+380,380,Trade Tariff (%),South Korea,India,0.04084436513623463
+380,380,Trade Tariff (%),South Korea,Thailand,0.08119249325962474
+380,380,Trade Tariff (%),South Korea,Rest of Asia,0.06137711270352231
+380,380,Trade Tariff (%),South Korea,Rest of World,0.4775317441196332
+380,380,Trade Tariff (%),India,China,0.3122944961805647
+380,380,Trade Tariff (%),India,Europe,0.12143232295114281
+380,380,Trade Tariff (%),India,North America,0.36183530568041933
+380,380,Trade Tariff (%),India,Malaysia,0.37105521327884156
+380,380,Trade Tariff (%),India,Vietnam,0.4102786473759233
+380,380,Trade Tariff (%),India,South Korea,0.3761003190070179
+380,380,Trade Tariff (%),India,Thailand,0.34706964137858354
+380,380,Trade Tariff (%),India,Rest of Asia,0.1728412541643261
+380,380,Trade Tariff (%),India,Rest of World,0.2888526715164792
+380,380,Trade Tariff (%),Thailand,China,0.2437560803160489
+380,380,Trade Tariff (%),Thailand,Europe,0.00869668989486444
+380,380,Trade Tariff (%),Thailand,North America,0.21051158586658514
+380,380,Trade Tariff (%),Thailand,Malaysia,0.33835303947111456
+380,380,Trade Tariff (%),Thailand,Vietnam,0.1655930645606003
+380,380,Trade Tariff (%),Thailand,South Korea,0.4461018234378659
+380,380,Trade Tariff (%),Thailand,India,0.24070292421538075
+380,380,Trade Tariff (%),Thailand,Rest of Asia,0.2906907917265891
+380,380,Trade Tariff (%),Thailand,Rest of World,0.300595823266764
+380,380,Trade Tariff (%),Rest of Asia,China,0.2911990190604371
+380,380,Trade Tariff (%),Rest of Asia,Europe,0.36962720149969486
+380,380,Trade Tariff (%),Rest of Asia,North America,0.3280816755059435
+380,380,Trade Tariff (%),Rest of Asia,Malaysia,0.19938707370400816
+380,380,Trade Tariff (%),Rest of Asia,Vietnam,0.4973375861078749
+380,380,Trade Tariff (%),Rest of Asia,South Korea,0.4607477107210468
+380,380,Trade Tariff (%),Rest of Asia,India,0.39800639208392335
+380,380,Trade Tariff (%),Rest of Asia,Thailand,0.25549168869181
+380,380,Trade Tariff (%),Rest of Asia,Rest of World,0.28226851360929395
+380,380,Trade Tariff (%),Rest of World,China,0.45862161249020433
+380,380,Trade Tariff (%),Rest of World,Europe,0.1717265986241105
+380,380,Trade Tariff (%),Rest of World,North America,0.20790114687351252
+380,380,Trade Tariff (%),Rest of World,Malaysia,0.3425066413167308
+380,380,Trade Tariff (%),Rest of World,Vietnam,0.01393833729609234
+380,380,Trade Tariff (%),Rest of World,South Korea,0.10459076926978522
+380,380,Trade Tariff (%),Rest of World,India,0.13742898693129052
+380,380,Trade Tariff (%),Rest of World,Thailand,0.14876656352263085
+380,380,Trade Tariff (%),Rest of World,Rest of Asia,0.38206927990028994
+380,380,Max Premium (USD/W),,China,0.11719803688729502
+380,380,Max Premium (USD/W),,Europe,0.08817501299300905
+380,380,Max Premium (USD/W),,North America,0.08844979169867231
+380,380,Max Premium (USD/W),,Malaysia,0.05443753787078964
+380,380,Max Premium (USD/W),,Vietnam,0.13540991431880037
+380,380,Max Premium (USD/W),,South Korea,0.1474715110320175
+380,380,Max Premium (USD/W),,India,0.029028961314678525
+380,380,Max Premium (USD/W),,Thailand,0.056340252316440825
+380,380,Max Premium (USD/W),,Rest of Asia,0.02727432393100064
+380,380,Max Premium (USD/W),,Rest of World,0.03914379592170171
+380,380,Production Capacity Module (GW),China,,959.008415687174
+380,380,Production Capacity Module (GW),Europe,,26.99774977429251
+380,380,Production Capacity Module (GW),North America,,25.625144369983033
+380,380,Production Capacity Module (GW),Malaysia,,20.477382861091147
+380,380,Production Capacity Module (GW),Vietnam,,28.85907221993286
+380,380,Production Capacity Module (GW),South Korea,,5.992812266467588
+380,380,Production Capacity Module (GW),India,,35.92684313739834
+380,380,Production Capacity Module (GW),Thailand,,29.445926943761894
+380,380,Production Capacity Module (GW),Rest of Asia,,0.0
+380,380,Production Capacity Module (GW),Rest of World,,397.46314850056484
+380,380,Utilization Rate Max,China,,0.9034334552729861
+380,380,Utilization Rate Max,Europe,,0.9896966513708627
+380,380,Utilization Rate Max,North America,,0.9952890665495541
+380,380,Utilization Rate Max,Malaysia,,0.9604758211928306
+380,380,Utilization Rate Max,Vietnam,,0.9507699524259082
+380,380,Utilization Rate Max,South Korea,,0.8305054084313804
+380,380,Utilization Rate Max,India,,0.9631018432097367
+380,380,Utilization Rate Max,Thailand,,0.8452703237916436
+380,380,Utilization Rate Max,Rest of Asia,,0.8071962485772082
+380,380,Utilization Rate Max,Rest of World,,0.8887182488467626
+380,380,U1,,China,0.11000463215319385
+380,380,U1,,Europe,0.453478397704682
+380,380,U1,,North America,0.571644037527022
+380,380,U1,,Malaysia,0.4525451500835442
+380,380,U1,,Vietnam,0.438125135449774
+380,380,U1,,South Korea,0.16654960404726954
+380,380,U1,,India,0.3672240794553489
+380,380,U1,,Thailand,0.6910859997534048
+380,380,U1,,Rest of Asia,0.22790380251373857
+380,380,U1,,Rest of World,0.19351426889630874
+380,380,U2,,China,0.4266307702042945
+380,380,U2,,Europe,0.34197941984746966
+380,380,U2,,North America,0.24926108142552655
+380,380,U2,,Malaysia,0.210421980484038
+380,380,U2,,Vietnam,0.15881013594337012
+380,380,U2,,South Korea,0.39593516311950294
+380,380,U2,,India,0.21929320755747664
+380,380,U2,,Thailand,0.24274742659811105
+380,380,U2,,Rest of Asia,0.342924778445952
+380,380,U2,,Rest of World,0.6226297194257331
+380,380,U3,,China,0.4633645976425117
+380,380,U3,,Europe,0.20454218244784828
+380,380,U3,,North America,0.17909488104745147
+380,380,U3,,Malaysia,0.3370328694324178
+380,380,U3,,Vietnam,0.40306472860685594
+380,380,U3,,South Korea,0.4375152328332275
+380,380,U3,,India,0.41348271298717443
+380,380,U3,,Thailand,0.06616657364848422
+380,380,U3,,Rest of Asia,0.4291714190403094
+380,380,U3,,Rest of World,0.18385601167795806
+380,380,Assembly Cost - Electricity,Europe,,0.006165097126889109
+380,380,Assembly Cost - Labor,Europe,,0.024901252524713337
+380,380,Assembly Cost - Depreciation,Europe,,0.009779283009160816
+380,380,Assembly Cost - Operating Margin,Europe,,0.012924311289036068
+380,380,Assembly Cost - Maintenance,Europe,,0.003262147233585562
+380,380,Assembly Cost - RD SGA,Europe,,0.019123133650349948

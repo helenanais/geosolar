@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+326,326,Trade Tariff (%),China,Europe,0.21959175345426546
+326,326,Trade Tariff (%),China,North America,0.38273040077915976
+326,326,Trade Tariff (%),China,Malaysia,0.0421507285419212
+326,326,Trade Tariff (%),China,Vietnam,0.10360630166003121
+326,326,Trade Tariff (%),China,South Korea,0.14003617266965546
+326,326,Trade Tariff (%),China,India,0.07467998566196876
+326,326,Trade Tariff (%),China,Thailand,0.4693942164067489
+326,326,Trade Tariff (%),China,Rest of Asia,0.3288837858323439
+326,326,Trade Tariff (%),China,Rest of World,0.06065988028415953
+326,326,Trade Tariff (%),Europe,China,0.0290003824337699
+326,326,Trade Tariff (%),Europe,North America,0.02554036497412282
+326,326,Trade Tariff (%),Europe,Malaysia,0.4495161513209065
+326,326,Trade Tariff (%),Europe,Vietnam,0.489581810220957
+326,326,Trade Tariff (%),Europe,South Korea,0.07856318201502005
+326,326,Trade Tariff (%),Europe,India,0.10749841461107051
+326,326,Trade Tariff (%),Europe,Thailand,0.11366659391856815
+326,326,Trade Tariff (%),Europe,Rest of Asia,0.38021707635008484
+326,326,Trade Tariff (%),Europe,Rest of World,0.20692717364134028
+326,326,Trade Tariff (%),North America,China,0.18576526342641586
+326,326,Trade Tariff (%),North America,Europe,0.13467386407824955
+326,326,Trade Tariff (%),North America,Malaysia,0.4934290088073979
+326,326,Trade Tariff (%),North America,Vietnam,0.054095252938338
+326,326,Trade Tariff (%),North America,South Korea,0.32778487945159895
+326,326,Trade Tariff (%),North America,India,0.22315655036018883
+326,326,Trade Tariff (%),North America,Thailand,0.49273895109750127
+326,326,Trade Tariff (%),North America,Rest of Asia,0.41411620968689855
+326,326,Trade Tariff (%),North America,Rest of World,0.1041613999639287
+326,326,Trade Tariff (%),Malaysia,China,0.25127809653519756
+326,326,Trade Tariff (%),Malaysia,Europe,0.08791241278611517
+326,326,Trade Tariff (%),Malaysia,North America,0.45457180242390727
+326,326,Trade Tariff (%),Malaysia,Vietnam,0.04034736976842396
+326,326,Trade Tariff (%),Malaysia,South Korea,0.4647195857802788
+326,326,Trade Tariff (%),Malaysia,India,0.01353857066944375
+326,326,Trade Tariff (%),Malaysia,Thailand,0.058094045441552555
+326,326,Trade Tariff (%),Malaysia,Rest of Asia,0.3301230986228542
+326,326,Trade Tariff (%),Malaysia,Rest of World,0.1018546873986036
+326,326,Trade Tariff (%),Vietnam,China,0.3183872819827196
+326,326,Trade Tariff (%),Vietnam,Europe,0.15202613679841392
+326,326,Trade Tariff (%),Vietnam,North America,0.4719494112450179
+326,326,Trade Tariff (%),Vietnam,Malaysia,0.34669300782207607
+326,326,Trade Tariff (%),Vietnam,South Korea,0.28473497665185654
+326,326,Trade Tariff (%),Vietnam,India,0.44332827204085934
+326,326,Trade Tariff (%),Vietnam,Thailand,0.4730837809078929
+326,326,Trade Tariff (%),Vietnam,Rest of Asia,0.3458997880538875
+326,326,Trade Tariff (%),Vietnam,Rest of World,0.1956018263838239
+326,326,Trade Tariff (%),South Korea,China,0.3426583982355973
+326,326,Trade Tariff (%),South Korea,Europe,0.30339165519434846
+326,326,Trade Tariff (%),South Korea,North America,0.07814286309362661
+326,326,Trade Tariff (%),South Korea,Malaysia,0.2946064027890436
+326,326,Trade Tariff (%),South Korea,Vietnam,0.49984851812278575
+326,326,Trade Tariff (%),South Korea,India,0.31129279821946865
+326,326,Trade Tariff (%),South Korea,Thailand,0.18606523974416084
+326,326,Trade Tariff (%),South Korea,Rest of Asia,0.058838157248157885
+326,326,Trade Tariff (%),South Korea,Rest of World,0.24898045796177398
+326,326,Trade Tariff (%),India,China,0.4148672081070531
+326,326,Trade Tariff (%),India,Europe,0.29121834180181644
+326,326,Trade Tariff (%),India,North America,0.34790052333666055
+326,326,Trade Tariff (%),India,Malaysia,0.27678362827541864
+326,326,Trade Tariff (%),India,Vietnam,0.31992737757704637
+326,326,Trade Tariff (%),India,South Korea,0.14940248400455913
+326,326,Trade Tariff (%),India,Thailand,0.08807520942007202
+326,326,Trade Tariff (%),India,Rest of Asia,0.017558498909999665
+326,326,Trade Tariff (%),India,Rest of World,0.36295617176239403
+326,326,Trade Tariff (%),Thailand,China,0.39361408802412196
+326,326,Trade Tariff (%),Thailand,Europe,0.3788015842886649
+326,326,Trade Tariff (%),Thailand,North America,0.41387003507937065
+326,326,Trade Tariff (%),Thailand,Malaysia,0.23936969484239634
+326,326,Trade Tariff (%),Thailand,Vietnam,0.1434854182924042
+326,326,Trade Tariff (%),Thailand,South Korea,0.41894273874300586
+326,326,Trade Tariff (%),Thailand,India,0.19098302720757804
+326,326,Trade Tariff (%),Thailand,Rest of Asia,0.33209594525761565
+326,326,Trade Tariff (%),Thailand,Rest of World,0.4187110056936587
+326,326,Trade Tariff (%),Rest of Asia,China,0.12721229474038265
+326,326,Trade Tariff (%),Rest of Asia,Europe,0.08373360832464177
+326,326,Trade Tariff (%),Rest of Asia,North America,0.3487392246295737
+326,326,Trade Tariff (%),Rest of Asia,Malaysia,0.22065560121358568
+326,326,Trade Tariff (%),Rest of Asia,Vietnam,0.010668781645289727
+326,326,Trade Tariff (%),Rest of Asia,South Korea,0.2613551450274652
+326,326,Trade Tariff (%),Rest of Asia,India,0.23311157753472
+326,326,Trade Tariff (%),Rest of Asia,Thailand,0.08349366155035737
+326,326,Trade Tariff (%),Rest of Asia,Rest of World,0.44256789099878296
+326,326,Trade Tariff (%),Rest of World,China,0.26079757339171533
+326,326,Trade Tariff (%),Rest of World,Europe,0.08939870894226193
+326,326,Trade Tariff (%),Rest of World,North America,0.3713458899646956
+326,326,Trade Tariff (%),Rest of World,Malaysia,0.3825753421305493
+326,326,Trade Tariff (%),Rest of World,Vietnam,0.201609650289568
+326,326,Trade Tariff (%),Rest of World,South Korea,0.25555789227012726
+326,326,Trade Tariff (%),Rest of World,India,0.48939466594255404
+326,326,Trade Tariff (%),Rest of World,Thailand,0.45546017979888453
+326,326,Trade Tariff (%),Rest of World,Rest of Asia,0.27629592232008976
+326,326,Max Premium (USD/W),,China,0.024135472922663076
+326,326,Max Premium (USD/W),,Europe,0.08919976293275571
+326,326,Max Premium (USD/W),,North America,0.029377146087693234
+326,326,Max Premium (USD/W),,Malaysia,0.058580975342139685
+326,326,Max Premium (USD/W),,Vietnam,0.1034158934123491
+326,326,Max Premium (USD/W),,South Korea,0.048271305028195544
+326,326,Max Premium (USD/W),,India,0.08110804598730727
+326,326,Max Premium (USD/W),,Thailand,0.14076884970008688
+326,326,Max Premium (USD/W),,Rest of Asia,0.08231857736568025
+326,326,Max Premium (USD/W),,Rest of World,0.14390013236062008
+326,326,Production Capacity Module (GW),China,,927.2581509864353
+326,326,Production Capacity Module (GW),Europe,,22.90200827245434
+326,326,Production Capacity Module (GW),North America,,29.811373147293825
+326,326,Production Capacity Module (GW),Malaysia,,23.122242382865956
+326,326,Production Capacity Module (GW),Vietnam,,28.999552139716958
+326,326,Production Capacity Module (GW),South Korea,,6.516029751634399
+326,326,Production Capacity Module (GW),India,,41.74930064898412
+326,326,Production Capacity Module (GW),Thailand,,28.49837787359022
+326,326,Production Capacity Module (GW),Rest of Asia,,0.0
+326,326,Production Capacity Module (GW),Rest of World,,371.60285948659345
+326,326,Utilization Rate Max,China,,0.8008619720633369
+326,326,Utilization Rate Max,Europe,,0.9045193109429746
+326,326,Utilization Rate Max,North America,,0.8155080633322056
+326,326,Utilization Rate Max,Malaysia,,0.9052767847611078
+326,326,Utilization Rate Max,Vietnam,,0.9460315704923481
+326,326,Utilization Rate Max,South Korea,,0.9217211504643411
+326,326,Utilization Rate Max,India,,0.9052438015581162
+326,326,Utilization Rate Max,Thailand,,0.9916218956028471
+326,326,Utilization Rate Max,Rest of Asia,,0.8625980850152711
+326,326,Utilization Rate Max,Rest of World,,0.9133403766502346
+326,326,U1,,China,0.27705431112624945
+326,326,U1,,Europe,0.30765230913877867
+326,326,U1,,North America,0.414494391732512
+326,326,U1,,Malaysia,0.5541916311293914
+326,326,U1,,Vietnam,0.32219651640902935
+326,326,U1,,South Korea,0.5359619007270889
+326,326,U1,,India,0.4668118948837877
+326,326,U1,,Thailand,0.42144231159008916
+326,326,U1,,Rest of Asia,0.6030461591450005
+326,326,U1,,Rest of World,0.47216715546011384
+326,326,U2,,China,0.4549982985149069
+326,326,U2,,Europe,0.49743233714395396
+326,326,U2,,North America,0.43647573724840916
+326,326,U2,,Malaysia,0.3775935084279649
+326,326,U2,,Vietnam,0.11943988224683041
+326,326,U2,,South Korea,0.06566903418620433
+326,326,U2,,India,0.3881225298336017
+326,326,U2,,Thailand,0.5654623960115995
+326,326,U2,,Rest of Asia,0.08226426028938626
+326,326,U2,,Rest of World,0.013222206550788316
+326,326,U3,,China,0.2679473903588437
+326,326,U3,,Europe,0.19491535371726734
+326,326,U3,,North America,0.1490298710190788
+326,326,U3,,Malaysia,0.06821486044264363
+326,326,U3,,Vietnam,0.5583636013441402
+326,326,U3,,South Korea,0.39836906508670683
+326,326,U3,,India,0.14506557528261071
+326,326,U3,,Thailand,0.013095292398311252
+326,326,U3,,Rest of Asia,0.31468958056561325
+326,326,U3,,Rest of World,0.5146106379890978
+326,326,Assembly Cost - Electricity,Europe,,0.00552437635684611
+326,326,Assembly Cost - Labor,Europe,,0.02615436480870385
+326,326,Assembly Cost - Depreciation,Europe,,0.00988971519009902
+326,326,Assembly Cost - Operating Margin,Europe,,0.01046518371422217
+326,326,Assembly Cost - Maintenance,Europe,,0.0023594148037876734
+326,326,Assembly Cost - RD SGA,Europe,,0.0156382591024063

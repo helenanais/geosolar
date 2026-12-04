@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+354,354,Trade Tariff (%),China,Europe,0.45655066908865516
+354,354,Trade Tariff (%),China,North America,0.3648351428244858
+354,354,Trade Tariff (%),China,Malaysia,0.3363817070630349
+354,354,Trade Tariff (%),China,Vietnam,0.014295003269359563
+354,354,Trade Tariff (%),China,South Korea,0.0829263473459454
+354,354,Trade Tariff (%),China,India,0.32132530456537234
+354,354,Trade Tariff (%),China,Thailand,0.22231566421060306
+354,354,Trade Tariff (%),China,Rest of Asia,0.4475042327141482
+354,354,Trade Tariff (%),China,Rest of World,0.10916498068493452
+354,354,Trade Tariff (%),Europe,China,0.01554664874686823
+354,354,Trade Tariff (%),Europe,North America,0.009366702233333801
+354,354,Trade Tariff (%),Europe,Malaysia,0.4720686651853315
+354,354,Trade Tariff (%),Europe,Vietnam,0.3252919847644903
+354,354,Trade Tariff (%),Europe,South Korea,0.25940143087271744
+354,354,Trade Tariff (%),Europe,India,0.029460193254377542
+354,354,Trade Tariff (%),Europe,Thailand,0.06046191793905231
+354,354,Trade Tariff (%),Europe,Rest of Asia,0.4023312519992864
+354,354,Trade Tariff (%),Europe,Rest of World,0.17945308544748612
+354,354,Trade Tariff (%),North America,China,0.1520663769591627
+354,354,Trade Tariff (%),North America,Europe,0.011099646015523268
+354,354,Trade Tariff (%),North America,Malaysia,0.09852784691273425
+354,354,Trade Tariff (%),North America,Vietnam,0.28563314115452565
+354,354,Trade Tariff (%),North America,South Korea,0.11880667939372108
+354,354,Trade Tariff (%),North America,India,0.4188698936804528
+354,354,Trade Tariff (%),North America,Thailand,0.41403350245966253
+354,354,Trade Tariff (%),North America,Rest of Asia,0.17280822992542616
+354,354,Trade Tariff (%),North America,Rest of World,0.37509786694987457
+354,354,Trade Tariff (%),Malaysia,China,0.19076742340039476
+354,354,Trade Tariff (%),Malaysia,Europe,0.485350786747261
+354,354,Trade Tariff (%),Malaysia,North America,0.43694075497934454
+354,354,Trade Tariff (%),Malaysia,Vietnam,0.44573784403660516
+354,354,Trade Tariff (%),Malaysia,South Korea,0.45442078578749023
+354,354,Trade Tariff (%),Malaysia,India,0.4164013524741313
+354,354,Trade Tariff (%),Malaysia,Thailand,0.1923207147087207
+354,354,Trade Tariff (%),Malaysia,Rest of Asia,0.3179930444327476
+354,354,Trade Tariff (%),Malaysia,Rest of World,0.16953826903113667
+354,354,Trade Tariff (%),Vietnam,China,0.27316657851177695
+354,354,Trade Tariff (%),Vietnam,Europe,0.399969053687223
+354,354,Trade Tariff (%),Vietnam,North America,0.06783983697088725
+354,354,Trade Tariff (%),Vietnam,Malaysia,0.3920934152192457
+354,354,Trade Tariff (%),Vietnam,South Korea,0.17847250131258302
+354,354,Trade Tariff (%),Vietnam,India,0.43010357746144706
+354,354,Trade Tariff (%),Vietnam,Thailand,0.10766954214284075
+354,354,Trade Tariff (%),Vietnam,Rest of Asia,0.46162649982099424
+354,354,Trade Tariff (%),Vietnam,Rest of World,0.37195606863562625
+354,354,Trade Tariff (%),South Korea,China,0.4318628997229412
+354,354,Trade Tariff (%),South Korea,Europe,0.1348360058984388
+354,354,Trade Tariff (%),South Korea,North America,0.30560586529169187
+354,354,Trade Tariff (%),South Korea,Malaysia,0.28672862421206424
+354,354,Trade Tariff (%),South Korea,Vietnam,0.1296149495752184
+354,354,Trade Tariff (%),South Korea,India,0.08313270536119954
+354,354,Trade Tariff (%),South Korea,Thailand,0.4508578233846676
+354,354,Trade Tariff (%),South Korea,Rest of Asia,0.40596264814021904
+354,354,Trade Tariff (%),South Korea,Rest of World,0.09784092529846217
+354,354,Trade Tariff (%),India,China,0.48836313798210085
+354,354,Trade Tariff (%),India,Europe,0.06225317067421632
+354,354,Trade Tariff (%),India,North America,0.32648911189588586
+354,354,Trade Tariff (%),India,Malaysia,0.29355697307456946
+354,354,Trade Tariff (%),India,Vietnam,0.012590866697921421
+354,354,Trade Tariff (%),India,South Korea,0.47118385840310073
+354,354,Trade Tariff (%),India,Thailand,0.10592908578849058
+354,354,Trade Tariff (%),India,Rest of Asia,0.25211929558070684
+354,354,Trade Tariff (%),India,Rest of World,0.2610294031187337
+354,354,Trade Tariff (%),Thailand,China,0.23336114204555092
+354,354,Trade Tariff (%),Thailand,Europe,0.2320210775896666
+354,354,Trade Tariff (%),Thailand,North America,0.12745745684758747
+354,354,Trade Tariff (%),Thailand,Malaysia,0.053409318774292835
+354,354,Trade Tariff (%),Thailand,Vietnam,0.04122368641024404
+354,354,Trade Tariff (%),Thailand,South Korea,0.11827299537707509
+354,354,Trade Tariff (%),Thailand,India,0.2148741010878228
+354,354,Trade Tariff (%),Thailand,Rest of Asia,0.45050187265486125
+354,354,Trade Tariff (%),Thailand,Rest of World,0.3586774400796575
+354,354,Trade Tariff (%),Rest of Asia,China,0.2591258714966209
+354,354,Trade Tariff (%),Rest of Asia,Europe,0.35121614062202444
+354,354,Trade Tariff (%),Rest of Asia,North America,0.11187041967178962
+354,354,Trade Tariff (%),Rest of Asia,Malaysia,0.22253393924862652
+354,354,Trade Tariff (%),Rest of Asia,Vietnam,0.49626189311241975
+354,354,Trade Tariff (%),Rest of Asia,South Korea,0.23086689479478217
+354,354,Trade Tariff (%),Rest of Asia,India,0.11313331531414905
+354,354,Trade Tariff (%),Rest of Asia,Thailand,0.002522668659737881
+354,354,Trade Tariff (%),Rest of Asia,Rest of World,0.044312199342673275
+354,354,Trade Tariff (%),Rest of World,China,0.18036411692760168
+354,354,Trade Tariff (%),Rest of World,Europe,0.1144657013733914
+354,354,Trade Tariff (%),Rest of World,North America,0.4113867900323847
+354,354,Trade Tariff (%),Rest of World,Malaysia,0.4439500277351107
+354,354,Trade Tariff (%),Rest of World,Vietnam,0.33734624761303444
+354,354,Trade Tariff (%),Rest of World,South Korea,0.03101931307812239
+354,354,Trade Tariff (%),Rest of World,India,0.3492677633714607
+354,354,Trade Tariff (%),Rest of World,Thailand,0.0433779740603108
+354,354,Trade Tariff (%),Rest of World,Rest of Asia,0.13493873245305416
+354,354,Max Premium (USD/W),,China,0.057732262340651666
+354,354,Max Premium (USD/W),,Europe,0.02448271755416251
+354,354,Max Premium (USD/W),,North America,0.14479779634204465
+354,354,Max Premium (USD/W),,Malaysia,0.026363236583055207
+354,354,Max Premium (USD/W),,Vietnam,0.1306838331825089
+354,354,Max Premium (USD/W),,South Korea,0.05917786766937798
+354,354,Max Premium (USD/W),,India,0.1134074449977829
+354,354,Max Premium (USD/W),,Thailand,0.11653090052633187
+354,354,Max Premium (USD/W),,Rest of Asia,0.11437916928408468
+354,354,Max Premium (USD/W),,Rest of World,0.04643329554995561
+354,354,Production Capacity Module (GW),China,,889.3266562303999
+354,354,Production Capacity Module (GW),Europe,,20.811520461569746
+354,354,Production Capacity Module (GW),North America,,22.981390012060945
+354,354,Production Capacity Module (GW),Malaysia,,24.341101250356036
+354,354,Production Capacity Module (GW),Vietnam,,30.60966104008106
+354,354,Production Capacity Module (GW),South Korea,,4.818673169827839
+354,354,Production Capacity Module (GW),India,,44.24583344079685
+354,354,Production Capacity Module (GW),Thailand,,25.860920402478335
+354,354,Production Capacity Module (GW),Rest of Asia,,0.0
+354,354,Production Capacity Module (GW),Rest of World,,334.6652305606848
+354,354,Utilization Rate Max,China,,0.8694677878485376
+354,354,Utilization Rate Max,Europe,,0.8052049335946957
+354,354,Utilization Rate Max,North America,,0.8160899401395973
+354,354,Utilization Rate Max,Malaysia,,0.8952772918574917
+354,354,Utilization Rate Max,Vietnam,,0.8141602057555187
+354,354,Utilization Rate Max,South Korea,,0.9747966946344767
+354,354,Utilization Rate Max,India,,0.9112883182547038
+354,354,Utilization Rate Max,Thailand,,0.9907512495961415
+354,354,Utilization Rate Max,Rest of Asia,,0.8467743024860876
+354,354,Utilization Rate Max,Rest of World,,0.9748223710282538
+354,354,U1,,China,0.3700700774434325
+354,354,U1,,Europe,0.14229653939582795
+354,354,U1,,North America,0.33579907480458815
+354,354,U1,,Malaysia,0.39946371246770224
+354,354,U1,,Vietnam,0.5217863824565317
+354,354,U1,,South Korea,0.4657411608607524
+354,354,U1,,India,0.2751971407802079
+354,354,U1,,Thailand,0.06557352254267738
+354,354,U1,,Rest of Asia,0.01272155501380943
+354,354,U1,,Rest of World,0.076469574823398
+354,354,U2,,China,0.269119156126229
+354,354,U2,,Europe,0.2782098294711961
+354,354,U2,,North America,0.16094881391600105
+354,354,U2,,Malaysia,0.14837639219357932
+354,354,U2,,Vietnam,0.1385642712145302
+354,354,U2,,South Korea,0.3709327723401987
+354,354,U2,,India,0.5205231674082469
+354,354,U2,,Thailand,0.4130547100355957
+354,354,U2,,Rest of Asia,0.3861701320745178
+354,354,U2,,Rest of World,0.5151622113521623
+354,354,U3,,China,0.36081076643033844
+354,354,U3,,Europe,0.579493631132976
+354,354,U3,,North America,0.5032521112794108
+354,354,U3,,Malaysia,0.4521598953387184
+354,354,U3,,Vietnam,0.33964934632893806
+354,354,U3,,South Korea,0.1633260667990488
+354,354,U3,,India,0.20427969181154518
+354,354,U3,,Thailand,0.521371767421727
+354,354,U3,,Rest of Asia,0.6011083129116728
+354,354,U3,,Rest of World,0.4083682138244398
+354,354,Assembly Cost - Electricity,Europe,,0.005070709649073307
+354,354,Assembly Cost - Labor,Europe,,0.022143932173710256
+354,354,Assembly Cost - Depreciation,Europe,,0.007840772707361622
+354,354,Assembly Cost - Operating Margin,Europe,,0.011372891199013052
+354,354,Assembly Cost - Maintenance,Europe,,0.0029022546162193476
+354,354,Assembly Cost - RD SGA,Europe,,0.017191562425606023

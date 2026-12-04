@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+336,336,Trade Tariff (%),China,Europe,0.10669430374096406
+336,336,Trade Tariff (%),China,North America,0.4778154030352239
+336,336,Trade Tariff (%),China,Malaysia,0.4788998664224232
+336,336,Trade Tariff (%),China,Vietnam,0.3903586908923724
+336,336,Trade Tariff (%),China,South Korea,0.1494830818663242
+336,336,Trade Tariff (%),China,India,0.4921430075222501
+336,336,Trade Tariff (%),China,Thailand,0.1095330437229674
+336,336,Trade Tariff (%),China,Rest of Asia,0.1605789938917047
+336,336,Trade Tariff (%),China,Rest of World,0.09457335272122142
+336,336,Trade Tariff (%),Europe,China,0.04749300237537474
+336,336,Trade Tariff (%),Europe,North America,0.3833238069050225
+336,336,Trade Tariff (%),Europe,Malaysia,0.35195073972706814
+336,336,Trade Tariff (%),Europe,Vietnam,0.1814684853224991
+336,336,Trade Tariff (%),Europe,South Korea,0.4643511439656957
+336,336,Trade Tariff (%),Europe,India,0.38238581223347684
+336,336,Trade Tariff (%),Europe,Thailand,0.06846049135833443
+336,336,Trade Tariff (%),Europe,Rest of Asia,0.45706489717903764
+336,336,Trade Tariff (%),Europe,Rest of World,0.10628078793263407
+336,336,Trade Tariff (%),North America,China,0.47909408020149247
+336,336,Trade Tariff (%),North America,Europe,0.15899065295046094
+336,336,Trade Tariff (%),North America,Malaysia,0.060342408892929356
+336,336,Trade Tariff (%),North America,Vietnam,0.44552229980956615
+336,336,Trade Tariff (%),North America,South Korea,0.37920411911066493
+336,336,Trade Tariff (%),North America,India,0.44437888329114256
+336,336,Trade Tariff (%),North America,Thailand,0.48708624481967044
+336,336,Trade Tariff (%),North America,Rest of Asia,0.4540484150480495
+336,336,Trade Tariff (%),North America,Rest of World,0.016751557896356073
+336,336,Trade Tariff (%),Malaysia,China,0.4101793729907057
+336,336,Trade Tariff (%),Malaysia,Europe,0.37063516181302614
+336,336,Trade Tariff (%),Malaysia,North America,0.1094321242746002
+336,336,Trade Tariff (%),Malaysia,Vietnam,0.0769181568679847
+336,336,Trade Tariff (%),Malaysia,South Korea,0.12260163331261692
+336,336,Trade Tariff (%),Malaysia,India,0.3111376435032264
+336,336,Trade Tariff (%),Malaysia,Thailand,0.37741234905229826
+336,336,Trade Tariff (%),Malaysia,Rest of Asia,0.31173088202137034
+336,336,Trade Tariff (%),Malaysia,Rest of World,0.26653280568016674
+336,336,Trade Tariff (%),Vietnam,China,0.4172566186719786
+336,336,Trade Tariff (%),Vietnam,Europe,0.25624776048349013
+336,336,Trade Tariff (%),Vietnam,North America,0.25954487095507284
+336,336,Trade Tariff (%),Vietnam,Malaysia,0.009270519104597974
+336,336,Trade Tariff (%),Vietnam,South Korea,0.014761179612811093
+336,336,Trade Tariff (%),Vietnam,India,0.39681627008932707
+336,336,Trade Tariff (%),Vietnam,Thailand,0.08966132688767953
+336,336,Trade Tariff (%),Vietnam,Rest of Asia,0.31834426099086094
+336,336,Trade Tariff (%),Vietnam,Rest of World,0.29355623497548256
+336,336,Trade Tariff (%),South Korea,China,0.38545909923561494
+336,336,Trade Tariff (%),South Korea,Europe,0.19492560055142222
+336,336,Trade Tariff (%),South Korea,North America,0.35616379882827703
+336,336,Trade Tariff (%),South Korea,Malaysia,0.08664518560824058
+336,336,Trade Tariff (%),South Korea,Vietnam,0.2685755991623942
+336,336,Trade Tariff (%),South Korea,India,0.2650376343098184
+336,336,Trade Tariff (%),South Korea,Thailand,0.24352652467934977
+336,336,Trade Tariff (%),South Korea,Rest of Asia,0.4946301562420362
+336,336,Trade Tariff (%),South Korea,Rest of World,0.3770519291023091
+336,336,Trade Tariff (%),India,China,0.030332094580342694
+336,336,Trade Tariff (%),India,Europe,0.49986324785186814
+336,336,Trade Tariff (%),India,North America,0.07421865549775014
+336,336,Trade Tariff (%),India,Malaysia,0.11492007646102909
+336,336,Trade Tariff (%),India,Vietnam,0.33861393902196085
+336,336,Trade Tariff (%),India,South Korea,0.053969346046045474
+336,336,Trade Tariff (%),India,Thailand,0.045839704643355905
+336,336,Trade Tariff (%),India,Rest of Asia,0.24272823886304468
+336,336,Trade Tariff (%),India,Rest of World,0.446288294490296
+336,336,Trade Tariff (%),Thailand,China,0.41197054481053097
+336,336,Trade Tariff (%),Thailand,Europe,0.14971065995525895
+336,336,Trade Tariff (%),Thailand,North America,0.07137490937347823
+336,336,Trade Tariff (%),Thailand,Malaysia,0.09074993149092281
+336,336,Trade Tariff (%),Thailand,Vietnam,0.10864657254861604
+336,336,Trade Tariff (%),Thailand,South Korea,0.13115571246125657
+336,336,Trade Tariff (%),Thailand,India,0.4617531455987255
+336,336,Trade Tariff (%),Thailand,Rest of Asia,0.09137209546874353
+336,336,Trade Tariff (%),Thailand,Rest of World,0.4791308517031421
+336,336,Trade Tariff (%),Rest of Asia,China,0.00598102713365356
+336,336,Trade Tariff (%),Rest of Asia,Europe,0.4613529651185057
+336,336,Trade Tariff (%),Rest of Asia,North America,0.3405465423991265
+336,336,Trade Tariff (%),Rest of Asia,Malaysia,0.2730423511269334
+336,336,Trade Tariff (%),Rest of Asia,Vietnam,0.07514239108300874
+336,336,Trade Tariff (%),Rest of Asia,South Korea,0.4989866761096486
+336,336,Trade Tariff (%),Rest of Asia,India,0.17188143585689025
+336,336,Trade Tariff (%),Rest of Asia,Thailand,0.1188512780152165
+336,336,Trade Tariff (%),Rest of Asia,Rest of World,0.22702080226510624
+336,336,Trade Tariff (%),Rest of World,China,0.02814320618222732
+336,336,Trade Tariff (%),Rest of World,Europe,0.08126769790113025
+336,336,Trade Tariff (%),Rest of World,North America,0.30889768193796435
+336,336,Trade Tariff (%),Rest of World,Malaysia,0.08050855608951102
+336,336,Trade Tariff (%),Rest of World,Vietnam,0.3229886175602375
+336,336,Trade Tariff (%),Rest of World,South Korea,0.006530552054627825
+336,336,Trade Tariff (%),Rest of World,India,0.3035306713904986
+336,336,Trade Tariff (%),Rest of World,Thailand,0.4750387402409293
+336,336,Trade Tariff (%),Rest of World,Rest of Asia,0.17230759095414866
+336,336,Max Premium (USD/W),,China,0.12439592229625594
+336,336,Max Premium (USD/W),,Europe,0.11261848106968327
+336,336,Max Premium (USD/W),,North America,0.13814214251699558
+336,336,Max Premium (USD/W),,Malaysia,0.04322127797726731
+336,336,Max Premium (USD/W),,Vietnam,0.09902614095019797
+336,336,Max Premium (USD/W),,South Korea,0.12345647294224546
+336,336,Max Premium (USD/W),,India,0.04127904025374951
+336,336,Max Premium (USD/W),,Thailand,0.14032333921384021
+336,336,Max Premium (USD/W),,Rest of Asia,0.054625692922564695
+336,336,Max Premium (USD/W),,Rest of World,0.12486657340712494
+336,336,Production Capacity Module (GW),China,,862.2771607764212
+336,336,Production Capacity Module (GW),Europe,,22.247970176223504
+336,336,Production Capacity Module (GW),North America,,24.647306904667186
+336,336,Production Capacity Module (GW),Malaysia,,21.27666471724654
+336,336,Production Capacity Module (GW),Vietnam,,34.31474572483676
+336,336,Production Capacity Module (GW),South Korea,,4.861597189225989
+336,336,Production Capacity Module (GW),India,,35.883425412803376
+336,336,Production Capacity Module (GW),Thailand,,30.2822319301816
+336,336,Production Capacity Module (GW),Rest of Asia,,0.0
+336,336,Production Capacity Module (GW),Rest of World,,281.56796385445045
+336,336,Utilization Rate Max,China,,0.8534020265144935
+336,336,Utilization Rate Max,Europe,,0.9586444758937566
+336,336,Utilization Rate Max,North America,,0.8587648808750177
+336,336,Utilization Rate Max,Malaysia,,0.9664154116563141
+336,336,Utilization Rate Max,Vietnam,,0.9410154871977279
+336,336,Utilization Rate Max,South Korea,,0.886534305010366
+336,336,Utilization Rate Max,India,,0.939215891095696
+336,336,Utilization Rate Max,Thailand,,0.8089259036955295
+336,336,Utilization Rate Max,Rest of Asia,,0.8640336349772679
+336,336,Utilization Rate Max,Rest of World,,0.9080120442362035
+336,336,U1,,China,0.242025764880851
+336,336,U1,,Europe,0.5258203902453368
+336,336,U1,,North America,0.09826118813755429
+336,336,U1,,Malaysia,0.5898031960681747
+336,336,U1,,Vietnam,0.15664768233472226
+336,336,U1,,South Korea,0.13799867769091204
+336,336,U1,,India,0.07006869805147371
+336,336,U1,,Thailand,0.05449203967216129
+336,336,U1,,Rest of Asia,0.2264015545036178
+336,336,U1,,Rest of World,0.2420451893184066
+336,336,U2,,China,0.49271933194658135
+336,336,U2,,Europe,0.10094785691986154
+336,336,U2,,North America,0.4702047347867363
+336,336,U2,,Malaysia,0.15871079881480651
+336,336,U2,,Vietnam,0.540888490637083
+336,336,U2,,South Korea,0.48215979002349346
+336,336,U2,,India,0.885969418487973
+336,336,U2,,Thailand,0.46902152446537926
+336,336,U2,,Rest of Asia,0.5549371645965299
+336,336,U2,,Rest of World,0.4338647227772708
+336,336,U3,,China,0.26525490317256767
+336,336,U3,,Europe,0.37323175283480164
+336,336,U3,,North America,0.4315340770757095
+336,336,U3,,Malaysia,0.25148600511701874
+336,336,U3,,Vietnam,0.30246382702819474
+336,336,U3,,South Korea,0.3798415322855946
+336,336,U3,,India,0.04396188346055329
+336,336,U3,,Thailand,0.4764864358624594
+336,336,U3,,Rest of Asia,0.21866128089985237
+336,336,U3,,Rest of World,0.32409008790432264
+336,336,Assembly Cost - Electricity,Europe,,0.006003307315915876
+336,336,Assembly Cost - Labor,Europe,,0.025418681514998896
+336,336,Assembly Cost - Depreciation,Europe,,0.009996740074783631
+336,336,Assembly Cost - Operating Margin,Europe,,0.013168365849742014
+336,336,Assembly Cost - Maintenance,Europe,,0.0027660259413185445
+336,336,Assembly Cost - RD SGA,Europe,,0.01647108787623633

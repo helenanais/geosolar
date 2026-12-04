@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+324,324,Trade Tariff (%),China,Europe,0.10929528006238742
+324,324,Trade Tariff (%),China,North America,0.3267276935178924
+324,324,Trade Tariff (%),China,Malaysia,0.042285985443675456
+324,324,Trade Tariff (%),China,Vietnam,0.3020219953325411
+324,324,Trade Tariff (%),China,South Korea,0.0872160947491184
+324,324,Trade Tariff (%),China,India,0.308812366485055
+324,324,Trade Tariff (%),China,Thailand,0.40011562651283195
+324,324,Trade Tariff (%),China,Rest of Asia,0.03916898894251941
+324,324,Trade Tariff (%),China,Rest of World,0.06936592799041186
+324,324,Trade Tariff (%),Europe,China,0.46917774332225404
+324,324,Trade Tariff (%),Europe,North America,0.16576922854432458
+324,324,Trade Tariff (%),Europe,Malaysia,0.3803967949322099
+324,324,Trade Tariff (%),Europe,Vietnam,0.46804234116599874
+324,324,Trade Tariff (%),Europe,South Korea,0.23584332138452396
+324,324,Trade Tariff (%),Europe,India,0.42978646954717326
+324,324,Trade Tariff (%),Europe,Thailand,0.037084190167334774
+324,324,Trade Tariff (%),Europe,Rest of Asia,0.4201396778340389
+324,324,Trade Tariff (%),Europe,Rest of World,0.2654171114158743
+324,324,Trade Tariff (%),North America,China,0.4001791901435729
+324,324,Trade Tariff (%),North America,Europe,0.2733583091477245
+324,324,Trade Tariff (%),North America,Malaysia,0.345109955112428
+324,324,Trade Tariff (%),North America,Vietnam,0.16460480104684866
+324,324,Trade Tariff (%),North America,South Korea,0.3637662942543445
+324,324,Trade Tariff (%),North America,India,0.22689907466632075
+324,324,Trade Tariff (%),North America,Thailand,0.16957957510974625
+324,324,Trade Tariff (%),North America,Rest of Asia,0.43285399405373415
+324,324,Trade Tariff (%),North America,Rest of World,0.07637507788845876
+324,324,Trade Tariff (%),Malaysia,China,0.2553044807908932
+324,324,Trade Tariff (%),Malaysia,Europe,0.3108488182431051
+324,324,Trade Tariff (%),Malaysia,North America,0.47240237378568345
+324,324,Trade Tariff (%),Malaysia,Vietnam,0.06413961402450818
+324,324,Trade Tariff (%),Malaysia,South Korea,0.1562477755938892
+324,324,Trade Tariff (%),Malaysia,India,0.4442681255645351
+324,324,Trade Tariff (%),Malaysia,Thailand,0.04628067329196561
+324,324,Trade Tariff (%),Malaysia,Rest of Asia,0.27519292409497226
+324,324,Trade Tariff (%),Malaysia,Rest of World,0.4002084943375707
+324,324,Trade Tariff (%),Vietnam,China,0.009399180390199824
+324,324,Trade Tariff (%),Vietnam,Europe,0.37878008329233304
+324,324,Trade Tariff (%),Vietnam,North America,0.07558144042946086
+324,324,Trade Tariff (%),Vietnam,Malaysia,0.4802167041505028
+324,324,Trade Tariff (%),Vietnam,South Korea,0.011314051164081684
+324,324,Trade Tariff (%),Vietnam,India,0.48889075387495146
+324,324,Trade Tariff (%),Vietnam,Thailand,0.04516808566200975
+324,324,Trade Tariff (%),Vietnam,Rest of Asia,0.2354449598622952
+324,324,Trade Tariff (%),Vietnam,Rest of World,0.4742376918590463
+324,324,Trade Tariff (%),South Korea,China,0.439754160422336
+324,324,Trade Tariff (%),South Korea,Europe,0.42027459049528093
+324,324,Trade Tariff (%),South Korea,North America,0.3687508315156358
+324,324,Trade Tariff (%),South Korea,Malaysia,0.10239222529093023
+324,324,Trade Tariff (%),South Korea,Vietnam,0.20025478016092324
+324,324,Trade Tariff (%),South Korea,India,0.10680717634396741
+324,324,Trade Tariff (%),South Korea,Thailand,0.09622154598729998
+324,324,Trade Tariff (%),South Korea,Rest of Asia,0.25811864817158675
+324,324,Trade Tariff (%),South Korea,Rest of World,0.10234526808460304
+324,324,Trade Tariff (%),India,China,0.3712271068680907
+324,324,Trade Tariff (%),India,Europe,0.0008285183368401672
+324,324,Trade Tariff (%),India,North America,0.3495951899595215
+324,324,Trade Tariff (%),India,Malaysia,0.39343188620009517
+324,324,Trade Tariff (%),India,Vietnam,0.07021200775189629
+324,324,Trade Tariff (%),India,South Korea,0.022527005109684195
+324,324,Trade Tariff (%),India,Thailand,0.11677080727659539
+324,324,Trade Tariff (%),India,Rest of Asia,0.35277804551408726
+324,324,Trade Tariff (%),India,Rest of World,0.4622342191869056
+324,324,Trade Tariff (%),Thailand,China,0.0006999205897024185
+324,324,Trade Tariff (%),Thailand,Europe,0.15765367132182162
+324,324,Trade Tariff (%),Thailand,North America,0.24495373731066145
+324,324,Trade Tariff (%),Thailand,Malaysia,0.06272948710117238
+324,324,Trade Tariff (%),Thailand,Vietnam,0.304635998099013
+324,324,Trade Tariff (%),Thailand,South Korea,0.22516900071322588
+324,324,Trade Tariff (%),Thailand,India,0.2764423827525687
+324,324,Trade Tariff (%),Thailand,Rest of Asia,0.2340524060754806
+324,324,Trade Tariff (%),Thailand,Rest of World,0.34505194194827016
+324,324,Trade Tariff (%),Rest of Asia,China,0.154180229763482
+324,324,Trade Tariff (%),Rest of Asia,Europe,0.10155798409114586
+324,324,Trade Tariff (%),Rest of Asia,North America,0.3633460083546619
+324,324,Trade Tariff (%),Rest of Asia,Malaysia,0.49482684776307523
+324,324,Trade Tariff (%),Rest of Asia,Vietnam,0.397348067643788
+324,324,Trade Tariff (%),Rest of Asia,South Korea,0.41334291038032045
+324,324,Trade Tariff (%),Rest of Asia,India,0.4377166635757089
+324,324,Trade Tariff (%),Rest of Asia,Thailand,0.14956372608236385
+324,324,Trade Tariff (%),Rest of Asia,Rest of World,0.45742244415017197
+324,324,Trade Tariff (%),Rest of World,China,0.47018978168127706
+324,324,Trade Tariff (%),Rest of World,Europe,0.2386743096203155
+324,324,Trade Tariff (%),Rest of World,North America,0.2974072250609928
+324,324,Trade Tariff (%),Rest of World,Malaysia,0.11162811509591747
+324,324,Trade Tariff (%),Rest of World,Vietnam,0.42403356354453653
+324,324,Trade Tariff (%),Rest of World,South Korea,0.3219137876060309
+324,324,Trade Tariff (%),Rest of World,India,0.4873189149756992
+324,324,Trade Tariff (%),Rest of World,Thailand,0.2848763098261529
+324,324,Trade Tariff (%),Rest of World,Rest of Asia,0.4077345316904161
+324,324,Max Premium (USD/W),,China,0.07654265837596655
+324,324,Max Premium (USD/W),,Europe,0.1294126820695395
+324,324,Max Premium (USD/W),,North America,0.025957271398724557
+324,324,Max Premium (USD/W),,Malaysia,0.12124055096852045
+324,324,Max Premium (USD/W),,Vietnam,0.1266515016963361
+324,324,Max Premium (USD/W),,South Korea,0.11045154913014875
+324,324,Max Premium (USD/W),,India,0.025754455138999478
+324,324,Max Premium (USD/W),,Thailand,0.13330673109550262
+324,324,Max Premium (USD/W),,Rest of Asia,0.02729852882144853
+324,324,Max Premium (USD/W),,Rest of World,0.06634925298399821
+324,324,Production Capacity Module (GW),China,,1251.7128415440143
+324,324,Production Capacity Module (GW),Europe,,22.015935425143933
+324,324,Production Capacity Module (GW),North America,,29.531711409259504
+324,324,Production Capacity Module (GW),Malaysia,,23.264317104441897
+324,324,Production Capacity Module (GW),Vietnam,,29.24846038371836
+324,324,Production Capacity Module (GW),South Korea,,4.972217735378302
+324,324,Production Capacity Module (GW),India,,38.796152803080346
+324,324,Production Capacity Module (GW),Thailand,,21.653648958296415
+324,324,Production Capacity Module (GW),Rest of Asia,,0.0
+324,324,Production Capacity Module (GW),Rest of World,,279.97350045547086
+324,324,Utilization Rate Max,China,,0.9173299013001693
+324,324,Utilization Rate Max,Europe,,0.9703222990535603
+324,324,Utilization Rate Max,North America,,0.8192935831568495
+324,324,Utilization Rate Max,Malaysia,,0.9962883899197581
+324,324,Utilization Rate Max,Vietnam,,0.903881042427881
+324,324,Utilization Rate Max,South Korea,,0.891613738200933
+324,324,Utilization Rate Max,India,,0.9018550959664471
+324,324,Utilization Rate Max,Thailand,,0.8337487872065311
+324,324,Utilization Rate Max,Rest of Asia,,0.825293922454319
+324,324,Utilization Rate Max,Rest of World,,0.9760462217296095
+324,324,U1,,China,0.09542991899246367
+324,324,U1,,Europe,0.3958910686339629
+324,324,U1,,North America,0.27705431112624945
+324,324,U1,,Malaysia,0.30765230913877867
+324,324,U1,,Vietnam,0.414494391732512
+324,324,U1,,South Korea,0.5541916311293914
+324,324,U1,,India,0.32219651640902935
+324,324,U1,,Thailand,0.5359619007270889
+324,324,U1,,Rest of Asia,0.4668118948837877
+324,324,U1,,Rest of World,0.42144231159008916
+324,324,U2,,China,0.8131937171950734
+324,324,U2,,Europe,0.4186416601257255
+324,324,U2,,North America,0.4549982985149069
+324,324,U2,,Malaysia,0.49743233714395396
+324,324,U2,,Vietnam,0.43647573724840916
+324,324,U2,,South Korea,0.3775935084279649
+324,324,U2,,India,0.11943988224683041
+324,324,U2,,Thailand,0.06566903418620433
+324,324,U2,,Rest of Asia,0.3881225298336017
+324,324,U2,,Rest of World,0.5654623960115995
+324,324,U3,,China,0.09137636381246297
+324,324,U3,,Europe,0.18546727124031165
+324,324,U3,,North America,0.2679473903588437
+324,324,U3,,Malaysia,0.19491535371726734
+324,324,U3,,Vietnam,0.1490298710190788
+324,324,U3,,South Korea,0.06821486044264363
+324,324,U3,,India,0.5583636013441402
+324,324,U3,,Thailand,0.39836906508670683
+324,324,U3,,Rest of Asia,0.14506557528261071
+324,324,U3,,Rest of World,0.013095292398311252
+324,324,Assembly Cost - Electricity,Europe,,0.005700351424928142
+324,324,Assembly Cost - Labor,Europe,,0.02169090782484344
+324,324,Assembly Cost - Depreciation,Europe,,0.007299582427080408
+324,324,Assembly Cost - Operating Margin,Europe,,0.012896647129287333
+324,324,Assembly Cost - Maintenance,Europe,,0.0026071689133509565
+324,324,Assembly Cost - RD SGA,Europe,,0.014558868752984122

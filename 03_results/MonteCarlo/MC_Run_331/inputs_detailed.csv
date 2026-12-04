@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+331,331,Trade Tariff (%),China,Europe,0.37323513481415577
+331,331,Trade Tariff (%),China,North America,0.15850696610316733
+331,331,Trade Tariff (%),China,Malaysia,0.24728994374977292
+331,331,Trade Tariff (%),China,Vietnam,0.11453018511663415
+331,331,Trade Tariff (%),China,South Korea,0.33919750741812765
+331,331,Trade Tariff (%),China,India,0.039352583742715164
+331,331,Trade Tariff (%),China,Thailand,0.009595885672406879
+331,331,Trade Tariff (%),China,Rest of Asia,0.24316107766801437
+331,331,Trade Tariff (%),China,Rest of World,0.09459878367893709
+331,331,Trade Tariff (%),Europe,China,0.10969039672181319
+331,331,Trade Tariff (%),Europe,North America,0.3757239743944214
+331,331,Trade Tariff (%),Europe,Malaysia,0.20955556665128466
+331,331,Trade Tariff (%),Europe,Vietnam,0.12545062833582432
+331,331,Trade Tariff (%),Europe,South Korea,0.13762735212457045
+331,331,Trade Tariff (%),Europe,India,0.0007234810499076039
+331,331,Trade Tariff (%),Europe,Thailand,0.03676487726338046
+331,331,Trade Tariff (%),Europe,Rest of Asia,0.14968040066459332
+331,331,Trade Tariff (%),Europe,Rest of World,0.41248112055463954
+331,331,Trade Tariff (%),North America,China,0.3875915931577418
+331,331,Trade Tariff (%),North America,Europe,0.12705741365055573
+331,331,Trade Tariff (%),North America,Malaysia,0.293402469987017
+331,331,Trade Tariff (%),North America,Vietnam,0.3433366359702659
+331,331,Trade Tariff (%),North America,South Korea,0.4862798534861954
+331,331,Trade Tariff (%),North America,India,0.12617466138785283
+331,331,Trade Tariff (%),North America,Thailand,0.16902510885113237
+331,331,Trade Tariff (%),North America,Rest of Asia,0.05412601770630149
+331,331,Trade Tariff (%),North America,Rest of World,0.13866310932273684
+331,331,Trade Tariff (%),Malaysia,China,0.32826216576076545
+331,331,Trade Tariff (%),Malaysia,Europe,0.12617087223124263
+331,331,Trade Tariff (%),Malaysia,North America,0.154634204159468
+331,331,Trade Tariff (%),Malaysia,Vietnam,0.4976326215919212
+331,331,Trade Tariff (%),Malaysia,South Korea,0.38864536880845457
+331,331,Trade Tariff (%),Malaysia,India,0.31546846649631033
+331,331,Trade Tariff (%),Malaysia,Thailand,0.42872440204763534
+331,331,Trade Tariff (%),Malaysia,Rest of Asia,0.08752049026455122
+331,331,Trade Tariff (%),Malaysia,Rest of World,0.09536992364331592
+331,331,Trade Tariff (%),Vietnam,China,0.153760248443281
+331,331,Trade Tariff (%),Vietnam,Europe,0.23067063227884116
+331,331,Trade Tariff (%),Vietnam,North America,0.06375806617051161
+331,331,Trade Tariff (%),Vietnam,Malaysia,0.45863280929046374
+331,331,Trade Tariff (%),Vietnam,South Korea,0.1645716847558597
+331,331,Trade Tariff (%),Vietnam,India,0.30084594804157244
+331,331,Trade Tariff (%),Vietnam,Thailand,0.07433054221628782
+331,331,Trade Tariff (%),Vietnam,Rest of Asia,0.36403369189666696
+331,331,Trade Tariff (%),Vietnam,Rest of World,0.1009504729965251
+331,331,Trade Tariff (%),South Korea,China,0.3942597521559258
+331,331,Trade Tariff (%),South Korea,Europe,0.4123026462305273
+331,331,Trade Tariff (%),South Korea,North America,0.40128984664571454
+331,331,Trade Tariff (%),South Korea,Malaysia,0.31913720154229164
+331,331,Trade Tariff (%),South Korea,Vietnam,0.15866303158800354
+331,331,Trade Tariff (%),South Korea,India,0.021155235076553314
+331,331,Trade Tariff (%),South Korea,Thailand,0.28467337085445177
+331,331,Trade Tariff (%),South Korea,Rest of Asia,0.4636170983214369
+331,331,Trade Tariff (%),South Korea,Rest of World,0.022781316040967226
+331,331,Trade Tariff (%),India,China,0.33709433189565
+331,331,Trade Tariff (%),India,Europe,0.14615819078802067
+331,331,Trade Tariff (%),India,North America,0.09149116307016408
+331,331,Trade Tariff (%),India,Malaysia,0.06443467212104548
+331,331,Trade Tariff (%),India,Vietnam,0.13268716184740403
+331,331,Trade Tariff (%),India,South Korea,0.39248406576715833
+331,331,Trade Tariff (%),India,Thailand,0.49757051935884183
+331,331,Trade Tariff (%),India,Rest of Asia,0.3280800593598805
+331,331,Trade Tariff (%),India,Rest of World,0.2060867577028943
+331,331,Trade Tariff (%),Thailand,China,0.11439830968833126
+331,331,Trade Tariff (%),Thailand,Europe,0.4229543157134687
+331,331,Trade Tariff (%),Thailand,North America,0.039580616024853854
+331,331,Trade Tariff (%),Thailand,Malaysia,0.2387825439784959
+331,331,Trade Tariff (%),Thailand,Vietnam,0.11689466744598476
+331,331,Trade Tariff (%),Thailand,South Korea,0.09582918897307713
+331,331,Trade Tariff (%),Thailand,India,0.22997171802088778
+331,331,Trade Tariff (%),Thailand,Rest of Asia,0.34110762809498085
+331,331,Trade Tariff (%),Thailand,Rest of World,0.38604489497548683
+331,331,Trade Tariff (%),Rest of Asia,China,0.24893914956466168
+331,331,Trade Tariff (%),Rest of Asia,Europe,0.17164436088873208
+331,331,Trade Tariff (%),Rest of Asia,North America,0.09934134889226853
+331,331,Trade Tariff (%),Rest of Asia,Malaysia,0.24908509631067588
+331,331,Trade Tariff (%),Rest of Asia,Vietnam,0.00026125416567623905
+331,331,Trade Tariff (%),Rest of Asia,South Korea,0.4534748739734213
+331,331,Trade Tariff (%),Rest of Asia,India,0.10300739801803216
+331,331,Trade Tariff (%),Rest of Asia,Thailand,0.07155117007203232
+331,331,Trade Tariff (%),Rest of Asia,Rest of World,0.03149800571533995
+331,331,Trade Tariff (%),Rest of World,China,0.32757423905256977
+331,331,Trade Tariff (%),Rest of World,Europe,0.24781515620605615
+331,331,Trade Tariff (%),Rest of World,North America,0.10575116301585824
+331,331,Trade Tariff (%),Rest of World,Malaysia,0.2185714445042531
+331,331,Trade Tariff (%),Rest of World,Vietnam,0.421826209724615
+331,331,Trade Tariff (%),Rest of World,South Korea,0.07251956498860401
+331,331,Trade Tariff (%),Rest of World,India,0.2214546050977665
+331,331,Trade Tariff (%),Rest of World,Thailand,0.12071784651892903
+331,331,Trade Tariff (%),Rest of World,Rest of Asia,0.2473212396930013
+331,331,Max Premium (USD/W),,China,0.03436740975555472
+331,331,Max Premium (USD/W),,Europe,0.024852702065165166
+331,331,Max Premium (USD/W),,North America,0.06821581470474386
+331,331,Max Premium (USD/W),,Malaysia,0.030630081205659323
+331,331,Max Premium (USD/W),,Vietnam,0.13342136638341712
+331,331,Max Premium (USD/W),,South Korea,0.06054505342957828
+331,331,Max Premium (USD/W),,India,0.1165975973967386
+331,331,Max Premium (USD/W),,Thailand,0.0772092112258638
+331,331,Max Premium (USD/W),,Rest of Asia,0.04535764446862256
+331,331,Max Premium (USD/W),,Rest of World,0.09310288854851673
+331,331,Production Capacity Module (GW),China,,1077.6821499384644
+331,331,Production Capacity Module (GW),Europe,,29.824306918475568
+331,331,Production Capacity Module (GW),North America,,21.382237423672724
+331,331,Production Capacity Module (GW),Malaysia,,17.498938987494828
+331,331,Production Capacity Module (GW),Vietnam,,37.97118975032389
+331,331,Production Capacity Module (GW),South Korea,,6.236823845326252
+331,331,Production Capacity Module (GW),India,,34.32302686693774
+331,331,Production Capacity Module (GW),Thailand,,21.814210899128945
+331,331,Production Capacity Module (GW),Rest of Asia,,0.0
+331,331,Production Capacity Module (GW),Rest of World,,277.5541943679072
+331,331,Utilization Rate Max,China,,0.978967644000033
+331,331,Utilization Rate Max,Europe,,0.9840317974404804
+331,331,Utilization Rate Max,North America,,0.908222373038599
+331,331,Utilization Rate Max,Malaysia,,0.8166168634489287
+331,331,Utilization Rate Max,Vietnam,,0.9493474620757332
+331,331,Utilization Rate Max,South Korea,,0.9997878617217346
+331,331,Utilization Rate Max,India,,0.8956215709014737
+331,331,Utilization Rate Max,Thailand,,0.9288977465954663
+331,331,Utilization Rate Max,Rest of Asia,,0.9167449424224969
+331,331,Utilization Rate Max,Rest of World,,0.9374540794127737
+331,331,U1,,China,0.5359619007270889
+331,331,U1,,Europe,0.4668118948837877
+331,331,U1,,North America,0.42144231159008916
+331,331,U1,,Malaysia,0.6030461591450005
+331,331,U1,,Vietnam,0.47216715546011384
+331,331,U1,,South Korea,0.242025764880851
+331,331,U1,,India,0.5258203902453368
+331,331,U1,,Thailand,0.09826118813755429
+331,331,U1,,Rest of Asia,0.5898031960681747
+331,331,U1,,Rest of World,0.15664768233472226
+331,331,U2,,China,0.06566903418620433
+331,331,U2,,Europe,0.3881225298336017
+331,331,U2,,North America,0.5654623960115995
+331,331,U2,,Malaysia,0.08226426028938626
+331,331,U2,,Vietnam,0.013222206550788316
+331,331,U2,,South Korea,0.49271933194658135
+331,331,U2,,India,0.10094785691986154
+331,331,U2,,Thailand,0.4702047347867363
+331,331,U2,,Rest of Asia,0.15871079881480651
+331,331,U2,,Rest of World,0.540888490637083
+331,331,U3,,China,0.39836906508670683
+331,331,U3,,Europe,0.14506557528261071
+331,331,U3,,North America,0.013095292398311252
+331,331,U3,,Malaysia,0.31468958056561325
+331,331,U3,,Vietnam,0.5146106379890978
+331,331,U3,,South Korea,0.26525490317256767
+331,331,U3,,India,0.37323175283480164
+331,331,U3,,Thailand,0.4315340770757095
+331,331,U3,,Rest of Asia,0.25148600511701874
+331,331,U3,,Rest of World,0.30246382702819474
+331,331,Assembly Cost - Electricity,Europe,,0.005339465880605922
+331,331,Assembly Cost - Labor,Europe,,0.029481091667175687
+331,331,Assembly Cost - Depreciation,Europe,,0.008128493612257894
+331,331,Assembly Cost - Operating Margin,Europe,,0.011982748006280299
+331,331,Assembly Cost - Maintenance,Europe,,0.00234699445257062
+331,331,Assembly Cost - RD SGA,Europe,,0.01480201826853422

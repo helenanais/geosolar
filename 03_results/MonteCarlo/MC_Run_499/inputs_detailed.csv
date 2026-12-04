@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+499,499,Trade Tariff (%),China,Europe,0.43397518276324304
+499,499,Trade Tariff (%),China,North America,0.12843062174654835
+499,499,Trade Tariff (%),China,Malaysia,0.13396142762184815
+499,499,Trade Tariff (%),China,Vietnam,0.3569738140213496
+499,499,Trade Tariff (%),China,South Korea,0.35796740125992516
+499,499,Trade Tariff (%),China,India,0.048300939555299294
+499,499,Trade Tariff (%),China,Thailand,0.27760538836423065
+499,499,Trade Tariff (%),China,Rest of Asia,0.0366610939779477
+499,499,Trade Tariff (%),China,Rest of World,0.29553248419486733
+499,499,Trade Tariff (%),Europe,China,0.0447855518320302
+499,499,Trade Tariff (%),Europe,North America,0.14186325231950458
+499,499,Trade Tariff (%),Europe,Malaysia,0.36414892020252193
+499,499,Trade Tariff (%),Europe,Vietnam,0.4501326079139742
+499,499,Trade Tariff (%),Europe,South Korea,0.36629504262368173
+499,499,Trade Tariff (%),Europe,India,0.05010230287477102
+499,499,Trade Tariff (%),Europe,Thailand,0.36487871292633883
+499,499,Trade Tariff (%),Europe,Rest of Asia,0.07606182249547261
+499,499,Trade Tariff (%),Europe,Rest of World,0.08798121313206358
+499,499,Trade Tariff (%),North America,China,0.4876038604606673
+499,499,Trade Tariff (%),North America,Europe,0.2243255451250143
+499,499,Trade Tariff (%),North America,Malaysia,0.29078247088691306
+499,499,Trade Tariff (%),North America,Vietnam,0.32430749495425565
+499,499,Trade Tariff (%),North America,South Korea,0.19700049227759675
+499,499,Trade Tariff (%),North America,India,0.49948063626486255
+499,499,Trade Tariff (%),North America,Thailand,0.21532321695864348
+499,499,Trade Tariff (%),North America,Rest of Asia,0.1495274628793018
+499,499,Trade Tariff (%),North America,Rest of World,0.18832119742632114
+499,499,Trade Tariff (%),Malaysia,China,0.4682806892197814
+499,499,Trade Tariff (%),Malaysia,Europe,0.3982248169434044
+499,499,Trade Tariff (%),Malaysia,North America,0.15878727510716695
+499,499,Trade Tariff (%),Malaysia,Vietnam,0.019094627876639514
+499,499,Trade Tariff (%),Malaysia,South Korea,0.14245269851193287
+499,499,Trade Tariff (%),Malaysia,India,0.4788468973764306
+499,499,Trade Tariff (%),Malaysia,Thailand,0.17807127653351884
+499,499,Trade Tariff (%),Malaysia,Rest of Asia,0.33224347838505625
+499,499,Trade Tariff (%),Malaysia,Rest of World,0.3208694350892389
+499,499,Trade Tariff (%),Vietnam,China,0.19101161820407447
+499,499,Trade Tariff (%),Vietnam,Europe,0.2135006153210725
+499,499,Trade Tariff (%),Vietnam,North America,0.44318874313208356
+499,499,Trade Tariff (%),Vietnam,Malaysia,0.20547828889166903
+499,499,Trade Tariff (%),Vietnam,South Korea,0.06692706578556262
+499,499,Trade Tariff (%),Vietnam,India,0.09859129689556922
+499,499,Trade Tariff (%),Vietnam,Thailand,0.0990357957095162
+499,499,Trade Tariff (%),Vietnam,Rest of Asia,0.320120539006732
+499,499,Trade Tariff (%),Vietnam,Rest of World,0.18836596358459057
+499,499,Trade Tariff (%),South Korea,China,0.41785192901374957
+499,499,Trade Tariff (%),South Korea,Europe,0.03923429878363838
+499,499,Trade Tariff (%),South Korea,North America,0.3188594182279204
+499,499,Trade Tariff (%),South Korea,Malaysia,0.21120730549041722
+499,499,Trade Tariff (%),South Korea,Vietnam,0.22957687843122904
+499,499,Trade Tariff (%),South Korea,India,0.29136054911416676
+499,499,Trade Tariff (%),South Korea,Thailand,0.4765697520520814
+499,499,Trade Tariff (%),South Korea,Rest of Asia,0.090311850262705
+499,499,Trade Tariff (%),South Korea,Rest of World,0.006466632653097271
+499,499,Trade Tariff (%),India,China,0.08425534604594054
+499,499,Trade Tariff (%),India,Europe,0.40508486981622327
+499,499,Trade Tariff (%),India,North America,0.4986666776478729
+499,499,Trade Tariff (%),India,Malaysia,0.0638649654596542
+499,499,Trade Tariff (%),India,Vietnam,0.36187640897826606
+499,499,Trade Tariff (%),India,South Korea,0.3564825952843692
+499,499,Trade Tariff (%),India,Thailand,0.27307139914920014
+499,499,Trade Tariff (%),India,Rest of Asia,0.19559350403268144
+499,499,Trade Tariff (%),India,Rest of World,0.3158212665255929
+499,499,Trade Tariff (%),Thailand,China,0.47435142651748785
+499,499,Trade Tariff (%),Thailand,Europe,0.0854153877750497
+499,499,Trade Tariff (%),Thailand,North America,0.018836077669049267
+499,499,Trade Tariff (%),Thailand,Malaysia,0.1314657850622883
+499,499,Trade Tariff (%),Thailand,Vietnam,0.30270263047828205
+499,499,Trade Tariff (%),Thailand,South Korea,0.36932367605535027
+499,499,Trade Tariff (%),Thailand,India,0.4014286671806932
+499,499,Trade Tariff (%),Thailand,Rest of Asia,0.308757825574891
+499,499,Trade Tariff (%),Thailand,Rest of World,0.2364014603809606
+499,499,Trade Tariff (%),Rest of Asia,China,0.13706122948565563
+499,499,Trade Tariff (%),Rest of Asia,Europe,0.10944949272012805
+499,499,Trade Tariff (%),Rest of Asia,North America,0.19360075548417732
+499,499,Trade Tariff (%),Rest of Asia,Malaysia,0.2860578536443856
+499,499,Trade Tariff (%),Rest of Asia,Vietnam,0.3872665640166989
+499,499,Trade Tariff (%),Rest of Asia,South Korea,0.4723222087600933
+499,499,Trade Tariff (%),Rest of Asia,India,0.435233419731199
+499,499,Trade Tariff (%),Rest of Asia,Thailand,0.09374526913777426
+499,499,Trade Tariff (%),Rest of Asia,Rest of World,0.1609939725214486
+499,499,Trade Tariff (%),Rest of World,China,0.2834834357649359
+499,499,Trade Tariff (%),Rest of World,Europe,0.48561778696875
+499,499,Trade Tariff (%),Rest of World,North America,0.17809125815058446
+499,499,Trade Tariff (%),Rest of World,Malaysia,0.48419751988153104
+499,499,Trade Tariff (%),Rest of World,Vietnam,0.09166083791986146
+499,499,Trade Tariff (%),Rest of World,South Korea,0.31983565411254333
+499,499,Trade Tariff (%),Rest of World,India,0.3508547157755401
+499,499,Trade Tariff (%),Rest of World,Thailand,0.25710343477132425
+499,499,Trade Tariff (%),Rest of World,Rest of Asia,0.22882636741729823
+499,499,Max Premium (USD/W),,China,0.03972853750407663
+499,499,Max Premium (USD/W),,Europe,0.12706943930780243
+499,499,Max Premium (USD/W),,North America,0.11930586159495403
+499,499,Max Premium (USD/W),,Malaysia,0.14746885600870216
+499,499,Max Premium (USD/W),,Vietnam,0.07075557565897589
+499,499,Max Premium (USD/W),,South Korea,0.028839523117538235
+499,499,Max Premium (USD/W),,India,0.11977804321722414
+499,499,Max Premium (USD/W),,Thailand,0.03657360187438434
+499,499,Max Premium (USD/W),,Rest of Asia,0.1020253004438278
+499,499,Max Premium (USD/W),,Rest of World,0.058253931943051354
+499,499,Production Capacity Module (GW),China,,1050.7769374568052
+499,499,Production Capacity Module (GW),Europe,,23.760784622286295
+499,499,Production Capacity Module (GW),North America,,23.97527731736976
+499,499,Production Capacity Module (GW),Malaysia,,17.742106261867313
+499,499,Production Capacity Module (GW),Vietnam,,35.15175415391686
+499,499,Production Capacity Module (GW),South Korea,,5.128785502429995
+499,499,Production Capacity Module (GW),India,,37.45083600869193
+499,499,Production Capacity Module (GW),Thailand,,30.141676154014576
+499,499,Production Capacity Module (GW),Rest of Asia,,0.0
+499,499,Production Capacity Module (GW),Rest of World,,396.39119066973484
+499,499,Utilization Rate Max,China,,0.9616945459023782
+499,499,Utilization Rate Max,Europe,,0.9045751747583172
+499,499,Utilization Rate Max,North America,,0.9453144692025051
+499,499,Utilization Rate Max,Malaysia,,0.8626463703112323
+499,499,Utilization Rate Max,Vietnam,,0.9532391997570739
+499,499,Utilization Rate Max,South Korea,,0.8847717000241387
+499,499,Utilization Rate Max,India,,0.8188813051030943
+499,499,Utilization Rate Max,Thailand,,0.9497433679690779
+499,499,Utilization Rate Max,Rest of Asia,,0.8988492630106719
+499,499,Utilization Rate Max,Rest of World,,0.9958305894805218
+499,499,U1,,China,0.4806924408343027
+499,499,U1,,Europe,0.48781685476097997
+499,499,U1,,North America,0.2663315801002509
+499,499,U1,,Malaysia,0.057362401661188035
+499,499,U1,,Vietnam,0.019135503297438197
+499,499,U1,,South Korea,0.5996092832537352
+499,499,U1,,India,0.6225943041665593
+499,499,U1,,Thailand,0.8744170375717584
+499,499,U1,,Rest of Asia,0.009055910636412494
+499,499,U1,,Rest of World,0.20019327613156027
+499,499,U2,,China,0.3253252480115541
+499,499,U2,,Europe,0.04340129414965591
+499,499,U2,,North America,0.6582238362368196
+499,499,U2,,Malaysia,0.32491392777991274
+499,499,U2,,Vietnam,0.4261846137598995
+499,499,U2,,South Korea,0.24899100471708274
+499,499,U2,,India,0.21412014399619061
+499,499,U2,,Thailand,0.00649670626306318
+499,499,U2,,Rest of Asia,0.5891432039975927
+499,499,U2,,Rest of World,0.546948762667619
+499,499,U3,,China,0.19398231115414316
+499,499,U3,,Europe,0.4687818510893641
+499,499,U3,,North America,0.0754445836629295
+499,499,U3,,Malaysia,0.6177236705588991
+499,499,U3,,Vietnam,0.5546798829426622
+499,499,U3,,South Korea,0.15139971202918212
+499,499,U3,,India,0.1632855518372502
+499,499,U3,,Thailand,0.11908625616517847
+499,499,U3,,Rest of Asia,0.40180088536599484
+499,499,U3,,Rest of World,0.25285796120082077
+499,499,Assembly Cost - Electricity,Europe,,0.006101970496753657
+499,499,Assembly Cost - Labor,Europe,,0.025830164415487907
+499,499,Assembly Cost - Depreciation,Europe,,0.009122374018469845
+499,499,Assembly Cost - Operating Margin,Europe,,0.009171800473648203
+499,499,Assembly Cost - Maintenance,Europe,,0.0029853450263927278
+499,499,Assembly Cost - RD SGA,Europe,,0.014558231959184834

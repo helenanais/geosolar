@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+323,323,Trade Tariff (%),China,Europe,0.35042004221828993
+323,323,Trade Tariff (%),China,North America,0.23168401808463096
+323,323,Trade Tariff (%),China,Malaysia,0.02918045433112043
+323,323,Trade Tariff (%),China,Vietnam,0.05167872342980051
+323,323,Trade Tariff (%),China,South Korea,0.25509258690145836
+323,323,Trade Tariff (%),China,India,0.2713514070641327
+323,323,Trade Tariff (%),China,Thailand,0.13916445103096065
+323,323,Trade Tariff (%),China,Rest of Asia,0.24462725538503033
+323,323,Trade Tariff (%),China,Rest of World,0.4331732063884198
+323,323,Trade Tariff (%),Europe,China,0.13744623673742706
+323,323,Trade Tariff (%),Europe,North America,0.4864712254108896
+323,323,Trade Tariff (%),Europe,Malaysia,0.2042689985292938
+323,323,Trade Tariff (%),Europe,Vietnam,0.299010850918367
+323,323,Trade Tariff (%),Europe,South Korea,0.2691190216339767
+323,323,Trade Tariff (%),Europe,India,0.1879039315995662
+323,323,Trade Tariff (%),Europe,Thailand,0.36758800795831015
+323,323,Trade Tariff (%),Europe,Rest of Asia,0.4556553693463002
+323,323,Trade Tariff (%),Europe,Rest of World,0.25991956324605486
+323,323,Trade Tariff (%),North America,China,0.42543597382706144
+323,323,Trade Tariff (%),North America,Europe,0.2645378211517051
+323,323,Trade Tariff (%),North America,Malaysia,0.10166360478752978
+323,323,Trade Tariff (%),North America,Vietnam,0.22555758719470437
+323,323,Trade Tariff (%),North America,South Korea,0.2748694914947102
+323,323,Trade Tariff (%),North America,India,0.2592198677499698
+323,323,Trade Tariff (%),North America,Thailand,0.3771515106950612
+323,323,Trade Tariff (%),North America,Rest of Asia,0.13504146522302113
+323,323,Trade Tariff (%),North America,Rest of World,0.13853812215826328
+323,323,Trade Tariff (%),Malaysia,China,0.3101392434962644
+323,323,Trade Tariff (%),Malaysia,Europe,0.062070073216758004
+323,323,Trade Tariff (%),Malaysia,North America,0.1705196859344401
+323,323,Trade Tariff (%),Malaysia,Vietnam,0.46792076520916
+323,323,Trade Tariff (%),Malaysia,South Korea,0.27046367503456775
+323,323,Trade Tariff (%),Malaysia,India,0.14590120995087807
+323,323,Trade Tariff (%),Malaysia,Thailand,0.10348379168686084
+323,323,Trade Tariff (%),Malaysia,Rest of Asia,0.05457108440178671
+323,323,Trade Tariff (%),Malaysia,Rest of World,0.20589753680074163
+323,323,Trade Tariff (%),Vietnam,China,0.12837175014248747
+323,323,Trade Tariff (%),Vietnam,Europe,0.024497921087665353
+323,323,Trade Tariff (%),Vietnam,North America,0.4916195815901049
+323,323,Trade Tariff (%),Vietnam,Malaysia,0.1361849412756993
+323,323,Trade Tariff (%),Vietnam,South Korea,0.44953662310691356
+323,323,Trade Tariff (%),Vietnam,India,0.15881103226854515
+323,323,Trade Tariff (%),Vietnam,Thailand,0.41994971056839403
+323,323,Trade Tariff (%),Vietnam,Rest of Asia,0.3848800498356845
+323,323,Trade Tariff (%),Vietnam,Rest of World,0.32690509392019274
+323,323,Trade Tariff (%),South Korea,China,0.18284259822721732
+323,323,Trade Tariff (%),South Korea,Europe,0.282395262782045
+323,323,Trade Tariff (%),South Korea,North America,0.41058733927313473
+323,323,Trade Tariff (%),South Korea,Malaysia,0.10786274977730509
+323,323,Trade Tariff (%),South Korea,Vietnam,0.09352185648771238
+323,323,Trade Tariff (%),South Korea,India,0.43916835508719587
+323,323,Trade Tariff (%),South Korea,Thailand,0.3104117575908456
+323,323,Trade Tariff (%),South Korea,Rest of Asia,0.2965570172976989
+323,323,Trade Tariff (%),South Korea,Rest of World,0.14554152086858518
+323,323,Trade Tariff (%),India,China,0.36883387581533983
+323,323,Trade Tariff (%),India,Europe,0.07188880857837043
+323,323,Trade Tariff (%),India,North America,0.2309435509306243
+323,323,Trade Tariff (%),India,Malaysia,0.3583592235105807
+323,323,Trade Tariff (%),India,Vietnam,0.38601359673395863
+323,323,Trade Tariff (%),India,South Korea,0.21203241100678805
+323,323,Trade Tariff (%),India,Thailand,0.1204210442376113
+323,323,Trade Tariff (%),India,Rest of Asia,0.055954987791055066
+323,323,Trade Tariff (%),India,Rest of World,0.2749757117625868
+323,323,Trade Tariff (%),Thailand,China,0.35913823532085076
+323,323,Trade Tariff (%),Thailand,Europe,0.12499613318515668
+323,323,Trade Tariff (%),Thailand,North America,0.353378666730951
+323,323,Trade Tariff (%),Thailand,Malaysia,0.03737023938505635
+323,323,Trade Tariff (%),Thailand,Vietnam,0.14953387851030392
+323,323,Trade Tariff (%),Thailand,South Korea,0.03719913249622048
+323,323,Trade Tariff (%),Thailand,India,0.3457983314327379
+323,323,Trade Tariff (%),Thailand,Rest of Asia,0.2678306377644046
+323,323,Trade Tariff (%),Thailand,Rest of World,0.3395363535081123
+323,323,Trade Tariff (%),Rest of Asia,China,0.009796693305221815
+323,323,Trade Tariff (%),Rest of Asia,Europe,0.1117947751273552
+323,323,Trade Tariff (%),Rest of Asia,North America,0.22153818788727003
+323,323,Trade Tariff (%),Rest of Asia,Malaysia,0.35180262885094493
+323,323,Trade Tariff (%),Rest of Asia,Vietnam,0.4222490303735784
+323,323,Trade Tariff (%),Rest of Asia,South Korea,0.3834764544161064
+323,323,Trade Tariff (%),Rest of Asia,India,0.032043728783909486
+323,323,Trade Tariff (%),Rest of Asia,Thailand,0.0864889812410019
+323,323,Trade Tariff (%),Rest of Asia,Rest of World,0.32978304839527917
+323,323,Trade Tariff (%),Rest of World,China,0.43368216622729155
+323,323,Trade Tariff (%),Rest of World,Europe,0.23415852093654715
+323,323,Trade Tariff (%),Rest of World,North America,0.4924440516879028
+323,323,Trade Tariff (%),Rest of World,Malaysia,0.19333556355835185
+323,323,Trade Tariff (%),Rest of World,Vietnam,0.16750412709636353
+323,323,Trade Tariff (%),Rest of World,South Korea,0.17531790337179326
+323,323,Trade Tariff (%),Rest of World,India,0.21116607005859378
+323,323,Trade Tariff (%),Rest of World,Thailand,0.12975327527888803
+323,323,Trade Tariff (%),Rest of World,Rest of Asia,0.051104830172206794
+323,323,Max Premium (USD/W),,China,0.044720146171599126
+323,323,Max Premium (USD/W),,Europe,0.14869860143955319
+323,323,Max Premium (USD/W),,North America,0.09811253917077899
+323,323,Max Premium (USD/W),,Malaysia,0.122539372850238
+323,323,Max Premium (USD/W),,Vietnam,0.14575500223646806
+323,323,Max Premium (USD/W),,South Korea,0.0899363895603429
+323,323,Max Premium (USD/W),,India,0.11124937559776274
+323,323,Max Premium (USD/W),,Thailand,0.13831096850396477
+323,323,Max Premium (USD/W),,Rest of Asia,0.028936946660154287
+323,323,Max Premium (USD/W),,Rest of World,0.027049541225907043
+323,323,Production Capacity Module (GW),China,,936.4284596081882
+323,323,Production Capacity Module (GW),Europe,,28.89677712671202
+323,323,Production Capacity Module (GW),North America,,27.54897027241758
+323,323,Production Capacity Module (GW),Malaysia,,24.25915379330858
+323,323,Production Capacity Module (GW),Vietnam,,39.06753757278322
+323,323,Production Capacity Module (GW),South Korea,,5.864777981595351
+323,323,Production Capacity Module (GW),India,,43.65461354027436
+323,323,Production Capacity Module (GW),Thailand,,23.196371157863847
+323,323,Production Capacity Module (GW),Rest of Asia,,0.0
+323,323,Production Capacity Module (GW),Rest of World,,282.3757581280125
+323,323,Utilization Rate Max,China,,0.8671896886056913
+323,323,Utilization Rate Max,Europe,,0.9079017344147098
+323,323,Utilization Rate Max,North America,,0.9428508422192325
+323,323,Utilization Rate Max,Malaysia,,0.995795880905066
+323,323,Utilization Rate Max,Vietnam,,0.9808800569934879
+323,323,Utilization Rate Max,South Korea,,0.8357343563324072
+323,323,Utilization Rate Max,India,,0.9086659875929142
+323,323,Utilization Rate Max,Thailand,,0.8577948491108836
+323,323,Utilization Rate Max,Rest of Asia,,0.9035077080265229
+323,323,Utilization Rate Max,Rest of World,,0.993246588361844
+323,323,U1,,China,0.4897342388297785
+323,323,U1,,Europe,0.09542991899246367
+323,323,U1,,North America,0.3958910686339629
+323,323,U1,,Malaysia,0.27705431112624945
+323,323,U1,,Vietnam,0.30765230913877867
+323,323,U1,,South Korea,0.414494391732512
+323,323,U1,,India,0.5541916311293914
+323,323,U1,,Thailand,0.32219651640902935
+323,323,U1,,Rest of Asia,0.5359619007270889
+323,323,U1,,Rest of World,0.4668118948837877
+323,323,U2,,China,0.05551802801274396
+323,323,U2,,Europe,0.8131937171950734
+323,323,U2,,North America,0.4186416601257255
+323,323,U2,,Malaysia,0.4549982985149069
+323,323,U2,,Vietnam,0.49743233714395396
+323,323,U2,,South Korea,0.43647573724840916
+323,323,U2,,India,0.3775935084279649
+323,323,U2,,Thailand,0.11943988224683041
+323,323,U2,,Rest of Asia,0.06566903418620433
+323,323,U2,,Rest of World,0.3881225298336017
+323,323,U3,,China,0.4547477331574774
+323,323,U3,,Europe,0.09137636381246297
+323,323,U3,,North America,0.18546727124031165
+323,323,U3,,Malaysia,0.2679473903588437
+323,323,U3,,Vietnam,0.19491535371726734
+323,323,U3,,South Korea,0.1490298710190788
+323,323,U3,,India,0.06821486044264363
+323,323,U3,,Thailand,0.5583636013441402
+323,323,U3,,Rest of Asia,0.39836906508670683
+323,323,U3,,Rest of World,0.14506557528261071
+323,323,Assembly Cost - Electricity,Europe,,0.006059875532525649
+323,323,Assembly Cost - Labor,Europe,,0.027716736195955622
+323,323,Assembly Cost - Depreciation,Europe,,0.00947463699841283
+323,323,Assembly Cost - Operating Margin,Europe,,0.012367513178039607
+323,323,Assembly Cost - Maintenance,Europe,,0.0032910675527907246
+323,323,Assembly Cost - RD SGA,Europe,,0.013699936009182156

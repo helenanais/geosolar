@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+370,370,Trade Tariff (%),China,Europe,0.3400473911167955
+370,370,Trade Tariff (%),China,North America,0.21757218752394375
+370,370,Trade Tariff (%),China,Malaysia,0.05212093038705723
+370,370,Trade Tariff (%),China,Vietnam,0.04848111392193827
+370,370,Trade Tariff (%),China,South Korea,0.24521613918585583
+370,370,Trade Tariff (%),China,India,0.29138091146378303
+370,370,Trade Tariff (%),China,Thailand,0.13668326732608183
+370,370,Trade Tariff (%),China,Rest of Asia,0.37316058415294273
+370,370,Trade Tariff (%),China,Rest of World,0.2960617985859737
+370,370,Trade Tariff (%),Europe,China,0.3092130292046288
+370,370,Trade Tariff (%),Europe,North America,0.24086448285783024
+370,370,Trade Tariff (%),Europe,Malaysia,0.31966867593559734
+370,370,Trade Tariff (%),Europe,Vietnam,0.49358459910604907
+370,370,Trade Tariff (%),Europe,South Korea,0.39813089292474485
+370,370,Trade Tariff (%),Europe,India,0.3441012718479788
+370,370,Trade Tariff (%),Europe,Thailand,0.23440528169656982
+370,370,Trade Tariff (%),Europe,Rest of Asia,0.2829317224764533
+370,370,Trade Tariff (%),Europe,Rest of World,0.3556807318404619
+370,370,Trade Tariff (%),North America,China,0.32596476622391557
+370,370,Trade Tariff (%),North America,Europe,0.3391931692984447
+370,370,Trade Tariff (%),North America,Malaysia,0.4757708647752743
+370,370,Trade Tariff (%),North America,Vietnam,0.3950988125470086
+370,370,Trade Tariff (%),North America,South Korea,0.4410282591564355
+370,370,Trade Tariff (%),North America,India,0.14319239837348197
+370,370,Trade Tariff (%),North America,Thailand,0.16693739586481382
+370,370,Trade Tariff (%),North America,Rest of Asia,0.025199270623038783
+370,370,Trade Tariff (%),North America,Rest of World,0.3194326539895454
+370,370,Trade Tariff (%),Malaysia,China,0.1587521106075161
+370,370,Trade Tariff (%),Malaysia,Europe,0.2620237886712962
+370,370,Trade Tariff (%),Malaysia,North America,0.04741023269731476
+370,370,Trade Tariff (%),Malaysia,Vietnam,0.10263786580918799
+370,370,Trade Tariff (%),Malaysia,South Korea,0.4245741826951601
+370,370,Trade Tariff (%),Malaysia,India,0.3771300967126145
+370,370,Trade Tariff (%),Malaysia,Thailand,0.42290416285375776
+370,370,Trade Tariff (%),Malaysia,Rest of Asia,0.339795907081637
+370,370,Trade Tariff (%),Malaysia,Rest of World,0.46919868180885516
+370,370,Trade Tariff (%),Vietnam,China,0.35042118016854656
+370,370,Trade Tariff (%),Vietnam,Europe,0.49654664301333085
+370,370,Trade Tariff (%),Vietnam,North America,0.42218108261261694
+370,370,Trade Tariff (%),Vietnam,Malaysia,0.35490308012859345
+370,370,Trade Tariff (%),Vietnam,South Korea,0.04657816611980703
+370,370,Trade Tariff (%),Vietnam,India,0.0267476658320161
+370,370,Trade Tariff (%),Vietnam,Thailand,0.22373666067817694
+370,370,Trade Tariff (%),Vietnam,Rest of Asia,0.03953081115598028
+370,370,Trade Tariff (%),Vietnam,Rest of World,0.10149496479646203
+370,370,Trade Tariff (%),South Korea,China,0.38250228052549173
+370,370,Trade Tariff (%),South Korea,Europe,0.14005896235931375
+370,370,Trade Tariff (%),South Korea,North America,0.3690830233824446
+370,370,Trade Tariff (%),South Korea,Malaysia,0.11206770655166592
+370,370,Trade Tariff (%),South Korea,Vietnam,0.29361912759683645
+370,370,Trade Tariff (%),South Korea,India,0.16436092412061548
+370,370,Trade Tariff (%),South Korea,Thailand,0.02616633907833854
+370,370,Trade Tariff (%),South Korea,Rest of Asia,0.003280797860620077
+370,370,Trade Tariff (%),South Korea,Rest of World,0.2744807513774437
+370,370,Trade Tariff (%),India,China,0.061442265934363416
+370,370,Trade Tariff (%),India,Europe,0.1018131746659603
+370,370,Trade Tariff (%),India,North America,0.14046978792046683
+370,370,Trade Tariff (%),India,Malaysia,0.2573147890596714
+370,370,Trade Tariff (%),India,Vietnam,0.4525393041532755
+370,370,Trade Tariff (%),India,South Korea,0.00407721707930242
+370,370,Trade Tariff (%),India,Thailand,0.19032868124552615
+370,370,Trade Tariff (%),India,Rest of Asia,0.2561473284575676
+370,370,Trade Tariff (%),India,Rest of World,0.3101184622509919
+370,370,Trade Tariff (%),Thailand,China,0.42742412374159255
+370,370,Trade Tariff (%),Thailand,Europe,0.19830060089595897
+370,370,Trade Tariff (%),Thailand,North America,0.479467952419973
+370,370,Trade Tariff (%),Thailand,Malaysia,0.22080788965592246
+370,370,Trade Tariff (%),Thailand,Vietnam,0.29867047258559215
+370,370,Trade Tariff (%),Thailand,South Korea,0.41204399037000333
+370,370,Trade Tariff (%),Thailand,India,0.4196308685690963
+370,370,Trade Tariff (%),Thailand,Rest of Asia,0.46266112908289875
+370,370,Trade Tariff (%),Thailand,Rest of World,0.038854292623562214
+370,370,Trade Tariff (%),Rest of Asia,China,0.4400348643149972
+370,370,Trade Tariff (%),Rest of Asia,Europe,0.1210522283765037
+370,370,Trade Tariff (%),Rest of Asia,North America,0.4640790565991438
+370,370,Trade Tariff (%),Rest of Asia,Malaysia,0.13573133300617474
+370,370,Trade Tariff (%),Rest of Asia,Vietnam,0.2889278835456275
+370,370,Trade Tariff (%),Rest of Asia,South Korea,0.17894959175319652
+370,370,Trade Tariff (%),Rest of Asia,India,0.4502899220116476
+370,370,Trade Tariff (%),Rest of Asia,Thailand,0.12415721493364151
+370,370,Trade Tariff (%),Rest of Asia,Rest of World,0.10724870710857282
+370,370,Trade Tariff (%),Rest of World,China,0.029417250217211866
+370,370,Trade Tariff (%),Rest of World,Europe,0.19562700024442808
+370,370,Trade Tariff (%),Rest of World,North America,0.1408525286696541
+370,370,Trade Tariff (%),Rest of World,Malaysia,0.18744755892975035
+370,370,Trade Tariff (%),Rest of World,Vietnam,0.3125559575626561
+370,370,Trade Tariff (%),Rest of World,South Korea,0.4260491116575491
+370,370,Trade Tariff (%),Rest of World,India,0.36790105792746863
+370,370,Trade Tariff (%),Rest of World,Thailand,0.3760914516801287
+370,370,Trade Tariff (%),Rest of World,Rest of Asia,0.288892123830973
+370,370,Max Premium (USD/W),,China,0.05450677317232351
+370,370,Max Premium (USD/W),,Europe,0.1325838172040002
+370,370,Max Premium (USD/W),,North America,0.14568282176798472
+370,370,Max Premium (USD/W),,Malaysia,0.11361201124288293
+370,370,Max Premium (USD/W),,Vietnam,0.09780230856915764
+370,370,Max Premium (USD/W),,South Korea,0.03490558401111741
+370,370,Max Premium (USD/W),,India,0.08229905631013794
+370,370,Max Premium (USD/W),,Thailand,0.10361925980063148
+370,370,Max Premium (USD/W),,Rest of Asia,0.10857687207536895
+370,370,Max Premium (USD/W),,Rest of World,0.09040156044613533
+370,370,Production Capacity Module (GW),China,,1203.1743239763055
+370,370,Production Capacity Module (GW),Europe,,24.020760116645423
+370,370,Production Capacity Module (GW),North America,,21.540522822664535
+370,370,Production Capacity Module (GW),Malaysia,,16.68291761185847
+370,370,Production Capacity Module (GW),Vietnam,,28.85924170537932
+370,370,Production Capacity Module (GW),South Korea,,6.337904892543152
+370,370,Production Capacity Module (GW),India,,44.38484367106181
+370,370,Production Capacity Module (GW),Thailand,,23.421481727862087
+370,370,Production Capacity Module (GW),Rest of Asia,,0.0
+370,370,Production Capacity Module (GW),Rest of World,,374.77079272355553
+370,370,Utilization Rate Max,China,,0.9313198778175139
+370,370,Utilization Rate Max,Europe,,0.9604487780614038
+370,370,Utilization Rate Max,North America,,0.8620362828755476
+370,370,Utilization Rate Max,Malaysia,,0.9220053121046394
+370,370,Utilization Rate Max,Vietnam,,0.8984387212457255
+370,370,Utilization Rate Max,South Korea,,0.8822789764273756
+370,370,Utilization Rate Max,India,,0.8270785296755856
+370,370,Utilization Rate Max,Thailand,,0.805565186809557
+370,370,Utilization Rate Max,Rest of Asia,,0.9723163391994462
+370,370,Utilization Rate Max,Rest of World,,0.8474422205801536
+370,370,U1,,China,0.23839852642708337
+370,370,U1,,Europe,0.4362812076151898
+370,370,U1,,North America,0.22606474203197813
+370,370,U1,,Malaysia,0.3412097371375727
+370,370,U1,,Vietnam,0.1797287857449779
+370,370,U1,,South Korea,0.5992205676824698
+370,370,U1,,India,0.18822735174924288
+370,370,U1,,Thailand,0.10202663650007204
+370,370,U1,,Rest of Asia,0.8545084643109581
+370,370,U1,,Rest of World,0.5116943626848219
+370,370,U2,,China,0.19621702147480455
+370,370,U2,,Europe,0.37249878248651547
+370,370,U2,,North America,0.14566498301076566
+370,370,U2,,Malaysia,0.28662437210250485
+370,370,U2,,Vietnam,0.6095704174615927
+370,370,U2,,South Korea,0.24239975297021324
+370,370,U2,,India,0.37107629352422555
+370,370,U2,,Thailand,0.4485889450797101
+370,370,U2,,Rest of Asia,0.07340898799784641
+370,370,U2,,Rest of World,0.1032056214140533
+370,370,U3,,China,0.5653844520981121
+370,370,U3,,Europe,0.1912200098982947
+370,370,U3,,North America,0.6282702749572561
+370,370,U3,,Malaysia,0.37216589075992235
+370,370,U3,,Vietnam,0.21070079679342946
+370,370,U3,,South Korea,0.15837967934731698
+370,370,U3,,India,0.44069635472653157
+370,370,U3,,Thailand,0.44938441842021776
+370,370,U3,,Rest of Asia,0.0720825476911955
+370,370,U3,,Rest of World,0.3851000159011248
+370,370,Assembly Cost - Electricity,Europe,,0.0060039552418478005
+370,370,Assembly Cost - Labor,Europe,,0.025575459675157196
+370,370,Assembly Cost - Depreciation,Europe,,0.0075314276496020885
+370,370,Assembly Cost - Operating Margin,Europe,,0.0134698649303966
+370,370,Assembly Cost - Maintenance,Europe,,0.0023807444390545394
+370,370,Assembly Cost - RD SGA,Europe,,0.018544712905862144

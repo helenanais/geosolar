@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+318,318,Trade Tariff (%),China,Europe,0.46880602274082694
+318,318,Trade Tariff (%),China,North America,0.24967731626631312
+318,318,Trade Tariff (%),China,Malaysia,0.19063421588015428
+318,318,Trade Tariff (%),China,Vietnam,0.17704672144767197
+318,318,Trade Tariff (%),China,South Korea,0.1898928886111858
+318,318,Trade Tariff (%),China,India,0.1418738968128327
+318,318,Trade Tariff (%),China,Thailand,0.1577826262685822
+318,318,Trade Tariff (%),China,Rest of Asia,0.4115877635548759
+318,318,Trade Tariff (%),China,Rest of World,0.4017694499626142
+318,318,Trade Tariff (%),Europe,China,0.47257977764909515
+318,318,Trade Tariff (%),Europe,North America,0.12446940783469362
+318,318,Trade Tariff (%),Europe,Malaysia,0.18151733415084642
+318,318,Trade Tariff (%),Europe,Vietnam,0.4844015089064859
+318,318,Trade Tariff (%),Europe,South Korea,0.010019582379723335
+318,318,Trade Tariff (%),Europe,India,0.2733488896895488
+318,318,Trade Tariff (%),Europe,Thailand,0.10418811807910056
+318,318,Trade Tariff (%),Europe,Rest of Asia,0.27011838924704057
+318,318,Trade Tariff (%),Europe,Rest of World,0.224782961577971
+318,318,Trade Tariff (%),North America,China,0.29655753993729816
+318,318,Trade Tariff (%),North America,Europe,0.30623963892153955
+318,318,Trade Tariff (%),North America,Malaysia,0.18943514188026278
+318,318,Trade Tariff (%),North America,Vietnam,0.37751966402784043
+318,318,Trade Tariff (%),North America,South Korea,0.28943859543382455
+318,318,Trade Tariff (%),North America,India,0.0890914092733548
+318,318,Trade Tariff (%),North America,Thailand,0.4409778588564006
+318,318,Trade Tariff (%),North America,Rest of Asia,0.15312821553678885
+318,318,Trade Tariff (%),North America,Rest of World,0.33623644235784783
+318,318,Trade Tariff (%),Malaysia,China,0.14426351862147163
+318,318,Trade Tariff (%),Malaysia,Europe,0.2540374508712306
+318,318,Trade Tariff (%),Malaysia,North America,0.4401194599675556
+318,318,Trade Tariff (%),Malaysia,Vietnam,0.01593467432562884
+318,318,Trade Tariff (%),Malaysia,South Korea,0.4137668610235058
+318,318,Trade Tariff (%),Malaysia,India,0.30109462210945115
+318,318,Trade Tariff (%),Malaysia,Thailand,0.05715252778516955
+318,318,Trade Tariff (%),Malaysia,Rest of Asia,0.171215870834853
+318,318,Trade Tariff (%),Malaysia,Rest of World,0.24841286760755354
+318,318,Trade Tariff (%),Vietnam,China,0.10066011126471608
+318,318,Trade Tariff (%),Vietnam,Europe,0.025974373314277988
+318,318,Trade Tariff (%),Vietnam,North America,0.30044325294967106
+318,318,Trade Tariff (%),Vietnam,Malaysia,0.34539256652661626
+318,318,Trade Tariff (%),Vietnam,South Korea,0.171895471997691
+318,318,Trade Tariff (%),Vietnam,India,0.07530515425923279
+318,318,Trade Tariff (%),Vietnam,Thailand,0.3689454976361733
+318,318,Trade Tariff (%),Vietnam,Rest of Asia,0.39554815587082587
+318,318,Trade Tariff (%),Vietnam,Rest of World,0.37680166568947676
+318,318,Trade Tariff (%),South Korea,China,0.4129194800402418
+318,318,Trade Tariff (%),South Korea,Europe,0.34706457024321175
+318,318,Trade Tariff (%),South Korea,North America,0.40240886281701893
+318,318,Trade Tariff (%),South Korea,Malaysia,0.46082163023907485
+318,318,Trade Tariff (%),South Korea,Vietnam,0.4342483769682413
+318,318,Trade Tariff (%),South Korea,India,0.4600908178839505
+318,318,Trade Tariff (%),South Korea,Thailand,0.0719864195300936
+318,318,Trade Tariff (%),South Korea,Rest of Asia,0.04245310439956329
+318,318,Trade Tariff (%),South Korea,Rest of World,0.3889126401544127
+318,318,Trade Tariff (%),India,China,0.34131222914646264
+318,318,Trade Tariff (%),India,Europe,0.43054949625001654
+318,318,Trade Tariff (%),India,North America,0.03453847586668718
+318,318,Trade Tariff (%),India,Malaysia,0.44004851534759715
+318,318,Trade Tariff (%),India,Vietnam,0.16172388111902053
+318,318,Trade Tariff (%),India,South Korea,0.17673114394923328
+318,318,Trade Tariff (%),India,Thailand,0.12350046823875344
+318,318,Trade Tariff (%),India,Rest of Asia,0.29781627725053716
+318,318,Trade Tariff (%),India,Rest of World,0.1875278328414569
+318,318,Trade Tariff (%),Thailand,China,0.39279044218954035
+318,318,Trade Tariff (%),Thailand,Europe,0.45355228223922534
+318,318,Trade Tariff (%),Thailand,North America,0.002315111870681952
+318,318,Trade Tariff (%),Thailand,Malaysia,0.1619788022197572
+318,318,Trade Tariff (%),Thailand,Vietnam,0.46032588930303886
+318,318,Trade Tariff (%),Thailand,South Korea,0.0670624429880115
+318,318,Trade Tariff (%),Thailand,India,0.3451739291586906
+318,318,Trade Tariff (%),Thailand,Rest of Asia,0.08616554320848885
+318,318,Trade Tariff (%),Thailand,Rest of World,0.2060443679667207
+318,318,Trade Tariff (%),Rest of Asia,China,0.3799271125828116
+318,318,Trade Tariff (%),Rest of Asia,Europe,0.30183818778062116
+318,318,Trade Tariff (%),Rest of Asia,North America,0.33411363969874763
+318,318,Trade Tariff (%),Rest of Asia,Malaysia,0.10574363423771099
+318,318,Trade Tariff (%),Rest of Asia,Vietnam,0.0806515773129085
+318,318,Trade Tariff (%),Rest of Asia,South Korea,0.27320510695555356
+318,318,Trade Tariff (%),Rest of Asia,India,0.3737005848675836
+318,318,Trade Tariff (%),Rest of Asia,Thailand,0.05193858927402861
+318,318,Trade Tariff (%),Rest of Asia,Rest of World,0.37056417638335454
+318,318,Trade Tariff (%),Rest of World,China,0.4394635850211988
+318,318,Trade Tariff (%),Rest of World,Europe,0.44108285203657643
+318,318,Trade Tariff (%),Rest of World,North America,0.4265922077121604
+318,318,Trade Tariff (%),Rest of World,Malaysia,0.2615617551236958
+318,318,Trade Tariff (%),Rest of World,Vietnam,0.07988275834605629
+318,318,Trade Tariff (%),Rest of World,South Korea,0.12811115910214066
+318,318,Trade Tariff (%),Rest of World,India,0.39091493456294796
+318,318,Trade Tariff (%),Rest of World,Thailand,0.4795813766112141
+318,318,Trade Tariff (%),Rest of World,Rest of Asia,0.041063895879247136
+318,318,Max Premium (USD/W),,China,0.11781808720267556
+318,318,Max Premium (USD/W),,Europe,0.12987419627066984
+318,318,Max Premium (USD/W),,North America,0.14889769717657186
+318,318,Max Premium (USD/W),,Malaysia,0.03723895096940767
+318,318,Max Premium (USD/W),,Vietnam,0.11813655696401554
+318,318,Max Premium (USD/W),,South Korea,0.10078598069563371
+318,318,Max Premium (USD/W),,India,0.1207692289079603
+318,318,Max Premium (USD/W),,Thailand,0.1422897837325413
+318,318,Max Premium (USD/W),,Rest of Asia,0.14506100381918588
+318,318,Max Premium (USD/W),,Rest of World,0.14175916622665724
+318,318,Production Capacity Module (GW),China,,869.7800024136377
+318,318,Production Capacity Module (GW),Europe,,29.21718371099727
+318,318,Production Capacity Module (GW),North America,,27.714425132622406
+318,318,Production Capacity Module (GW),Malaysia,,18.520170823380884
+318,318,Production Capacity Module (GW),Vietnam,,33.52646969096763
+318,318,Production Capacity Module (GW),South Korea,,5.179476637858573
+318,318,Production Capacity Module (GW),India,,39.73425208426338
+318,318,Production Capacity Module (GW),Thailand,,22.61451516526194
+318,318,Production Capacity Module (GW),Rest of Asia,,0.0
+318,318,Production Capacity Module (GW),Rest of World,,343.21839852624294
+318,318,Utilization Rate Max,China,,0.8016027484714551
+318,318,Utilization Rate Max,Europe,,0.9990046129306214
+318,318,Utilization Rate Max,North America,,0.9150422318568345
+318,318,Utilization Rate Max,Malaysia,,0.809994420433093
+318,318,Utilization Rate Max,Vietnam,,0.9758371680720672
+318,318,Utilization Rate Max,South Korea,,0.9141684974935645
+318,318,Utilization Rate Max,India,,0.8497031626165172
+318,318,Utilization Rate Max,Thailand,,0.8364862288338335
+318,318,Utilization Rate Max,Rest of Asia,,0.9275699328681971
+318,318,Utilization Rate Max,Rest of World,,0.8325731503784238
+318,318,U1,,China,0.48468308079294636
+318,318,U1,,Europe,0.48519463463114354
+318,318,U1,,North America,0.3637925818385915
+318,318,U1,,Malaysia,0.4558502689483895
+318,318,U1,,Vietnam,0.4968912171879257
+318,318,U1,,South Korea,0.4897342388297785
+318,318,U1,,India,0.09542991899246367
+318,318,U1,,Thailand,0.3958910686339629
+318,318,U1,,Rest of Asia,0.27705431112624945
+318,318,U1,,Rest of World,0.30765230913877867
+318,318,U2,,China,0.281012210469204
+318,318,U2,,Europe,0.44492623822990535
+318,318,U2,,North America,0.13035379360706878
+318,318,U2,,Malaysia,0.04008855150653035
+318,318,U2,,Vietnam,0.17064932439251393
+318,318,U2,,South Korea,0.05551802801274396
+318,318,U2,,India,0.8131937171950734
+318,318,U2,,Thailand,0.4186416601257255
+318,318,U2,,Rest of Asia,0.4549982985149069
+318,318,U2,,Rest of World,0.49743233714395396
+318,318,U3,,China,0.23430470873784962
+318,318,U3,,Europe,0.06987912713895121
+318,318,U3,,North America,0.5058536245543397
+318,318,U3,,Malaysia,0.5040611795450801
+318,318,U3,,Vietnam,0.33245945841956037
+318,318,U3,,South Korea,0.4547477331574774
+318,318,U3,,India,0.09137636381246297
+318,318,U3,,Thailand,0.18546727124031165
+318,318,U3,,Rest of Asia,0.2679473903588437
+318,318,U3,,Rest of World,0.19491535371726734
+318,318,Assembly Cost - Electricity,Europe,,0.005769078591665316
+318,318,Assembly Cost - Labor,Europe,,0.0240939972614709
+318,318,Assembly Cost - Depreciation,Europe,,0.009438198927683519
+318,318,Assembly Cost - Operating Margin,Europe,,0.010246334459075458
+318,318,Assembly Cost - Maintenance,Europe,,0.0033568051137000477
+318,318,Assembly Cost - RD SGA,Europe,,0.01515192281000515

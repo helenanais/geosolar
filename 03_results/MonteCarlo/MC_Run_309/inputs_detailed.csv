@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+309,309,Trade Tariff (%),China,Europe,0.1100324287541975
+309,309,Trade Tariff (%),China,North America,0.28357207770381254
+309,309,Trade Tariff (%),China,Malaysia,0.0800370094741884
+309,309,Trade Tariff (%),China,Vietnam,0.3905894909788313
+309,309,Trade Tariff (%),China,South Korea,0.4885163638075115
+309,309,Trade Tariff (%),China,India,0.08500155750217198
+309,309,Trade Tariff (%),China,Thailand,0.22642668177990793
+309,309,Trade Tariff (%),China,Rest of Asia,0.4604248941749178
+309,309,Trade Tariff (%),China,Rest of World,0.39392024496836114
+309,309,Trade Tariff (%),Europe,China,0.3323718659457216
+309,309,Trade Tariff (%),Europe,North America,0.18813710569290065
+309,309,Trade Tariff (%),Europe,Malaysia,0.4966615855067757
+309,309,Trade Tariff (%),Europe,Vietnam,0.1084382586914393
+309,309,Trade Tariff (%),Europe,South Korea,0.12327354967440607
+309,309,Trade Tariff (%),Europe,India,0.22631623226055164
+309,309,Trade Tariff (%),Europe,Thailand,0.24273934024002636
+309,309,Trade Tariff (%),Europe,Rest of Asia,0.41582604510637106
+309,309,Trade Tariff (%),Europe,Rest of World,0.07642920214833165
+309,309,Trade Tariff (%),North America,China,0.09593195799176424
+309,309,Trade Tariff (%),North America,Europe,0.43257498207677864
+309,309,Trade Tariff (%),North America,Malaysia,0.21797658491131106
+309,309,Trade Tariff (%),North America,Vietnam,0.337356913229134
+309,309,Trade Tariff (%),North America,South Korea,0.048741543007234156
+309,309,Trade Tariff (%),North America,India,0.3241487876867991
+309,309,Trade Tariff (%),North America,Thailand,0.20898597006275016
+309,309,Trade Tariff (%),North America,Rest of Asia,0.04451513420538794
+309,309,Trade Tariff (%),North America,Rest of World,0.07021675617163126
+309,309,Trade Tariff (%),Malaysia,China,0.2833562776774002
+309,309,Trade Tariff (%),Malaysia,Europe,0.3693061692151911
+309,309,Trade Tariff (%),Malaysia,North America,0.35455075497019606
+309,309,Trade Tariff (%),Malaysia,Vietnam,0.22563418557709053
+309,309,Trade Tariff (%),Malaysia,South Korea,0.45426099900892564
+309,309,Trade Tariff (%),Malaysia,India,0.08300606317037934
+309,309,Trade Tariff (%),Malaysia,Thailand,0.26394465973850556
+309,309,Trade Tariff (%),Malaysia,Rest of Asia,0.038096269875607824
+309,309,Trade Tariff (%),Malaysia,Rest of World,0.40867295158472033
+309,309,Trade Tariff (%),Vietnam,China,0.023415036920270693
+309,309,Trade Tariff (%),Vietnam,Europe,0.2224655036894858
+309,309,Trade Tariff (%),Vietnam,North America,0.07150416827861794
+309,309,Trade Tariff (%),Vietnam,Malaysia,0.0824064990929243
+309,309,Trade Tariff (%),Vietnam,South Korea,0.44361508766964713
+309,309,Trade Tariff (%),Vietnam,India,0.004219441518403644
+309,309,Trade Tariff (%),Vietnam,Thailand,0.1707260304013687
+309,309,Trade Tariff (%),Vietnam,Rest of Asia,0.05555772592383096
+309,309,Trade Tariff (%),Vietnam,Rest of World,0.030275483272465264
+309,309,Trade Tariff (%),South Korea,China,0.12825293857876807
+309,309,Trade Tariff (%),South Korea,Europe,0.2338508364015866
+309,309,Trade Tariff (%),South Korea,North America,0.33279605622729874
+309,309,Trade Tariff (%),South Korea,Malaysia,0.340117070840092
+309,309,Trade Tariff (%),South Korea,Vietnam,0.41465436675796563
+309,309,Trade Tariff (%),South Korea,India,0.08895361858577394
+309,309,Trade Tariff (%),South Korea,Thailand,0.2170080121582708
+309,309,Trade Tariff (%),South Korea,Rest of Asia,0.1273165067724648
+309,309,Trade Tariff (%),South Korea,Rest of World,0.06720715245472492
+309,309,Trade Tariff (%),India,China,0.02958242697824337
+309,309,Trade Tariff (%),India,Europe,0.29954913770972275
+309,309,Trade Tariff (%),India,North America,0.49788934316212985
+309,309,Trade Tariff (%),India,Malaysia,0.37756078771660745
+309,309,Trade Tariff (%),India,Vietnam,0.4246761278543235
+309,309,Trade Tariff (%),India,South Korea,0.41749714461674936
+309,309,Trade Tariff (%),India,Thailand,0.30470318570550486
+309,309,Trade Tariff (%),India,Rest of Asia,0.17624027446187363
+309,309,Trade Tariff (%),India,Rest of World,0.11250494610297163
+309,309,Trade Tariff (%),Thailand,China,0.04613259550405158
+309,309,Trade Tariff (%),Thailand,Europe,0.10411483124712528
+309,309,Trade Tariff (%),Thailand,North America,0.08938093351224735
+309,309,Trade Tariff (%),Thailand,Malaysia,0.20083240858679602
+309,309,Trade Tariff (%),Thailand,Vietnam,0.12029620964040183
+309,309,Trade Tariff (%),Thailand,South Korea,0.22691844536298367
+309,309,Trade Tariff (%),Thailand,India,0.47092258704842316
+309,309,Trade Tariff (%),Thailand,Rest of Asia,0.3125207019684808
+309,309,Trade Tariff (%),Thailand,Rest of World,0.4314164147147794
+309,309,Trade Tariff (%),Rest of Asia,China,0.37251968564487026
+309,309,Trade Tariff (%),Rest of Asia,Europe,0.4462219735285745
+309,309,Trade Tariff (%),Rest of Asia,North America,0.14820984514913738
+309,309,Trade Tariff (%),Rest of Asia,Malaysia,0.005022878700538691
+309,309,Trade Tariff (%),Rest of Asia,Vietnam,0.4281539098711881
+309,309,Trade Tariff (%),Rest of Asia,South Korea,0.2162287720526016
+309,309,Trade Tariff (%),Rest of Asia,India,0.3564300850481038
+309,309,Trade Tariff (%),Rest of Asia,Thailand,0.27435847458580553
+309,309,Trade Tariff (%),Rest of Asia,Rest of World,0.3539025110509637
+309,309,Trade Tariff (%),Rest of World,China,0.375733527517315
+309,309,Trade Tariff (%),Rest of World,Europe,0.20058933672711193
+309,309,Trade Tariff (%),Rest of World,North America,0.36724847556196577
+309,309,Trade Tariff (%),Rest of World,Malaysia,0.3490807488248501
+309,309,Trade Tariff (%),Rest of World,Vietnam,0.22077184557625834
+309,309,Trade Tariff (%),Rest of World,South Korea,0.061011727112840586
+309,309,Trade Tariff (%),Rest of World,India,0.3327398566229739
+309,309,Trade Tariff (%),Rest of World,Thailand,0.33698221260881966
+309,309,Trade Tariff (%),Rest of World,Rest of Asia,0.3640734801557922
+309,309,Max Premium (USD/W),,China,0.03424464251019117
+309,309,Max Premium (USD/W),,Europe,0.12987021373862728
+309,309,Max Premium (USD/W),,North America,0.10258717591131594
+309,309,Max Premium (USD/W),,Malaysia,0.13165281478610827
+309,309,Max Premium (USD/W),,Vietnam,0.11274883839127758
+309,309,Max Premium (USD/W),,South Korea,0.0881099020642103
+309,309,Max Premium (USD/W),,India,0.06690958069662133
+309,309,Max Premium (USD/W),,Thailand,0.1425584268402307
+309,309,Max Premium (USD/W),,Rest of Asia,0.14836680703415334
+309,309,Max Premium (USD/W),,Rest of World,0.07719336612242106
+309,309,Production Capacity Module (GW),China,,1100.7880395254454
+309,309,Production Capacity Module (GW),Europe,,21.878454913032215
+309,309,Production Capacity Module (GW),North America,,28.597900283365536
+309,309,Production Capacity Module (GW),Malaysia,,21.14240011427366
+309,309,Production Capacity Module (GW),Vietnam,,36.869453920793234
+309,309,Production Capacity Module (GW),South Korea,,5.0671172406128475
+309,309,Production Capacity Module (GW),India,,36.9751419293797
+309,309,Production Capacity Module (GW),Thailand,,25.197319178868423
+309,309,Production Capacity Module (GW),Rest of Asia,,0.0
+309,309,Production Capacity Module (GW),Rest of World,,306.0927460068622
+309,309,Utilization Rate Max,China,,0.9804759593503668
+309,309,Utilization Rate Max,Europe,,0.8959047645221423
+309,309,Utilization Rate Max,North America,,0.855088825477085
+309,309,Utilization Rate Max,Malaysia,,0.8618039652084531
+309,309,Utilization Rate Max,Vietnam,,0.9758051667521702
+309,309,Utilization Rate Max,South Korea,,0.9045183299106145
+309,309,Utilization Rate Max,India,,0.9970215978706213
+309,309,Utilization Rate Max,Thailand,,0.8685185435141483
+309,309,Utilization Rate Max,Rest of Asia,,0.8779164844930747
+309,309,Utilization Rate Max,Rest of World,,0.9362326123982331
+309,309,U1,,China,0.3273832023059211
+309,309,U1,,Europe,0.33248225486428457
+309,309,U1,,North America,0.27900468331162254
+309,309,U1,,Malaysia,0.20645930832445686
+309,309,U1,,Vietnam,0.10500346718997922
+309,309,U1,,South Korea,0.5178721351066096
+309,309,U1,,India,0.6036876888931607
+309,309,U1,,Thailand,0.36444883179505
+309,309,U1,,Rest of Asia,0.15261969967671365
+309,309,U1,,Rest of World,0.48468308079294636
+309,309,U2,,China,0.3371697962670264
+309,309,U2,,Europe,0.27157231739685533
+309,309,U2,,North America,0.26977570632943565
+309,309,U2,,Malaysia,0.39888480314440955
+309,309,U2,,Vietnam,0.34893679382611215
+309,309,U2,,South Korea,0.33242255374091595
+309,309,U2,,India,0.273284323744822
+309,309,U2,,Thailand,0.3271047963497079
+309,309,U2,,Rest of Asia,0.3642119446558796
+309,309,U2,,Rest of World,0.281012210469204
+309,309,U3,,China,0.33544700142705236
+309,309,U3,,Europe,0.39594542773886005
+309,309,U3,,North America,0.45121961035894176
+309,309,U3,,Malaysia,0.3946558885311335
+309,309,U3,,Vietnam,0.5460597389839087
+309,309,U3,,South Korea,0.1497053111524744
+309,309,U3,,India,0.12302798736201741
+309,309,U3,,Thailand,0.3084463718552421
+309,309,U3,,Rest of Asia,0.4831683556674067
+309,309,U3,,Rest of World,0.23430470873784962
+309,309,Assembly Cost - Electricity,Europe,,0.005891234444178154
+309,309,Assembly Cost - Labor,Europe,,0.021992007318909327
+309,309,Assembly Cost - Depreciation,Europe,,0.008462920940436035
+309,309,Assembly Cost - Operating Margin,Europe,,0.00985074984084359
+309,309,Assembly Cost - Maintenance,Europe,,0.002547325486974668
+309,309,Assembly Cost - RD SGA,Europe,,0.018281031685681716

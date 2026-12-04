@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+311,311,Trade Tariff (%),China,Europe,0.19817968428047766
+311,311,Trade Tariff (%),China,North America,0.3670250346079945
+311,311,Trade Tariff (%),China,Malaysia,0.13670078862279716
+311,311,Trade Tariff (%),China,Vietnam,0.49617468547035576
+311,311,Trade Tariff (%),China,South Korea,0.042629681008212295
+311,311,Trade Tariff (%),China,India,0.12788799240803023
+311,311,Trade Tariff (%),China,Thailand,0.08478019752161603
+311,311,Trade Tariff (%),China,Rest of Asia,0.18137035434456217
+311,311,Trade Tariff (%),China,Rest of World,0.1530090801756412
+311,311,Trade Tariff (%),Europe,China,0.13830568931425752
+311,311,Trade Tariff (%),Europe,North America,0.03622923059144795
+311,311,Trade Tariff (%),Europe,Malaysia,0.4930582041695907
+311,311,Trade Tariff (%),Europe,Vietnam,0.19024381772717514
+311,311,Trade Tariff (%),Europe,South Korea,0.2402087897455012
+311,311,Trade Tariff (%),Europe,India,0.027494675676232483
+311,311,Trade Tariff (%),Europe,Thailand,0.43617864068077183
+311,311,Trade Tariff (%),Europe,Rest of Asia,0.22828851851142218
+311,311,Trade Tariff (%),Europe,Rest of World,0.22458677537423588
+311,311,Trade Tariff (%),North America,China,0.31175905970420514
+311,311,Trade Tariff (%),North America,Europe,0.4330177035672675
+311,311,Trade Tariff (%),North America,Malaysia,0.18734944006337712
+311,311,Trade Tariff (%),North America,Vietnam,0.09694927500682604
+311,311,Trade Tariff (%),North America,South Korea,0.2725489046310153
+311,311,Trade Tariff (%),North America,India,0.20395224847783494
+311,311,Trade Tariff (%),North America,Thailand,0.3981352978467088
+311,311,Trade Tariff (%),North America,Rest of Asia,0.37607452817942194
+311,311,Trade Tariff (%),North America,Rest of World,0.13882442221388075
+311,311,Trade Tariff (%),Malaysia,China,0.3157580606512078
+311,311,Trade Tariff (%),Malaysia,Europe,0.2685369036505384
+311,311,Trade Tariff (%),Malaysia,North America,0.2833003022526076
+311,311,Trade Tariff (%),Malaysia,Vietnam,0.28502412735923355
+311,311,Trade Tariff (%),Malaysia,South Korea,0.2691418397346014
+311,311,Trade Tariff (%),Malaysia,India,0.0033044265028670528
+311,311,Trade Tariff (%),Malaysia,Thailand,0.07616545018878157
+311,311,Trade Tariff (%),Malaysia,Rest of Asia,0.0993123495482916
+311,311,Trade Tariff (%),Malaysia,Rest of World,0.4328750215537577
+311,311,Trade Tariff (%),Vietnam,China,0.24110017830182073
+311,311,Trade Tariff (%),Vietnam,Europe,0.027746750190394742
+311,311,Trade Tariff (%),Vietnam,North America,0.19942804141278753
+311,311,Trade Tariff (%),Vietnam,Malaysia,0.1984069041778398
+311,311,Trade Tariff (%),Vietnam,South Korea,0.45191467719988276
+311,311,Trade Tariff (%),Vietnam,India,0.18236635628561376
+311,311,Trade Tariff (%),Vietnam,Thailand,0.33297263055016085
+311,311,Trade Tariff (%),Vietnam,Rest of Asia,0.4420069860160271
+311,311,Trade Tariff (%),Vietnam,Rest of World,0.4468643005456473
+311,311,Trade Tariff (%),South Korea,China,0.07326039169364817
+311,311,Trade Tariff (%),South Korea,Europe,0.019620335813312184
+311,311,Trade Tariff (%),South Korea,North America,0.19376471872280016
+311,311,Trade Tariff (%),South Korea,Malaysia,0.4970054678437176
+311,311,Trade Tariff (%),South Korea,Vietnam,0.13012373709779734
+311,311,Trade Tariff (%),South Korea,India,0.18504309752606685
+311,311,Trade Tariff (%),South Korea,Thailand,0.411968436303379
+311,311,Trade Tariff (%),South Korea,Rest of Asia,0.12322746114100153
+311,311,Trade Tariff (%),South Korea,Rest of World,0.019337353884551045
+311,311,Trade Tariff (%),India,China,0.1439010357059154
+311,311,Trade Tariff (%),India,Europe,0.1150534217929357
+311,311,Trade Tariff (%),India,North America,0.24911623655858756
+311,311,Trade Tariff (%),India,Malaysia,0.25823150184626237
+311,311,Trade Tariff (%),India,Vietnam,0.3787491192384665
+311,311,Trade Tariff (%),India,South Korea,0.3417787091391025
+311,311,Trade Tariff (%),India,Thailand,0.476889545326724
+311,311,Trade Tariff (%),India,Rest of Asia,0.4855211919182195
+311,311,Trade Tariff (%),India,Rest of World,0.02524051420122103
+311,311,Trade Tariff (%),Thailand,China,0.4817089705361207
+311,311,Trade Tariff (%),Thailand,Europe,0.256616199012384
+311,311,Trade Tariff (%),Thailand,North America,0.4223124237890443
+311,311,Trade Tariff (%),Thailand,Malaysia,0.4224258639396678
+311,311,Trade Tariff (%),Thailand,Vietnam,0.23239965194170525
+311,311,Trade Tariff (%),Thailand,South Korea,0.27238831691643683
+311,311,Trade Tariff (%),Thailand,India,0.41367975318014716
+311,311,Trade Tariff (%),Thailand,Rest of Asia,0.26922815141573114
+311,311,Trade Tariff (%),Thailand,Rest of World,0.3350055959779278
+311,311,Trade Tariff (%),Rest of Asia,China,0.4161028359184655
+311,311,Trade Tariff (%),Rest of Asia,Europe,0.3032233838844979
+311,311,Trade Tariff (%),Rest of Asia,North America,0.0022654591068071994
+311,311,Trade Tariff (%),Rest of Asia,Malaysia,0.31913243628701893
+311,311,Trade Tariff (%),Rest of Asia,Vietnam,0.2729246428173443
+311,311,Trade Tariff (%),Rest of Asia,South Korea,0.19578038263900677
+311,311,Trade Tariff (%),Rest of Asia,India,0.4896841788314755
+311,311,Trade Tariff (%),Rest of Asia,Thailand,0.07652939478033954
+311,311,Trade Tariff (%),Rest of Asia,Rest of World,0.15844780260996377
+311,311,Trade Tariff (%),Rest of World,China,0.1427857389222127
+311,311,Trade Tariff (%),Rest of World,Europe,0.48401460898112947
+311,311,Trade Tariff (%),Rest of World,North America,0.14608807846271243
+311,311,Trade Tariff (%),Rest of World,Malaysia,0.23517157091276242
+311,311,Trade Tariff (%),Rest of World,Vietnam,0.12662030994447415
+311,311,Trade Tariff (%),Rest of World,South Korea,0.4182576710701297
+311,311,Trade Tariff (%),Rest of World,India,0.25173169754451546
+311,311,Trade Tariff (%),Rest of World,Thailand,0.2204043600767745
+311,311,Trade Tariff (%),Rest of World,Rest of Asia,0.16396053659688448
+311,311,Max Premium (USD/W),,China,0.05985959975873094
+311,311,Max Premium (USD/W),,Europe,0.04314550075816832
+311,311,Max Premium (USD/W),,North America,0.06227500243237731
+311,311,Max Premium (USD/W),,Malaysia,0.07254992548008549
+311,311,Max Premium (USD/W),,Vietnam,0.07516329528171588
+311,311,Max Premium (USD/W),,South Korea,0.1278830553420017
+311,311,Max Premium (USD/W),,India,0.13494045468840854
+311,311,Max Premium (USD/W),,Thailand,0.09122962809351834
+311,311,Max Premium (USD/W),,Rest of Asia,0.11102104561575332
+311,311,Max Premium (USD/W),,Rest of World,0.06369561727886418
+311,311,Production Capacity Module (GW),China,,860.4215643050732
+311,311,Production Capacity Module (GW),Europe,,24.755755660606198
+311,311,Production Capacity Module (GW),North America,,31.631792915145624
+311,311,Production Capacity Module (GW),Malaysia,,20.308773967640207
+311,311,Production Capacity Module (GW),Vietnam,,36.61498378042906
+311,311,Production Capacity Module (GW),South Korea,,6.4822374725439325
+311,311,Production Capacity Module (GW),India,,39.96768021010381
+311,311,Production Capacity Module (GW),Thailand,,20.663414792318004
+311,311,Production Capacity Module (GW),Rest of Asia,,0.0
+311,311,Production Capacity Module (GW),Rest of World,,370.1755635109592
+311,311,Utilization Rate Max,China,,0.990213217083324
+311,311,Utilization Rate Max,Europe,,0.8281995163240902
+311,311,Utilization Rate Max,North America,,0.9351001422807034
+311,311,Utilization Rate Max,Malaysia,,0.8940974750905838
+311,311,Utilization Rate Max,Vietnam,,0.8180558268807077
+311,311,Utilization Rate Max,South Korea,,0.9825422801018279
+311,311,Utilization Rate Max,India,,0.8416760247108253
+311,311,Utilization Rate Max,Thailand,,0.8469830222614848
+311,311,Utilization Rate Max,Rest of Asia,,0.8016301484593206
+311,311,Utilization Rate Max,Rest of World,,0.8599884832312066
+311,311,U1,,China,0.27900468331162254
+311,311,U1,,Europe,0.20645930832445686
+311,311,U1,,North America,0.10500346718997922
+311,311,U1,,Malaysia,0.5178721351066096
+311,311,U1,,Vietnam,0.6036876888931607
+311,311,U1,,South Korea,0.36444883179505
+311,311,U1,,India,0.15261969967671365
+311,311,U1,,Thailand,0.48468308079294636
+311,311,U1,,Rest of Asia,0.48519463463114354
+311,311,U1,,Rest of World,0.3637925818385915
+311,311,U2,,China,0.26977570632943565
+311,311,U2,,Europe,0.39888480314440955
+311,311,U2,,North America,0.34893679382611215
+311,311,U2,,Malaysia,0.33242255374091595
+311,311,U2,,Vietnam,0.273284323744822
+311,311,U2,,South Korea,0.3271047963497079
+311,311,U2,,India,0.3642119446558796
+311,311,U2,,Thailand,0.281012210469204
+311,311,U2,,Rest of Asia,0.44492623822990535
+311,311,U2,,Rest of World,0.13035379360706878
+311,311,U3,,China,0.45121961035894176
+311,311,U3,,Europe,0.3946558885311335
+311,311,U3,,North America,0.5460597389839087
+311,311,U3,,Malaysia,0.1497053111524744
+311,311,U3,,Vietnam,0.12302798736201741
+311,311,U3,,South Korea,0.3084463718552421
+311,311,U3,,India,0.4831683556674067
+311,311,U3,,Thailand,0.23430470873784962
+311,311,U3,,Rest of Asia,0.06987912713895121
+311,311,U3,,Rest of World,0.5058536245543397
+311,311,Assembly Cost - Electricity,Europe,,0.0045625157980707645
+311,311,Assembly Cost - Labor,Europe,,0.022328379960237434
+311,311,Assembly Cost - Depreciation,Europe,,0.009787770517781885
+311,311,Assembly Cost - Operating Margin,Europe,,0.012134450045724108
+311,311,Assembly Cost - Maintenance,Europe,,0.0029077490164793754
+311,311,Assembly Cost - RD SGA,Europe,,0.015439714663671235

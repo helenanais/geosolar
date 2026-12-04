@@ -1,0 +1,11 @@
+Export Country,Production Capacity [GW],Total production Quantity [GW],Total Export Quantity [GW],Utilization Rate [%],Export Value [USD],U1 Cost,U2 Risk,U3 Concentration
+China,1068.0,660.54,209.54,61.848314606741575,29126060000.000004,0.95,0.03,0.02
+Europe,25.0,21.25,0.0,85.0,0.0,0.8,0.1,0.1
+North America,26.0,0.0,0.0,0.0,0.0,0.8,0.1,0.1
+Malaysia,21.0,17.85,15.85,85.0,2551850000.0,0.9,0.05,0.05
+Vietnam,34.0,28.9,25.9,85.0,4195800000.0,0.9,0.05,0.05
+South Korea,6.0,0.0,0.0,0.0,0.0,0.9,0.05,0.05
+India,40.0,34.0,0.2,85.0,34400000.0,0.8,0.1,0.1
+Thailand,25.0,20.06,18.06,80.24,2943780000.0,0.9,0.05,0.05
+Rest of Asia,0.0,0.0,0.0,0.0,0.0,0.9,0.05,0.05
+Rest of World,336.0,0.0,0.0,0.0,0.0,0.85,0.1,0.05

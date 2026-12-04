@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+358,358,Trade Tariff (%),China,Europe,0.06500837864030812
+358,358,Trade Tariff (%),China,North America,0.2982530948221823
+358,358,Trade Tariff (%),China,Malaysia,0.29313388186428485
+358,358,Trade Tariff (%),China,Vietnam,0.21144051244131756
+358,358,Trade Tariff (%),China,South Korea,0.3940696597551431
+358,358,Trade Tariff (%),China,India,0.34629026512378075
+358,358,Trade Tariff (%),China,Thailand,0.19231873168576846
+358,358,Trade Tariff (%),China,Rest of Asia,0.09909586382562935
+358,358,Trade Tariff (%),China,Rest of World,0.08898713859454366
+358,358,Trade Tariff (%),Europe,China,0.37663091109044816
+358,358,Trade Tariff (%),Europe,North America,0.0910128284499444
+358,358,Trade Tariff (%),Europe,Malaysia,0.0754414592716765
+358,358,Trade Tariff (%),Europe,Vietnam,0.07311695279811453
+358,358,Trade Tariff (%),Europe,South Korea,0.3779719310799545
+358,358,Trade Tariff (%),Europe,India,0.2984939865865656
+358,358,Trade Tariff (%),Europe,Thailand,0.04290310317554685
+358,358,Trade Tariff (%),Europe,Rest of Asia,0.3467886949331032
+358,358,Trade Tariff (%),Europe,Rest of World,0.4144064406504321
+358,358,Trade Tariff (%),North America,China,0.45241869641150784
+358,358,Trade Tariff (%),North America,Europe,0.3260036487293624
+358,358,Trade Tariff (%),North America,Malaysia,0.18943350680045262
+358,358,Trade Tariff (%),North America,Vietnam,0.4516587909650047
+358,358,Trade Tariff (%),North America,South Korea,0.06839984129565857
+358,358,Trade Tariff (%),North America,India,0.30112614839050744
+358,358,Trade Tariff (%),North America,Thailand,0.27581248558786076
+358,358,Trade Tariff (%),North America,Rest of Asia,0.4896273739564224
+358,358,Trade Tariff (%),North America,Rest of World,0.23818717063161676
+358,358,Trade Tariff (%),Malaysia,China,0.1958314235146918
+358,358,Trade Tariff (%),Malaysia,Europe,0.06961295812074397
+358,358,Trade Tariff (%),Malaysia,North America,0.37517923211903
+358,358,Trade Tariff (%),Malaysia,Vietnam,0.16323658673365105
+358,358,Trade Tariff (%),Malaysia,South Korea,0.3745679767793514
+358,358,Trade Tariff (%),Malaysia,India,0.27099558543122565
+358,358,Trade Tariff (%),Malaysia,Thailand,0.40581611973895465
+358,358,Trade Tariff (%),Malaysia,Rest of Asia,0.2423704762571824
+358,358,Trade Tariff (%),Malaysia,Rest of World,0.04351473488612312
+358,358,Trade Tariff (%),Vietnam,China,0.2778617739919362
+358,358,Trade Tariff (%),Vietnam,Europe,0.4189552947802624
+358,358,Trade Tariff (%),Vietnam,North America,0.03981858161473889
+358,358,Trade Tariff (%),Vietnam,Malaysia,0.1786591037493384
+358,358,Trade Tariff (%),Vietnam,South Korea,0.3737301137529524
+358,358,Trade Tariff (%),Vietnam,India,0.26556717723955076
+358,358,Trade Tariff (%),Vietnam,Thailand,0.00816553503942441
+358,358,Trade Tariff (%),Vietnam,Rest of Asia,0.2958217020005883
+358,358,Trade Tariff (%),Vietnam,Rest of World,0.22057100794078172
+358,358,Trade Tariff (%),South Korea,China,0.1913607586963033
+358,358,Trade Tariff (%),South Korea,Europe,0.19554315122416288
+358,358,Trade Tariff (%),South Korea,North America,0.30841704993769087
+358,358,Trade Tariff (%),South Korea,Malaysia,0.4453352222408693
+358,358,Trade Tariff (%),South Korea,Vietnam,0.13574881731988114
+358,358,Trade Tariff (%),South Korea,India,0.2814372516751401
+358,358,Trade Tariff (%),South Korea,Thailand,0.4179462598040007
+358,358,Trade Tariff (%),South Korea,Rest of Asia,0.22718136848630405
+358,358,Trade Tariff (%),South Korea,Rest of World,0.2251916049899953
+358,358,Trade Tariff (%),India,China,0.0746636373586188
+358,358,Trade Tariff (%),India,Europe,0.06480468808288731
+358,358,Trade Tariff (%),India,North America,0.07062983649033916
+358,358,Trade Tariff (%),India,Malaysia,0.24831394031905574
+358,358,Trade Tariff (%),India,Vietnam,0.3029091011546515
+358,358,Trade Tariff (%),India,South Korea,0.142551072377463
+358,358,Trade Tariff (%),India,Thailand,0.10278919123872876
+358,358,Trade Tariff (%),India,Rest of Asia,0.2683884040454395
+358,358,Trade Tariff (%),India,Rest of World,0.09419248896643678
+358,358,Trade Tariff (%),Thailand,China,0.23897680306420688
+358,358,Trade Tariff (%),Thailand,Europe,0.29014127880011586
+358,358,Trade Tariff (%),Thailand,North America,0.024424319984094167
+358,358,Trade Tariff (%),Thailand,Malaysia,0.2702267861574902
+358,358,Trade Tariff (%),Thailand,Vietnam,0.44080144412897704
+358,358,Trade Tariff (%),Thailand,South Korea,0.3748369413020845
+358,358,Trade Tariff (%),Thailand,India,0.3909694612429126
+358,358,Trade Tariff (%),Thailand,Rest of Asia,0.0030854455492835275
+358,358,Trade Tariff (%),Thailand,Rest of World,0.15593401247125754
+358,358,Trade Tariff (%),Rest of Asia,China,0.3700900700196734
+358,358,Trade Tariff (%),Rest of Asia,Europe,0.10958951946341672
+358,358,Trade Tariff (%),Rest of Asia,North America,0.3615236627738714
+358,358,Trade Tariff (%),Rest of Asia,Malaysia,0.2538742051642686
+358,358,Trade Tariff (%),Rest of Asia,Vietnam,0.1656852154263766
+358,358,Trade Tariff (%),Rest of Asia,South Korea,0.10337341675079442
+358,358,Trade Tariff (%),Rest of Asia,India,0.22275860948036302
+358,358,Trade Tariff (%),Rest of Asia,Thailand,0.08437118377126418
+358,358,Trade Tariff (%),Rest of Asia,Rest of World,0.16982634593704715
+358,358,Trade Tariff (%),Rest of World,China,0.31598663230031876
+358,358,Trade Tariff (%),Rest of World,Europe,0.060897868483768325
+358,358,Trade Tariff (%),Rest of World,North America,0.10336745865199609
+358,358,Trade Tariff (%),Rest of World,Malaysia,0.37393910980527173
+358,358,Trade Tariff (%),Rest of World,Vietnam,0.009805548134170117
+358,358,Trade Tariff (%),Rest of World,South Korea,0.3956432834484816
+358,358,Trade Tariff (%),Rest of World,India,0.03981124940668035
+358,358,Trade Tariff (%),Rest of World,Thailand,0.3935247668800042
+358,358,Trade Tariff (%),Rest of World,Rest of Asia,0.3565881711498158
+358,358,Max Premium (USD/W),,China,0.03037339868290083
+358,358,Max Premium (USD/W),,Europe,0.13609344457694159
+358,358,Max Premium (USD/W),,North America,0.08658268563639145
+358,358,Max Premium (USD/W),,Malaysia,0.03924984235558529
+358,358,Max Premium (USD/W),,Vietnam,0.12602590894569135
+358,358,Max Premium (USD/W),,South Korea,0.07966159384005912
+358,358,Max Premium (USD/W),,India,0.027208011845330806
+358,358,Max Premium (USD/W),,Thailand,0.12117452605001705
+358,358,Max Premium (USD/W),,Rest of Asia,0.020326283715759723
+358,358,Max Premium (USD/W),,Rest of World,0.08843500284928774
+358,358,Production Capacity Module (GW),China,,1228.660599429566
+358,358,Production Capacity Module (GW),Europe,,29.064423462071932
+358,358,Production Capacity Module (GW),North America,,31.316534593845947
+358,358,Production Capacity Module (GW),Malaysia,,21.191529165363413
+358,358,Production Capacity Module (GW),Vietnam,,29.634415440540973
+358,358,Production Capacity Module (GW),South Korea,,5.084772614780753
+358,358,Production Capacity Module (GW),India,,41.83792723100019
+358,358,Production Capacity Module (GW),Thailand,,24.30445111058119
+358,358,Production Capacity Module (GW),Rest of Asia,,0.0
+358,358,Production Capacity Module (GW),Rest of World,,308.14762770113674
+358,358,Utilization Rate Max,China,,0.9998119270631926
+358,358,Utilization Rate Max,Europe,,0.8209945638789231
+358,358,Utilization Rate Max,North America,,0.9519745952792532
+358,358,Utilization Rate Max,Malaysia,,0.9459686311871315
+358,358,Utilization Rate Max,Vietnam,,0.9243755167130867
+358,358,Utilization Rate Max,South Korea,,0.8957348706196637
+358,358,Utilization Rate Max,India,,0.9740246414119317
+358,358,Utilization Rate Max,Thailand,,0.8589667916536554
+358,358,Utilization Rate Max,Rest of Asia,,0.9974346645685402
+358,358,Utilization Rate Max,Rest of World,,0.818193140533907
+358,358,U1,,China,0.5217863824565317
+358,358,U1,,Europe,0.4657411608607524
+358,358,U1,,North America,0.2751971407802079
+358,358,U1,,Malaysia,0.06557352254267738
+358,358,U1,,Vietnam,0.01272155501380943
+358,358,U1,,South Korea,0.076469574823398
+358,358,U1,,India,0.5950565483370653
+358,358,U1,,Thailand,0.41516454927688745
+358,358,U1,,Rest of Asia,0.08809589411187965
+358,358,U1,,Rest of World,0.34569027936290736
+358,358,U2,,China,0.1385642712145302
+358,358,U2,,Europe,0.3709327723401987
+358,358,U2,,North America,0.5205231674082469
+358,358,U2,,Malaysia,0.4130547100355957
+358,358,U2,,Vietnam,0.3861701320745178
+358,358,U2,,South Korea,0.5151622113521623
+358,358,U2,,India,0.1385822413483675
+358,358,U2,,Thailand,0.282934911973411
+358,358,U2,,Rest of Asia,0.3625674090753252
+358,358,U2,,Rest of World,0.49174598479167136
+358,358,U3,,China,0.33964934632893806
+358,358,U3,,Europe,0.1633260667990488
+358,358,U3,,North America,0.20427969181154518
+358,358,U3,,Malaysia,0.521371767421727
+358,358,U3,,Vietnam,0.6011083129116728
+358,358,U3,,South Korea,0.4083682138244398
+358,358,U3,,India,0.2663612103145671
+358,358,U3,,Thailand,0.3019005387497016
+358,358,U3,,Rest of Asia,0.5493366968127951
+358,358,U3,,Rest of World,0.16256373584542128
+358,358,Assembly Cost - Electricity,Europe,,0.004766016951382426
+358,358,Assembly Cost - Labor,Europe,,0.022403067210884954
+358,358,Assembly Cost - Depreciation,Europe,,0.008279760106285209
+358,358,Assembly Cost - Operating Margin,Europe,,0.010324154553221257
+358,358,Assembly Cost - Maintenance,Europe,,0.002680066681431356
+358,358,Assembly Cost - RD SGA,Europe,,0.016234761962290026

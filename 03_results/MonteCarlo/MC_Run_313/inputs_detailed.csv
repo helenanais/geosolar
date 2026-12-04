@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+313,313,Trade Tariff (%),China,Europe,0.19427260114619815
+313,313,Trade Tariff (%),China,North America,0.44796971992205226
+313,313,Trade Tariff (%),China,Malaysia,0.07275161024863169
+313,313,Trade Tariff (%),China,Vietnam,0.24518014765513207
+313,313,Trade Tariff (%),China,South Korea,0.4616702011808002
+313,313,Trade Tariff (%),China,India,0.4006556511473671
+313,313,Trade Tariff (%),China,Thailand,0.4241859090598152
+313,313,Trade Tariff (%),China,Rest of Asia,0.33272298820431084
+313,313,Trade Tariff (%),China,Rest of World,0.07160957124775974
+313,313,Trade Tariff (%),Europe,China,0.058046953788193745
+313,313,Trade Tariff (%),Europe,North America,0.0386979688169557
+313,313,Trade Tariff (%),Europe,Malaysia,0.19145596215144112
+313,313,Trade Tariff (%),Europe,Vietnam,0.07321492676648478
+313,313,Trade Tariff (%),Europe,South Korea,0.22392865666866202
+313,313,Trade Tariff (%),Europe,India,0.17776367855363434
+313,313,Trade Tariff (%),Europe,Thailand,0.2165709649403093
+313,313,Trade Tariff (%),Europe,Rest of Asia,0.40040331907522203
+313,313,Trade Tariff (%),Europe,Rest of World,0.17750283849459936
+313,313,Trade Tariff (%),North America,China,0.023875300276390232
+313,313,Trade Tariff (%),North America,Europe,0.42478919781932206
+313,313,Trade Tariff (%),North America,Malaysia,0.31171284034166524
+313,313,Trade Tariff (%),North America,Vietnam,0.07079946558440775
+313,313,Trade Tariff (%),North America,South Korea,0.49853990549684823
+313,313,Trade Tariff (%),North America,India,0.21527545489832756
+313,313,Trade Tariff (%),North America,Thailand,0.4613006158580341
+313,313,Trade Tariff (%),North America,Rest of Asia,0.11520323373300417
+313,313,Trade Tariff (%),North America,Rest of World,0.25842423965169614
+313,313,Trade Tariff (%),Malaysia,China,0.3712250631625897
+313,313,Trade Tariff (%),Malaysia,Europe,0.043779815024891366
+313,313,Trade Tariff (%),Malaysia,North America,0.10190478890782906
+313,313,Trade Tariff (%),Malaysia,Vietnam,0.27818485230922346
+313,313,Trade Tariff (%),Malaysia,South Korea,0.003471099550335144
+313,313,Trade Tariff (%),Malaysia,India,0.17830557581754214
+313,313,Trade Tariff (%),Malaysia,Thailand,0.4248583791094955
+313,313,Trade Tariff (%),Malaysia,Rest of Asia,0.04565492991164116
+313,313,Trade Tariff (%),Malaysia,Rest of World,0.06516539769573032
+313,313,Trade Tariff (%),Vietnam,China,0.40966442966425226
+313,313,Trade Tariff (%),Vietnam,Europe,0.35563117122823257
+313,313,Trade Tariff (%),Vietnam,North America,0.2578200197409008
+313,313,Trade Tariff (%),Vietnam,Malaysia,0.1642461320448247
+313,313,Trade Tariff (%),Vietnam,South Korea,0.30937302347762774
+313,313,Trade Tariff (%),Vietnam,India,0.41421978625830497
+313,313,Trade Tariff (%),Vietnam,Thailand,0.25946547211163123
+313,313,Trade Tariff (%),Vietnam,Rest of Asia,0.32573267902608644
+313,313,Trade Tariff (%),Vietnam,Rest of World,0.42349482387643816
+313,313,Trade Tariff (%),South Korea,China,0.23898253638144623
+313,313,Trade Tariff (%),South Korea,Europe,0.3601912293061806
+313,313,Trade Tariff (%),South Korea,North America,0.35286119893871004
+313,313,Trade Tariff (%),South Korea,Malaysia,0.3872323716521507
+313,313,Trade Tariff (%),South Korea,Vietnam,0.07891153711875826
+313,313,Trade Tariff (%),South Korea,India,0.050217630827117
+313,313,Trade Tariff (%),South Korea,Thailand,0.31991896473457876
+313,313,Trade Tariff (%),South Korea,Rest of Asia,0.06112079157435363
+313,313,Trade Tariff (%),South Korea,Rest of World,0.27182148099492
+313,313,Trade Tariff (%),India,China,0.21139128671204416
+313,313,Trade Tariff (%),India,Europe,0.3746902658016997
+313,313,Trade Tariff (%),India,North America,0.006987947580014253
+313,313,Trade Tariff (%),India,Malaysia,0.42462864017302526
+313,313,Trade Tariff (%),India,Vietnam,0.3898372234961893
+313,313,Trade Tariff (%),India,South Korea,0.11903761492025977
+313,313,Trade Tariff (%),India,Thailand,0.4351202142637839
+313,313,Trade Tariff (%),India,Rest of Asia,0.22184875041388386
+313,313,Trade Tariff (%),India,Rest of World,0.09289464112355283
+313,313,Trade Tariff (%),Thailand,China,0.46363317423888917
+313,313,Trade Tariff (%),Thailand,Europe,0.0730052007298167
+313,313,Trade Tariff (%),Thailand,North America,0.2818914395512116
+313,313,Trade Tariff (%),Thailand,Malaysia,0.46929876628637274
+313,313,Trade Tariff (%),Thailand,Vietnam,0.13626218416959873
+313,313,Trade Tariff (%),Thailand,South Korea,0.3366471684615364
+313,313,Trade Tariff (%),Thailand,India,0.1487608768171535
+313,313,Trade Tariff (%),Thailand,Rest of Asia,0.47261511923031296
+313,313,Trade Tariff (%),Thailand,Rest of World,0.3490006784715788
+313,313,Trade Tariff (%),Rest of Asia,China,0.3684309807021578
+313,313,Trade Tariff (%),Rest of Asia,Europe,0.4539283680069828
+313,313,Trade Tariff (%),Rest of Asia,North America,0.04967511955725079
+313,313,Trade Tariff (%),Rest of Asia,Malaysia,0.23182497351626424
+313,313,Trade Tariff (%),Rest of Asia,Vietnam,0.005788294511732628
+313,313,Trade Tariff (%),Rest of Asia,South Korea,0.14116517460820077
+313,313,Trade Tariff (%),Rest of Asia,India,0.39169027085905933
+313,313,Trade Tariff (%),Rest of Asia,Thailand,0.12717188776411226
+313,313,Trade Tariff (%),Rest of Asia,Rest of World,0.15303538977742587
+313,313,Trade Tariff (%),Rest of World,China,0.014235564443927151
+313,313,Trade Tariff (%),Rest of World,Europe,0.27468257301427984
+313,313,Trade Tariff (%),Rest of World,North America,0.13566618495107313
+313,313,Trade Tariff (%),Rest of World,Malaysia,0.09113542291307858
+313,313,Trade Tariff (%),Rest of World,Vietnam,0.4328494949791646
+313,313,Trade Tariff (%),Rest of World,South Korea,0.07864279836219168
+313,313,Trade Tariff (%),Rest of World,India,0.12760447894983334
+313,313,Trade Tariff (%),Rest of World,Thailand,0.32731997468530255
+313,313,Trade Tariff (%),Rest of World,Rest of Asia,0.011304505776051577
+313,313,Max Premium (USD/W),,China,0.12716069661219676
+313,313,Max Premium (USD/W),,Europe,0.06130795481311825
+313,313,Max Premium (USD/W),,North America,0.03979991404448176
+313,313,Max Premium (USD/W),,Malaysia,0.047947346318299826
+313,313,Max Premium (USD/W),,Vietnam,0.13857434188171655
+313,313,Max Premium (USD/W),,South Korea,0.02560496888737414
+313,313,Max Premium (USD/W),,India,0.0688738135104966
+313,313,Max Premium (USD/W),,Thailand,0.061335523988691326
+313,313,Max Premium (USD/W),,Rest of Asia,0.06602429311706112
+313,313,Max Premium (USD/W),,Rest of World,0.14133648443545568
+313,313,Production Capacity Module (GW),China,,960.2052468766624
+313,313,Production Capacity Module (GW),Europe,,27.528847175751153
+313,313,Production Capacity Module (GW),North America,,26.681694719164717
+313,313,Production Capacity Module (GW),Malaysia,,24.016098818638923
+313,313,Production Capacity Module (GW),Vietnam,,39.70354642543368
+313,313,Production Capacity Module (GW),South Korea,,4.793652638737973
+313,313,Production Capacity Module (GW),India,,40.47890111171813
+313,313,Production Capacity Module (GW),Thailand,,23.65986815088265
+313,313,Production Capacity Module (GW),Rest of Asia,,0.0
+313,313,Production Capacity Module (GW),Rest of World,,317.61444755878847
+313,313,Utilization Rate Max,China,,0.8541550346321115
+313,313,Utilization Rate Max,Europe,,0.9523250035846441
+313,313,Utilization Rate Max,North America,,0.8956083798527338
+313,313,Utilization Rate Max,Malaysia,,0.8197989353580226
+313,313,Utilization Rate Max,Vietnam,,0.8550789556298786
+313,313,Utilization Rate Max,South Korea,,0.9588854618209053
+313,313,Utilization Rate Max,India,,0.9027940628853849
+313,313,Utilization Rate Max,Thailand,,0.890658961780279
+313,313,Utilization Rate Max,Rest of Asia,,0.8510302498763898
+313,313,Utilization Rate Max,Rest of World,,0.8227953203462481
+313,313,U1,,China,0.10500346718997922
+313,313,U1,,Europe,0.5178721351066096
+313,313,U1,,North America,0.6036876888931607
+313,313,U1,,Malaysia,0.36444883179505
+313,313,U1,,Vietnam,0.15261969967671365
+313,313,U1,,South Korea,0.48468308079294636
+313,313,U1,,India,0.48519463463114354
+313,313,U1,,Thailand,0.3637925818385915
+313,313,U1,,Rest of Asia,0.4558502689483895
+313,313,U1,,Rest of World,0.4968912171879257
+313,313,U2,,China,0.34893679382611215
+313,313,U2,,Europe,0.33242255374091595
+313,313,U2,,North America,0.273284323744822
+313,313,U2,,Malaysia,0.3271047963497079
+313,313,U2,,Vietnam,0.3642119446558796
+313,313,U2,,South Korea,0.281012210469204
+313,313,U2,,India,0.44492623822990535
+313,313,U2,,Thailand,0.13035379360706878
+313,313,U2,,Rest of Asia,0.04008855150653035
+313,313,U2,,Rest of World,0.17064932439251393
+313,313,U3,,China,0.5460597389839087
+313,313,U3,,Europe,0.1497053111524744
+313,313,U3,,North America,0.12302798736201741
+313,313,U3,,Malaysia,0.3084463718552421
+313,313,U3,,Vietnam,0.4831683556674067
+313,313,U3,,South Korea,0.23430470873784962
+313,313,U3,,India,0.06987912713895121
+313,313,U3,,Thailand,0.5058536245543397
+313,313,U3,,Rest of Asia,0.5040611795450801
+313,313,U3,,Rest of World,0.33245945841956037
+313,313,Assembly Cost - Electricity,Europe,,0.006698662636501183
+313,313,Assembly Cost - Labor,Europe,,0.029489625382842062
+313,313,Assembly Cost - Depreciation,Europe,,0.00719375408288904
+313,313,Assembly Cost - Operating Margin,Europe,,0.0133829952224411
+313,313,Assembly Cost - Maintenance,Europe,,0.0030781397733057668
+313,313,Assembly Cost - RD SGA,Europe,,0.016923178891944717

@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+328,328,Trade Tariff (%),China,Europe,0.2997973535241251
+328,328,Trade Tariff (%),China,North America,0.1823705324946085
+328,328,Trade Tariff (%),China,Malaysia,0.33587868262751847
+328,328,Trade Tariff (%),China,Vietnam,0.3778477212989907
+328,328,Trade Tariff (%),China,South Korea,0.24837543801236067
+328,328,Trade Tariff (%),China,India,0.37524955774183394
+328,328,Trade Tariff (%),China,Thailand,0.4915396388205825
+328,328,Trade Tariff (%),China,Rest of Asia,0.13501985519982956
+328,328,Trade Tariff (%),China,Rest of World,0.31568706377345407
+328,328,Trade Tariff (%),Europe,China,0.3255821505065566
+328,328,Trade Tariff (%),Europe,North America,0.16065540029552006
+328,328,Trade Tariff (%),Europe,Malaysia,0.20022985227037837
+328,328,Trade Tariff (%),Europe,Vietnam,0.41047072428871284
+328,328,Trade Tariff (%),Europe,South Korea,0.07626119014980715
+328,328,Trade Tariff (%),Europe,India,0.0736969692362856
+328,328,Trade Tariff (%),Europe,Thailand,0.17295389990692783
+328,328,Trade Tariff (%),Europe,Rest of Asia,0.30541155733624537
+328,328,Trade Tariff (%),Europe,Rest of World,0.16911042022978323
+328,328,Trade Tariff (%),North America,China,0.3773743297465257
+328,328,Trade Tariff (%),North America,Europe,0.45356455532485684
+328,328,Trade Tariff (%),North America,Malaysia,0.21600468813486084
+328,328,Trade Tariff (%),North America,Vietnam,0.10024563813994292
+328,328,Trade Tariff (%),North America,South Korea,0.12525396168563063
+328,328,Trade Tariff (%),North America,India,0.09565444059700101
+328,328,Trade Tariff (%),North America,Thailand,0.18268478197772126
+328,328,Trade Tariff (%),North America,Rest of Asia,0.33781333655894813
+328,328,Trade Tariff (%),North America,Rest of World,0.09896758869320904
+328,328,Trade Tariff (%),Malaysia,China,0.47883762318703516
+328,328,Trade Tariff (%),Malaysia,Europe,0.4139702200076942
+328,328,Trade Tariff (%),Malaysia,North America,0.43189261642375304
+328,328,Trade Tariff (%),Malaysia,Vietnam,0.34989066666760954
+328,328,Trade Tariff (%),Malaysia,South Korea,0.18932928581814984
+328,328,Trade Tariff (%),Malaysia,India,0.23509110650940973
+328,328,Trade Tariff (%),Malaysia,Thailand,0.22102698398408316
+328,328,Trade Tariff (%),Malaysia,Rest of Asia,0.1425018991575957
+328,328,Trade Tariff (%),Malaysia,Rest of World,0.491920774732042
+328,328,Trade Tariff (%),Vietnam,China,0.29558052372986077
+328,328,Trade Tariff (%),Vietnam,Europe,0.12948008139005485
+328,328,Trade Tariff (%),Vietnam,North America,0.4300565428576537
+328,328,Trade Tariff (%),Vietnam,Malaysia,0.42299513704384023
+328,328,Trade Tariff (%),Vietnam,South Korea,0.16615473407117626
+328,328,Trade Tariff (%),Vietnam,India,0.00916502757843013
+328,328,Trade Tariff (%),Vietnam,Thailand,0.47742119913893866
+328,328,Trade Tariff (%),Vietnam,Rest of Asia,0.04515846659559297
+328,328,Trade Tariff (%),Vietnam,Rest of World,0.03026085431123171
+328,328,Trade Tariff (%),South Korea,China,0.3726965198895574
+328,328,Trade Tariff (%),South Korea,Europe,0.2864464432657614
+328,328,Trade Tariff (%),South Korea,North America,0.41893289622090446
+328,328,Trade Tariff (%),South Korea,Malaysia,0.28416921534914275
+328,328,Trade Tariff (%),South Korea,Vietnam,0.1595972877078083
+328,328,Trade Tariff (%),South Korea,India,0.47182743335477006
+328,328,Trade Tariff (%),South Korea,Thailand,0.22494206962601188
+328,328,Trade Tariff (%),South Korea,Rest of Asia,0.11735020782227112
+328,328,Trade Tariff (%),South Korea,Rest of World,0.09903534169526507
+328,328,Trade Tariff (%),India,China,0.24720912518780724
+328,328,Trade Tariff (%),India,Europe,0.02622496479479053
+328,328,Trade Tariff (%),India,North America,0.448425403977272
+328,328,Trade Tariff (%),India,Malaysia,0.20324188067803844
+328,328,Trade Tariff (%),India,Vietnam,0.23803488478216162
+328,328,Trade Tariff (%),India,South Korea,0.1595414905860918
+328,328,Trade Tariff (%),India,Thailand,0.11153213905790649
+328,328,Trade Tariff (%),India,Rest of Asia,0.40055277600456207
+328,328,Trade Tariff (%),India,Rest of World,0.23407795258677377
+328,328,Trade Tariff (%),Thailand,China,0.42204962649708755
+328,328,Trade Tariff (%),Thailand,Europe,0.4936312861278519
+328,328,Trade Tariff (%),Thailand,North America,0.014700576974908286
+328,328,Trade Tariff (%),Thailand,Malaysia,0.07079396632017254
+328,328,Trade Tariff (%),Thailand,Vietnam,0.042316967109732984
+328,328,Trade Tariff (%),Thailand,South Korea,0.043336492328766796
+328,328,Trade Tariff (%),Thailand,India,0.44682325016647684
+328,328,Trade Tariff (%),Thailand,Rest of Asia,0.3568552968380914
+328,328,Trade Tariff (%),Thailand,Rest of World,0.4081410386807798
+328,328,Trade Tariff (%),Rest of Asia,China,0.12380659020822415
+328,328,Trade Tariff (%),Rest of Asia,Europe,0.13843860897199367
+328,328,Trade Tariff (%),Rest of Asia,North America,0.45687752625362255
+328,328,Trade Tariff (%),Rest of Asia,Malaysia,0.4681108440288851
+328,328,Trade Tariff (%),Rest of Asia,Vietnam,0.4107520024665658
+328,328,Trade Tariff (%),Rest of Asia,South Korea,0.4803937730209861
+328,328,Trade Tariff (%),Rest of Asia,India,0.14490599597814413
+328,328,Trade Tariff (%),Rest of Asia,Thailand,0.328145898095003
+328,328,Trade Tariff (%),Rest of Asia,Rest of World,0.019307272805357434
+328,328,Trade Tariff (%),Rest of World,China,0.31426104516431436
+328,328,Trade Tariff (%),Rest of World,Europe,0.15523671333092526
+328,328,Trade Tariff (%),Rest of World,North America,0.19223463813092173
+328,328,Trade Tariff (%),Rest of World,Malaysia,0.381713708798095
+328,328,Trade Tariff (%),Rest of World,Vietnam,0.24651196793890007
+328,328,Trade Tariff (%),Rest of World,South Korea,0.1905884914810791
+328,328,Trade Tariff (%),Rest of World,India,0.3311698054738989
+328,328,Trade Tariff (%),Rest of World,Thailand,0.29456060884972496
+328,328,Trade Tariff (%),Rest of World,Rest of Asia,0.3474766607155746
+328,328,Max Premium (USD/W),,China,0.14124460630522997
+328,328,Max Premium (USD/W),,Europe,0.13013703111809635
+328,328,Max Premium (USD/W),,North America,0.04152279724503026
+328,328,Max Premium (USD/W),,Malaysia,0.04664996721826181
+328,328,Max Premium (USD/W),,Vietnam,0.047369656832416375
+328,328,Max Premium (USD/W),,South Korea,0.06185569487218459
+328,328,Max Premium (USD/W),,India,0.02667076631309987
+328,328,Max Premium (USD/W),,Thailand,0.11309245524255876
+328,328,Max Premium (USD/W),,Rest of Asia,0.024467737283787552
+328,328,Max Premium (USD/W),,Rest of World,0.040827690735152106
+328,328,Production Capacity Module (GW),China,,952.8183216290367
+328,328,Production Capacity Module (GW),Europe,,29.538727732229592
+328,328,Production Capacity Module (GW),North America,,24.696639288039666
+328,328,Production Capacity Module (GW),Malaysia,,21.868407555880555
+328,328,Production Capacity Module (GW),Vietnam,,39.08454882753094
+328,328,Production Capacity Module (GW),South Korea,,6.675125999881858
+328,328,Production Capacity Module (GW),India,,48.23166640657151
+328,328,Production Capacity Module (GW),Thailand,,23.465208223897505
+328,328,Production Capacity Module (GW),Rest of Asia,,0.0
+328,328,Production Capacity Module (GW),Rest of World,,385.6224338638012
+328,328,Utilization Rate Max,China,,0.960842237759141
+328,328,Utilization Rate Max,Europe,,0.9559796614413721
+328,328,Utilization Rate Max,North America,,0.9069087169815054
+328,328,Utilization Rate Max,Malaysia,,0.9554134520567313
+328,328,Utilization Rate Max,Vietnam,,0.9213806438394397
+328,328,Utilization Rate Max,South Korea,,0.9371531698774643
+328,328,Utilization Rate Max,India,,0.8533004045313839
+328,328,Utilization Rate Max,Thailand,,0.9105968221922653
+328,328,Utilization Rate Max,Rest of Asia,,0.9531566263163814
+328,328,Utilization Rate Max,Rest of World,,0.8343240301482537
+328,328,U1,,China,0.414494391732512
+328,328,U1,,Europe,0.5541916311293914
+328,328,U1,,North America,0.32219651640902935
+328,328,U1,,Malaysia,0.5359619007270889
+328,328,U1,,Vietnam,0.4668118948837877
+328,328,U1,,South Korea,0.42144231159008916
+328,328,U1,,India,0.6030461591450005
+328,328,U1,,Thailand,0.47216715546011384
+328,328,U1,,Rest of Asia,0.242025764880851
+328,328,U1,,Rest of World,0.5258203902453368
+328,328,U2,,China,0.43647573724840916
+328,328,U2,,Europe,0.3775935084279649
+328,328,U2,,North America,0.11943988224683041
+328,328,U2,,Malaysia,0.06566903418620433
+328,328,U2,,Vietnam,0.3881225298336017
+328,328,U2,,South Korea,0.5654623960115995
+328,328,U2,,India,0.08226426028938626
+328,328,U2,,Thailand,0.013222206550788316
+328,328,U2,,Rest of Asia,0.49271933194658135
+328,328,U2,,Rest of World,0.10094785691986154
+328,328,U3,,China,0.1490298710190788
+328,328,U3,,Europe,0.06821486044264363
+328,328,U3,,North America,0.5583636013441402
+328,328,U3,,Malaysia,0.39836906508670683
+328,328,U3,,Vietnam,0.14506557528261071
+328,328,U3,,South Korea,0.013095292398311252
+328,328,U3,,India,0.31468958056561325
+328,328,U3,,Thailand,0.5146106379890978
+328,328,U3,,Rest of Asia,0.26525490317256767
+328,328,U3,,Rest of World,0.37323175283480164
+328,328,Assembly Cost - Electricity,Europe,,0.005363399267482457
+328,328,Assembly Cost - Labor,Europe,,0.02741821785078699
+328,328,Assembly Cost - Depreciation,Europe,,0.009995515259804758
+328,328,Assembly Cost - Operating Margin,Europe,,0.01288012184523258
+328,328,Assembly Cost - Maintenance,Europe,,0.0025865579096750915
+328,328,Assembly Cost - RD SGA,Europe,,0.01659022620311035

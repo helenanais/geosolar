@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+315,315,Trade Tariff (%),China,Europe,0.2312694774961796
+315,315,Trade Tariff (%),China,North America,0.10953168387610795
+315,315,Trade Tariff (%),China,Malaysia,0.2937909020688365
+315,315,Trade Tariff (%),China,Vietnam,0.3250746962885267
+315,315,Trade Tariff (%),China,South Korea,0.3260797385026551
+315,315,Trade Tariff (%),China,India,0.09133080228486368
+315,315,Trade Tariff (%),China,Thailand,0.2745128990543722
+315,315,Trade Tariff (%),China,Rest of Asia,0.07395969807679387
+315,315,Trade Tariff (%),China,Rest of World,0.39873926570115387
+315,315,Trade Tariff (%),Europe,China,0.34759980772904836
+315,315,Trade Tariff (%),Europe,North America,0.21783340688770414
+315,315,Trade Tariff (%),Europe,Malaysia,0.24837436023675602
+315,315,Trade Tariff (%),Europe,Vietnam,0.41542422354755415
+315,315,Trade Tariff (%),Europe,South Korea,0.17178523975288412
+315,315,Trade Tariff (%),Europe,India,0.2844020537872576
+315,315,Trade Tariff (%),Europe,Thailand,0.13366425213427885
+315,315,Trade Tariff (%),Europe,Rest of Asia,0.2218980057511522
+315,315,Trade Tariff (%),Europe,Rest of World,0.03317830885543166
+315,315,Trade Tariff (%),North America,China,0.041936696904892934
+315,315,Trade Tariff (%),North America,Europe,0.2943473793155096
+315,315,Trade Tariff (%),North America,Malaysia,0.3856811877640503
+315,315,Trade Tariff (%),North America,Vietnam,0.37117778776036364
+315,315,Trade Tariff (%),North America,South Korea,0.012606076470222327
+315,315,Trade Tariff (%),North America,India,0.1532490648407815
+315,315,Trade Tariff (%),North America,Thailand,0.031170146327749393
+315,315,Trade Tariff (%),North America,Rest of Asia,0.3070884723619003
+315,315,Trade Tariff (%),North America,Rest of World,0.302922341512813
+315,315,Trade Tariff (%),Malaysia,China,0.21534155992510895
+315,315,Trade Tariff (%),Malaysia,Europe,0.3381024279739691
+315,315,Trade Tariff (%),Malaysia,North America,0.161036390384021
+315,315,Trade Tariff (%),Malaysia,Vietnam,0.03212075184087576
+315,315,Trade Tariff (%),Malaysia,South Korea,0.15506966376391607
+315,315,Trade Tariff (%),Malaysia,India,0.12357745457923586
+315,315,Trade Tariff (%),Malaysia,Thailand,0.04185803503548963
+315,315,Trade Tariff (%),Malaysia,Rest of Asia,0.06497283936027859
+315,315,Trade Tariff (%),Malaysia,Rest of World,0.13991834239647716
+315,315,Trade Tariff (%),Vietnam,China,0.3453917001996763
+315,315,Trade Tariff (%),Vietnam,Europe,0.025398636601042357
+315,315,Trade Tariff (%),Vietnam,North America,0.09819829256034679
+315,315,Trade Tariff (%),Vietnam,Malaysia,0.48644702852137506
+315,315,Trade Tariff (%),Vietnam,South Korea,0.09126410699153148
+315,315,Trade Tariff (%),Vietnam,India,0.07424187906683144
+315,315,Trade Tariff (%),Vietnam,Thailand,0.4198502194686468
+315,315,Trade Tariff (%),Vietnam,Rest of Asia,0.32930824751396154
+315,315,Trade Tariff (%),Vietnam,Rest of World,0.2297833121485786
+315,315,Trade Tariff (%),South Korea,China,0.20695501272658462
+315,315,Trade Tariff (%),South Korea,Europe,0.3859819769398352
+315,315,Trade Tariff (%),South Korea,North America,0.45154673695305825
+315,315,Trade Tariff (%),South Korea,Malaysia,0.29130995629158973
+315,315,Trade Tariff (%),South Korea,Vietnam,0.08865345638941058
+315,315,Trade Tariff (%),South Korea,India,0.21227949486583936
+315,315,Trade Tariff (%),South Korea,Thailand,0.39045030973592826
+315,315,Trade Tariff (%),South Korea,Rest of Asia,0.46610136999053964
+315,315,Trade Tariff (%),South Korea,Rest of World,0.37752482590843284
+315,315,Trade Tariff (%),India,China,0.071969708374447
+315,315,Trade Tariff (%),India,Europe,0.03248265313640297
+315,315,Trade Tariff (%),India,North America,0.11671106982429419
+315,315,Trade Tariff (%),India,Malaysia,0.01542007068420942
+315,315,Trade Tariff (%),India,Vietnam,0.4507186700394418
+315,315,Trade Tariff (%),India,South Korea,0.2664111626313231
+315,315,Trade Tariff (%),India,Thailand,0.09559121712407603
+315,315,Trade Tariff (%),India,Rest of Asia,0.46908084392169597
+315,315,Trade Tariff (%),India,Rest of World,0.05748887855704354
+315,315,Trade Tariff (%),Thailand,China,0.20320732234631628
+315,315,Trade Tariff (%),Thailand,Europe,0.3662993688812462
+315,315,Trade Tariff (%),Thailand,North America,0.49250417167811145
+315,315,Trade Tariff (%),Thailand,Malaysia,0.05706188792249922
+315,315,Trade Tariff (%),Thailand,Vietnam,0.2798362933716711
+315,315,Trade Tariff (%),Thailand,South Korea,0.23545666283909278
+315,315,Trade Tariff (%),Thailand,India,0.40083840032543755
+315,315,Trade Tariff (%),Thailand,Rest of Asia,0.23509429170330015
+315,315,Trade Tariff (%),Thailand,Rest of World,0.43767252085829617
+315,315,Trade Tariff (%),Rest of Asia,China,0.0639272490328584
+315,315,Trade Tariff (%),Rest of Asia,Europe,0.05092229662196007
+315,315,Trade Tariff (%),Rest of Asia,North America,0.1736125275596685
+315,315,Trade Tariff (%),Rest of Asia,Malaysia,0.3171902747736243
+315,315,Trade Tariff (%),Rest of Asia,Vietnam,0.15229172443616468
+315,315,Trade Tariff (%),Rest of Asia,South Korea,0.4370494262332975
+315,315,Trade Tariff (%),Rest of Asia,India,0.44508616986474997
+315,315,Trade Tariff (%),Rest of Asia,Thailand,0.17330534383886903
+315,315,Trade Tariff (%),Rest of Asia,Rest of World,0.37822409936561396
+315,315,Trade Tariff (%),Rest of World,China,0.06271576036161847
+315,315,Trade Tariff (%),Rest of World,Europe,0.2386856100494335
+315,315,Trade Tariff (%),Rest of World,North America,0.055842277074456825
+315,315,Trade Tariff (%),Rest of World,Malaysia,0.018870567322920473
+315,315,Trade Tariff (%),Rest of World,Vietnam,0.2829403711714298
+315,315,Trade Tariff (%),Rest of World,South Korea,0.24371902414988478
+315,315,Trade Tariff (%),Rest of World,India,0.16141088588915142
+315,315,Trade Tariff (%),Rest of World,Thailand,0.404128405256388
+315,315,Trade Tariff (%),Rest of World,Rest of Asia,0.1256096271515852
+315,315,Max Premium (USD/W),,China,0.04567866051540803
+315,315,Max Premium (USD/W),,Europe,0.11501173064805142
+315,315,Max Premium (USD/W),,North America,0.08228224449140902
+315,315,Max Premium (USD/W),,Malaysia,0.020336570096306544
+315,315,Max Premium (USD/W),,Vietnam,0.03482363630807322
+315,315,Max Premium (USD/W),,South Korea,0.05850291280860735
+315,315,Max Premium (USD/W),,India,0.02779326668663364
+315,315,Max Premium (USD/W),,Thailand,0.0919782245108175
+315,315,Max Premium (USD/W),,Rest of Asia,0.1253200520403867
+315,315,Max Premium (USD/W),,Rest of World,0.12506864184306699
+315,315,Production Capacity Module (GW),China,,1228.4053035561294
+315,315,Production Capacity Module (GW),Europe,,29.75994240554639
+315,315,Production Capacity Module (GW),North America,,27.233706187280788
+315,315,Production Capacity Module (GW),Malaysia,,24.771346399472144
+315,315,Production Capacity Module (GW),Vietnam,,36.39949621867808
+315,315,Production Capacity Module (GW),South Korea,,4.900337641292518
+315,315,Production Capacity Module (GW),India,,47.61230183309401
+315,315,Production Capacity Module (GW),Thailand,,29.135765968006428
+315,315,Production Capacity Module (GW),Rest of Asia,,0.0
+315,315,Production Capacity Module (GW),Rest of World,,280.8967285952529
+315,315,Utilization Rate Max,China,,0.8739450639011499
+315,315,Utilization Rate Max,Europe,,0.8452185387635807
+315,315,Utilization Rate Max,North America,,0.9618758036353359
+315,315,Utilization Rate Max,Malaysia,,0.9375787350805094
+315,315,Utilization Rate Max,Vietnam,,0.8178987712168909
+315,315,Utilization Rate Max,South Korea,,0.8278642344828656
+315,315,Utilization Rate Max,India,,0.884620600679054
+315,315,Utilization Rate Max,Thailand,,0.9967738374774037
+315,315,Utilization Rate Max,Rest of Asia,,0.9573895134772941
+315,315,Utilization Rate Max,Rest of World,,0.9561631920077519
+315,315,U1,,China,0.6036876888931607
+315,315,U1,,Europe,0.36444883179505
+315,315,U1,,North America,0.15261969967671365
+315,315,U1,,Malaysia,0.48468308079294636
+315,315,U1,,Vietnam,0.48519463463114354
+315,315,U1,,South Korea,0.3637925818385915
+315,315,U1,,India,0.4558502689483895
+315,315,U1,,Thailand,0.4968912171879257
+315,315,U1,,Rest of Asia,0.4897342388297785
+315,315,U1,,Rest of World,0.09542991899246367
+315,315,U2,,China,0.273284323744822
+315,315,U2,,Europe,0.3271047963497079
+315,315,U2,,North America,0.3642119446558796
+315,315,U2,,Malaysia,0.281012210469204
+315,315,U2,,Vietnam,0.44492623822990535
+315,315,U2,,South Korea,0.13035379360706878
+315,315,U2,,India,0.04008855150653035
+315,315,U2,,Thailand,0.17064932439251393
+315,315,U2,,Rest of Asia,0.05551802801274396
+315,315,U2,,Rest of World,0.8131937171950734
+315,315,U3,,China,0.12302798736201741
+315,315,U3,,Europe,0.3084463718552421
+315,315,U3,,North America,0.4831683556674067
+315,315,U3,,Malaysia,0.23430470873784962
+315,315,U3,,Vietnam,0.06987912713895121
+315,315,U3,,South Korea,0.5058536245543397
+315,315,U3,,India,0.5040611795450801
+315,315,U3,,Thailand,0.33245945841956037
+315,315,U3,,Rest of Asia,0.4547477331574774
+315,315,U3,,Rest of World,0.09137636381246297
+315,315,Assembly Cost - Electricity,Europe,,0.005588429421316053
+315,315,Assembly Cost - Labor,Europe,,0.025403942042396255
+315,315,Assembly Cost - Depreciation,Europe,,0.009794728728816196
+315,315,Assembly Cost - Operating Margin,Europe,,0.010806820620872048
+315,315,Assembly Cost - Maintenance,Europe,,0.0032118937277295988
+315,315,Assembly Cost - RD SGA,Europe,,0.019086546329558494

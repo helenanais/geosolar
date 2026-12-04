@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+204,204,Trade Tariff (%),China,Europe,0.19615868268138725
+204,204,Trade Tariff (%),China,North America,0.28399249487743106
+204,204,Trade Tariff (%),China,Malaysia,0.0007987782604991223
+204,204,Trade Tariff (%),China,Vietnam,0.4269610567597127
+204,204,Trade Tariff (%),China,South Korea,0.2986594409641608
+204,204,Trade Tariff (%),China,India,0.37083067822813004
+204,204,Trade Tariff (%),China,Thailand,0.34289188083980954
+204,204,Trade Tariff (%),China,Rest of Asia,0.390044993420426
+204,204,Trade Tariff (%),China,Rest of World,0.3895274627103108
+204,204,Trade Tariff (%),Europe,China,0.48820916358225497
+204,204,Trade Tariff (%),Europe,North America,0.18440222543012136
+204,204,Trade Tariff (%),Europe,Malaysia,0.09381944572222006
+204,204,Trade Tariff (%),Europe,Vietnam,0.30074449484049026
+204,204,Trade Tariff (%),Europe,South Korea,0.22112145360661883
+204,204,Trade Tariff (%),Europe,India,0.46060446736444594
+204,204,Trade Tariff (%),Europe,Thailand,0.08077681578018703
+204,204,Trade Tariff (%),Europe,Rest of Asia,0.03973892688081948
+204,204,Trade Tariff (%),Europe,Rest of World,0.06034930648040415
+204,204,Trade Tariff (%),North America,China,0.14326066641462243
+204,204,Trade Tariff (%),North America,Europe,0.10076740955891317
+204,204,Trade Tariff (%),North America,Malaysia,0.45772452562835914
+204,204,Trade Tariff (%),North America,Vietnam,0.27261154816508887
+204,204,Trade Tariff (%),North America,South Korea,0.06762847231605917
+204,204,Trade Tariff (%),North America,India,0.3569043299765996
+204,204,Trade Tariff (%),North America,Thailand,0.215122613392708
+204,204,Trade Tariff (%),North America,Rest of Asia,0.4900659689052826
+204,204,Trade Tariff (%),North America,Rest of World,0.2734146131900486
+204,204,Trade Tariff (%),Malaysia,China,0.2929090573066319
+204,204,Trade Tariff (%),Malaysia,Europe,0.4410703033473778
+204,204,Trade Tariff (%),Malaysia,North America,0.04328539156134248
+204,204,Trade Tariff (%),Malaysia,Vietnam,0.3200057463959729
+204,204,Trade Tariff (%),Malaysia,South Korea,0.05542587411252614
+204,204,Trade Tariff (%),Malaysia,India,0.20835335175947833
+204,204,Trade Tariff (%),Malaysia,Thailand,0.31923967184180996
+204,204,Trade Tariff (%),Malaysia,Rest of Asia,0.29281477625539565
+204,204,Trade Tariff (%),Malaysia,Rest of World,0.47308635876981087
+204,204,Trade Tariff (%),Vietnam,China,0.18526051622308076
+204,204,Trade Tariff (%),Vietnam,Europe,0.496119704829995
+204,204,Trade Tariff (%),Vietnam,North America,0.37465972483796534
+204,204,Trade Tariff (%),Vietnam,Malaysia,0.3776862757633907
+204,204,Trade Tariff (%),Vietnam,South Korea,0.11929034772172775
+204,204,Trade Tariff (%),Vietnam,India,0.18506339772098135
+204,204,Trade Tariff (%),Vietnam,Thailand,0.36593780420502114
+204,204,Trade Tariff (%),Vietnam,Rest of Asia,0.35341089347957716
+204,204,Trade Tariff (%),Vietnam,Rest of World,0.39217150636392756
+204,204,Trade Tariff (%),South Korea,China,0.45901342036962595
+204,204,Trade Tariff (%),South Korea,Europe,0.011155516385638387
+204,204,Trade Tariff (%),South Korea,North America,0.0008803458787481899
+204,204,Trade Tariff (%),South Korea,Malaysia,0.20620390870944427
+204,204,Trade Tariff (%),South Korea,Vietnam,0.41905691820001384
+204,204,Trade Tariff (%),South Korea,India,0.3588200431921601
+204,204,Trade Tariff (%),South Korea,Thailand,0.13380704756126482
+204,204,Trade Tariff (%),South Korea,Rest of Asia,0.2871081085516613
+204,204,Trade Tariff (%),South Korea,Rest of World,0.4094172351905222
+204,204,Trade Tariff (%),India,China,0.475027952538241
+204,204,Trade Tariff (%),India,Europe,0.2091608648742163
+204,204,Trade Tariff (%),India,North America,0.17401857879661614
+204,204,Trade Tariff (%),India,Malaysia,0.07096175322231613
+204,204,Trade Tariff (%),India,Vietnam,0.17692457061877426
+204,204,Trade Tariff (%),India,South Korea,0.416758211713937
+204,204,Trade Tariff (%),India,Thailand,0.4373438024971464
+204,204,Trade Tariff (%),India,Rest of Asia,0.30699339125722697
+204,204,Trade Tariff (%),India,Rest of World,0.15291493008740864
+204,204,Trade Tariff (%),Thailand,China,0.12044547525079369
+204,204,Trade Tariff (%),Thailand,Europe,0.2663495885847584
+204,204,Trade Tariff (%),Thailand,North America,0.4343402550585983
+204,204,Trade Tariff (%),Thailand,Malaysia,0.4802849050923498
+204,204,Trade Tariff (%),Thailand,Vietnam,0.02186372402535841
+204,204,Trade Tariff (%),Thailand,South Korea,0.04341502150376536
+204,204,Trade Tariff (%),Thailand,India,0.05368733056139663
+204,204,Trade Tariff (%),Thailand,Rest of Asia,0.46218870502646786
+204,204,Trade Tariff (%),Thailand,Rest of World,0.4704501800160222
+204,204,Trade Tariff (%),Rest of Asia,China,0.4414848928105287
+204,204,Trade Tariff (%),Rest of Asia,Europe,0.4095874732828646
+204,204,Trade Tariff (%),Rest of Asia,North America,0.011892761808317831
+204,204,Trade Tariff (%),Rest of Asia,Malaysia,0.3524508403295843
+204,204,Trade Tariff (%),Rest of Asia,Vietnam,0.39724815036085825
+204,204,Trade Tariff (%),Rest of Asia,South Korea,0.436547236278556
+204,204,Trade Tariff (%),Rest of Asia,India,0.4107230419762007
+204,204,Trade Tariff (%),Rest of Asia,Thailand,0.2005812894296749
+204,204,Trade Tariff (%),Rest of Asia,Rest of World,0.33160419338933195
+204,204,Trade Tariff (%),Rest of World,China,0.18211198902199882
+204,204,Trade Tariff (%),Rest of World,Europe,0.35070621033934046
+204,204,Trade Tariff (%),Rest of World,North America,0.07842026838990052
+204,204,Trade Tariff (%),Rest of World,Malaysia,0.16216247798216754
+204,204,Trade Tariff (%),Rest of World,Vietnam,0.36631466448422334
+204,204,Trade Tariff (%),Rest of World,South Korea,0.4135562725892086
+204,204,Trade Tariff (%),Rest of World,India,0.4225908320434492
+204,204,Trade Tariff (%),Rest of World,Thailand,0.3211544470052345
+204,204,Trade Tariff (%),Rest of World,Rest of Asia,0.18550356692407155
+204,204,Max Premium (USD/W),,China,0.025691963437301214
+204,204,Max Premium (USD/W),,Europe,0.12457511435111696
+204,204,Max Premium (USD/W),,North America,0.03050093796873879
+204,204,Max Premium (USD/W),,Malaysia,0.1403501859933324
+204,204,Max Premium (USD/W),,Vietnam,0.1006670221983318
+204,204,Max Premium (USD/W),,South Korea,0.11073462906463162
+204,204,Max Premium (USD/W),,India,0.09793609803892872
+204,204,Max Premium (USD/W),,Thailand,0.1411714274922838
+204,204,Max Premium (USD/W),,Rest of Asia,0.1429216254040144
+204,204,Max Premium (USD/W),,Rest of World,0.08652044309999424
+204,204,Production Capacity Module (GW),China,,858.6751486727458
+204,204,Production Capacity Module (GW),Europe,,23.13254399279924
+204,204,Production Capacity Module (GW),North America,,24.31908572023774
+204,204,Production Capacity Module (GW),Malaysia,,17.67785098214593
+204,204,Production Capacity Module (GW),Vietnam,,32.51081731565221
+204,204,Production Capacity Module (GW),South Korea,,5.141647437901662
+204,204,Production Capacity Module (GW),India,,47.79022282891685
+204,204,Production Capacity Module (GW),Thailand,,22.917053851782345
+204,204,Production Capacity Module (GW),Rest of Asia,,0.0
+204,204,Production Capacity Module (GW),Rest of World,,273.90669621437166
+204,204,Utilization Rate Max,China,,0.966729580459021
+204,204,Utilization Rate Max,Europe,,0.9239571647444579
+204,204,Utilization Rate Max,North America,,0.9846628588387513
+204,204,Utilization Rate Max,Malaysia,,0.8617377824796852
+204,204,Utilization Rate Max,Vietnam,,0.8043263775669107
+204,204,Utilization Rate Max,South Korea,,0.9666697022529739
+204,204,Utilization Rate Max,India,,0.8406858114745932
+204,204,Utilization Rate Max,Thailand,,0.950888810712232
+204,204,Utilization Rate Max,Rest of Asia,,0.8283324176883345
+204,204,Utilization Rate Max,Rest of World,,0.8252162197316721
+204,204,U1,,China,0.4706658942707454
+204,204,U1,,Europe,0.3823381433122461
+204,204,U1,,North America,0.4460858440336143
+204,204,U1,,Malaysia,0.3821045393154485
+204,204,U1,,Vietnam,0.112325646052067
+204,204,U1,,South Korea,0.42160978152482625
+204,204,U1,,India,0.08426505624617366
+204,204,U1,,Thailand,0.3197275563664667
+204,204,U1,,Rest of Asia,0.1947954606485694
+204,204,U1,,Rest of World,0.10491715571542787
+204,204,U2,,China,0.19280841659410297
+204,204,U2,,Europe,0.22334514261996047
+204,204,U2,,North America,0.5061802360833928
+204,204,U2,,Malaysia,0.27806890043726606
+204,204,U2,,Vietnam,0.8183110262761567
+204,204,U2,,South Korea,0.16904549722638182
+204,204,U2,,India,0.2553886802449259
+204,204,U2,,Thailand,0.28349824478330604
+204,204,U2,,Rest of Asia,0.762523591944215
+204,204,U2,,Rest of World,0.4414469602681861
+204,204,U3,,China,0.3365256891351516
+204,204,U3,,Europe,0.39431671406779345
+204,204,U3,,North America,0.047733919882992894
+204,204,U3,,Malaysia,0.3398265602472854
+204,204,U3,,Vietnam,0.06936332767177625
+204,204,U3,,South Korea,0.4093447212487918
+204,204,U3,,India,0.6603462635089005
+204,204,U3,,Thailand,0.3967741988502273
+204,204,U3,,Rest of Asia,0.04268094740721544
+204,204,U3,,Rest of World,0.45363588401638594
+204,204,Assembly Cost - Electricity,Europe,,0.005150343440522485
+204,204,Assembly Cost - Labor,Europe,,0.025718015457887947
+204,204,Assembly Cost - Depreciation,Europe,,0.00942684310938751
+204,204,Assembly Cost - Operating Margin,Europe,,0.012808313102845416
+204,204,Assembly Cost - Maintenance,Europe,,0.002776038907873395
+204,204,Assembly Cost - RD SGA,Europe,,0.01655272197955693

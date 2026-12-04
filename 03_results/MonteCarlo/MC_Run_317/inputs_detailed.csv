@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+317,317,Trade Tariff (%),China,Europe,0.4293054164037492
+317,317,Trade Tariff (%),China,North America,0.4127799372289616
+317,317,Trade Tariff (%),China,Malaysia,0.20788028037132478
+317,317,Trade Tariff (%),China,Vietnam,0.47706176156617586
+317,317,Trade Tariff (%),China,South Korea,0.18428994103928426
+317,317,Trade Tariff (%),China,India,0.33899781658434325
+317,317,Trade Tariff (%),China,Thailand,0.3123686351045299
+317,317,Trade Tariff (%),China,Rest of Asia,0.04728745873723361
+317,317,Trade Tariff (%),China,Rest of World,0.04369856841078534
+317,317,Trade Tariff (%),Europe,China,0.1926799370518606
+317,317,Trade Tariff (%),Europe,North America,0.4663858169455763
+317,317,Trade Tariff (%),Europe,Malaysia,0.16313143314258466
+317,317,Trade Tariff (%),Europe,Vietnam,0.4816337549102674
+317,317,Trade Tariff (%),Europe,South Korea,0.11820158473541309
+317,317,Trade Tariff (%),Europe,India,0.24231726751579058
+317,317,Trade Tariff (%),Europe,Thailand,0.45124959417042565
+317,317,Trade Tariff (%),Europe,Rest of Asia,0.20550921245566828
+317,317,Trade Tariff (%),Europe,Rest of World,0.26872169815383484
+317,317,Trade Tariff (%),North America,China,0.18190979901360382
+317,317,Trade Tariff (%),North America,Europe,0.2960884327882728
+317,317,Trade Tariff (%),North America,Malaysia,0.18393719992160884
+317,317,Trade Tariff (%),North America,Vietnam,0.07179693567204287
+317,317,Trade Tariff (%),North America,South Korea,0.050241354022225904
+317,317,Trade Tariff (%),North America,India,0.12595376158212168
+317,317,Trade Tariff (%),North America,Thailand,0.009808907653292676
+317,317,Trade Tariff (%),North America,Rest of Asia,0.36930081780200164
+317,317,Trade Tariff (%),North America,Rest of World,0.012461731625722061
+317,317,Trade Tariff (%),Malaysia,China,0.3189482242398359
+317,317,Trade Tariff (%),Malaysia,Europe,0.15021495695020054
+317,317,Trade Tariff (%),Malaysia,North America,0.2554647832913132
+317,317,Trade Tariff (%),Malaysia,Vietnam,0.45493673223163467
+317,317,Trade Tariff (%),Malaysia,South Korea,0.23386475385991445
+317,317,Trade Tariff (%),Malaysia,India,0.2734018522307401
+317,317,Trade Tariff (%),Malaysia,Thailand,0.25478792091531866
+317,317,Trade Tariff (%),Malaysia,Rest of Asia,0.4402043650491403
+317,317,Trade Tariff (%),Malaysia,Rest of World,0.36290791183554894
+317,317,Trade Tariff (%),Vietnam,China,0.4082398972183179
+317,317,Trade Tariff (%),Vietnam,Europe,0.393113295587561
+317,317,Trade Tariff (%),Vietnam,North America,0.4974986595329984
+317,317,Trade Tariff (%),Vietnam,Malaysia,0.42638225374191274
+317,317,Trade Tariff (%),Vietnam,South Korea,0.1762288869441168
+317,317,Trade Tariff (%),Vietnam,India,0.1536663058335473
+317,317,Trade Tariff (%),Vietnam,Thailand,0.15803116664786088
+317,317,Trade Tariff (%),Vietnam,Rest of Asia,0.25857443499273636
+317,317,Trade Tariff (%),Vietnam,Rest of World,0.48721949944705867
+317,317,Trade Tariff (%),South Korea,China,0.48506897537656996
+317,317,Trade Tariff (%),South Korea,Europe,0.35134958161857743
+317,317,Trade Tariff (%),South Korea,North America,0.28238376779251195
+317,317,Trade Tariff (%),South Korea,Malaysia,0.00011715735729600496
+317,317,Trade Tariff (%),South Korea,Vietnam,0.06046228708716933
+317,317,Trade Tariff (%),South Korea,India,0.11629562676683725
+317,317,Trade Tariff (%),South Korea,Thailand,0.44304592455369785
+317,317,Trade Tariff (%),South Korea,Rest of Asia,0.2535125143327659
+317,317,Trade Tariff (%),South Korea,Rest of World,0.4776193520728821
+317,317,Trade Tariff (%),India,China,0.05692548913762813
+317,317,Trade Tariff (%),India,Europe,0.32227088205141097
+317,317,Trade Tariff (%),India,North America,0.06658105404571985
+317,317,Trade Tariff (%),India,Malaysia,0.33258037979234956
+317,317,Trade Tariff (%),India,Vietnam,0.3553585997776761
+317,317,Trade Tariff (%),India,South Korea,0.05235449996944308
+317,317,Trade Tariff (%),India,Thailand,0.20673578835653045
+317,317,Trade Tariff (%),India,Rest of Asia,0.048568252378164256
+317,317,Trade Tariff (%),India,Rest of World,0.1513277681139404
+317,317,Trade Tariff (%),Thailand,China,0.15099254910442528
+317,317,Trade Tariff (%),Thailand,Europe,0.4453397908801809
+317,317,Trade Tariff (%),Thailand,North America,0.1810952759178348
+317,317,Trade Tariff (%),Thailand,Malaysia,0.09341446697254013
+317,317,Trade Tariff (%),Thailand,Vietnam,0.376889488992021
+317,317,Trade Tariff (%),Thailand,South Korea,0.37830395994109534
+317,317,Trade Tariff (%),Thailand,India,0.2013311968490128
+317,317,Trade Tariff (%),Thailand,Rest of Asia,0.003236844597146016
+317,317,Trade Tariff (%),Thailand,Rest of World,0.486351324667577
+317,317,Trade Tariff (%),Rest of Asia,China,0.3545378085878908
+317,317,Trade Tariff (%),Rest of Asia,Europe,0.24837542036615212
+317,317,Trade Tariff (%),Rest of Asia,North America,0.18023497274481215
+317,317,Trade Tariff (%),Rest of Asia,Malaysia,0.41261049342593786
+317,317,Trade Tariff (%),Rest of Asia,Vietnam,0.06869447571165965
+317,317,Trade Tariff (%),Rest of Asia,South Korea,0.358772850249174
+317,317,Trade Tariff (%),Rest of Asia,India,0.39593024447825403
+317,317,Trade Tariff (%),Rest of Asia,Thailand,0.44666730954645595
+317,317,Trade Tariff (%),Rest of Asia,Rest of World,0.05752158327015444
+317,317,Trade Tariff (%),Rest of World,China,0.25667525363315724
+317,317,Trade Tariff (%),Rest of World,Europe,0.33635517388392144
+317,317,Trade Tariff (%),Rest of World,North America,0.2756528055985874
+317,317,Trade Tariff (%),Rest of World,Malaysia,0.06755674212855894
+317,317,Trade Tariff (%),Rest of World,Vietnam,0.22995602453497332
+317,317,Trade Tariff (%),Rest of World,South Korea,0.3474764735400569
+317,317,Trade Tariff (%),Rest of World,India,0.07076300047897921
+317,317,Trade Tariff (%),Rest of World,Thailand,0.09687841946824627
+317,317,Trade Tariff (%),Rest of World,Rest of Asia,0.13786862757252766
+317,317,Max Premium (USD/W),,China,0.0986376132296879
+317,317,Max Premium (USD/W),,Europe,0.08651534588140253
+317,317,Max Premium (USD/W),,North America,0.13721071921848474
+317,317,Max Premium (USD/W),,Malaysia,0.10008810551290961
+317,317,Max Premium (USD/W),,Vietnam,0.13547013460948162
+317,317,Max Premium (USD/W),,South Korea,0.14991701794180562
+317,317,Max Premium (USD/W),,India,0.14088153484450397
+317,317,Max Premium (USD/W),,Thailand,0.09908302893606644
+317,317,Max Premium (USD/W),,Rest of Asia,0.10725523257380179
+317,317,Max Premium (USD/W),,Rest of World,0.08121860142587521
+317,317,Production Capacity Module (GW),China,,1146.205689246045
+317,317,Production Capacity Module (GW),Europe,,26.913693900186576
+317,317,Production Capacity Module (GW),North America,,29.147689749022966
+317,317,Production Capacity Module (GW),Malaysia,,23.125742020499093
+317,317,Production Capacity Module (GW),Vietnam,,38.41382034908849
+317,317,Production Capacity Module (GW),South Korea,,6.362866330924599
+317,317,Production Capacity Module (GW),India,,40.00025283598062
+317,317,Production Capacity Module (GW),Thailand,,24.238353124503966
+317,317,Production Capacity Module (GW),Rest of Asia,,0.0
+317,317,Production Capacity Module (GW),Rest of World,,299.9283517837364
+317,317,Utilization Rate Max,China,,0.9916738739707023
+317,317,Utilization Rate Max,Europe,,0.8323869869629135
+317,317,Utilization Rate Max,North America,,0.984801952458695
+317,317,Utilization Rate Max,Malaysia,,0.9411577406661895
+317,317,Utilization Rate Max,Vietnam,,0.8753319318649236
+317,317,Utilization Rate Max,South Korea,,0.9736669631316486
+317,317,Utilization Rate Max,India,,0.909282996463794
+317,317,Utilization Rate Max,Thailand,,0.9150632205869849
+317,317,Utilization Rate Max,Rest of Asia,,0.9830416809400397
+317,317,Utilization Rate Max,Rest of World,,0.9349731346311869
+317,317,U1,,China,0.15261969967671365
+317,317,U1,,Europe,0.48468308079294636
+317,317,U1,,North America,0.48519463463114354
+317,317,U1,,Malaysia,0.3637925818385915
+317,317,U1,,Vietnam,0.4558502689483895
+317,317,U1,,South Korea,0.4968912171879257
+317,317,U1,,India,0.4897342388297785
+317,317,U1,,Thailand,0.09542991899246367
+317,317,U1,,Rest of Asia,0.3958910686339629
+317,317,U1,,Rest of World,0.27705431112624945
+317,317,U2,,China,0.3642119446558796
+317,317,U2,,Europe,0.281012210469204
+317,317,U2,,North America,0.44492623822990535
+317,317,U2,,Malaysia,0.13035379360706878
+317,317,U2,,Vietnam,0.04008855150653035
+317,317,U2,,South Korea,0.17064932439251393
+317,317,U2,,India,0.05551802801274396
+317,317,U2,,Thailand,0.8131937171950734
+317,317,U2,,Rest of Asia,0.4186416601257255
+317,317,U2,,Rest of World,0.4549982985149069
+317,317,U3,,China,0.4831683556674067
+317,317,U3,,Europe,0.23430470873784962
+317,317,U3,,North America,0.06987912713895121
+317,317,U3,,Malaysia,0.5058536245543397
+317,317,U3,,Vietnam,0.5040611795450801
+317,317,U3,,South Korea,0.33245945841956037
+317,317,U3,,India,0.4547477331574774
+317,317,U3,,Thailand,0.09137636381246297
+317,317,U3,,Rest of Asia,0.18546727124031165
+317,317,U3,,Rest of World,0.2679473903588437
+317,317,Assembly Cost - Electricity,Europe,,0.004872690257676471
+317,317,Assembly Cost - Labor,Europe,,0.030056121429840037
+317,317,Assembly Cost - Depreciation,Europe,,0.008739168909564264
+317,317,Assembly Cost - Operating Margin,Europe,,0.00944824245189629
+317,317,Assembly Cost - Maintenance,Europe,,0.0024560788399173314
+317,317,Assembly Cost - RD SGA,Europe,,0.019248587611534272

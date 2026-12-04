@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+307,307,Trade Tariff (%),China,Europe,0.3103480609913068
+307,307,Trade Tariff (%),China,North America,0.15917924115687165
+307,307,Trade Tariff (%),China,Malaysia,0.42556014969547395
+307,307,Trade Tariff (%),China,Vietnam,0.0002603297817732608
+307,307,Trade Tariff (%),China,South Korea,0.1682548101084707
+307,307,Trade Tariff (%),China,India,0.14120203158558314
+307,307,Trade Tariff (%),China,Thailand,0.49107562186967013
+307,307,Trade Tariff (%),China,Rest of Asia,0.18886582887732034
+307,307,Trade Tariff (%),China,Rest of World,0.4356898120133981
+307,307,Trade Tariff (%),Europe,China,0.06950290995705266
+307,307,Trade Tariff (%),Europe,North America,0.0543348299182026
+307,307,Trade Tariff (%),Europe,Malaysia,0.31551603925688265
+307,307,Trade Tariff (%),Europe,Vietnam,0.04518014675747617
+307,307,Trade Tariff (%),Europe,South Korea,0.20984594319867983
+307,307,Trade Tariff (%),Europe,India,0.22170179721383781
+307,307,Trade Tariff (%),Europe,Thailand,0.4416097990383374
+307,307,Trade Tariff (%),Europe,Rest of Asia,0.46376943264670856
+307,307,Trade Tariff (%),Europe,Rest of World,0.46028606399616784
+307,307,Trade Tariff (%),North America,China,0.16807516723950416
+307,307,Trade Tariff (%),North America,Europe,0.2605561616333345
+307,307,Trade Tariff (%),North America,Malaysia,0.31881183636157345
+307,307,Trade Tariff (%),North America,Vietnam,0.2938547433117409
+307,307,Trade Tariff (%),North America,South Korea,0.19529227883437572
+307,307,Trade Tariff (%),North America,India,0.32683899806863537
+307,307,Trade Tariff (%),North America,Thailand,0.4642175448323785
+307,307,Trade Tariff (%),North America,Rest of Asia,0.44549963470538295
+307,307,Trade Tariff (%),North America,Rest of World,0.367326411304928
+307,307,Trade Tariff (%),Malaysia,China,0.3995495924193103
+307,307,Trade Tariff (%),Malaysia,Europe,0.1734537121647643
+307,307,Trade Tariff (%),Malaysia,North America,0.16177564825856572
+307,307,Trade Tariff (%),Malaysia,Vietnam,0.4804367512633429
+307,307,Trade Tariff (%),Malaysia,South Korea,0.30427159610529436
+307,307,Trade Tariff (%),Malaysia,India,0.06981012169181294
+307,307,Trade Tariff (%),Malaysia,Thailand,0.37156600555642305
+307,307,Trade Tariff (%),Malaysia,Rest of Asia,0.4858907801577739
+307,307,Trade Tariff (%),Malaysia,Rest of World,0.08949808892191635
+307,307,Trade Tariff (%),Vietnam,China,0.21497117314981617
+307,307,Trade Tariff (%),Vietnam,Europe,0.4598824371796635
+307,307,Trade Tariff (%),Vietnam,North America,0.17167036091096466
+307,307,Trade Tariff (%),Vietnam,Malaysia,0.19461477788779702
+307,307,Trade Tariff (%),Vietnam,South Korea,0.05040574316879681
+307,307,Trade Tariff (%),Vietnam,India,0.2746305912261554
+307,307,Trade Tariff (%),Vietnam,Thailand,0.19596975645616826
+307,307,Trade Tariff (%),Vietnam,Rest of Asia,0.05003089059029475
+307,307,Trade Tariff (%),Vietnam,Rest of World,0.3731322792347819
+307,307,Trade Tariff (%),South Korea,China,0.0008246567914824698
+307,307,Trade Tariff (%),South Korea,Europe,0.05981009293488404
+307,307,Trade Tariff (%),South Korea,North America,0.2488536102571407
+307,307,Trade Tariff (%),South Korea,Malaysia,0.13213207411861516
+307,307,Trade Tariff (%),South Korea,Vietnam,0.11497896645215472
+307,307,Trade Tariff (%),South Korea,India,0.30045692162916005
+307,307,Trade Tariff (%),South Korea,Thailand,0.43793896228565526
+307,307,Trade Tariff (%),South Korea,Rest of Asia,0.14747918698980794
+307,307,Trade Tariff (%),South Korea,Rest of World,0.226432007398989
+307,307,Trade Tariff (%),India,China,0.4400165757472652
+307,307,Trade Tariff (%),India,Europe,0.06941353221933083
+307,307,Trade Tariff (%),India,North America,0.03770544377807333
+307,307,Trade Tariff (%),India,Malaysia,0.40147069659597945
+307,307,Trade Tariff (%),India,Vietnam,0.15567552119203348
+307,307,Trade Tariff (%),India,South Korea,0.10463161181051744
+307,307,Trade Tariff (%),India,Thailand,0.4340776448509728
+307,307,Trade Tariff (%),India,Rest of Asia,0.47847685706952436
+307,307,Trade Tariff (%),India,Rest of World,0.17302375297960193
+307,307,Trade Tariff (%),Thailand,China,0.09654409340566605
+307,307,Trade Tariff (%),Thailand,Europe,0.08778604592144651
+307,307,Trade Tariff (%),Thailand,North America,0.43092282422352235
+307,307,Trade Tariff (%),Thailand,Malaysia,0.283018570110827
+307,307,Trade Tariff (%),Thailand,Vietnam,0.08089541335908174
+307,307,Trade Tariff (%),Thailand,South Korea,0.049751077124765286
+307,307,Trade Tariff (%),Thailand,India,0.19835444443837297
+307,307,Trade Tariff (%),Thailand,Rest of Asia,0.24569589880843212
+307,307,Trade Tariff (%),Thailand,Rest of World,0.313526412270629
+307,307,Trade Tariff (%),Rest of Asia,China,0.42102218037155853
+307,307,Trade Tariff (%),Rest of Asia,Europe,0.4089678552620231
+307,307,Trade Tariff (%),Rest of Asia,North America,0.21198600828454323
+307,307,Trade Tariff (%),Rest of Asia,Malaysia,0.44249555240320565
+307,307,Trade Tariff (%),Rest of Asia,Vietnam,0.05935066643295028
+307,307,Trade Tariff (%),Rest of Asia,South Korea,0.23880447209798733
+307,307,Trade Tariff (%),Rest of Asia,India,0.06284281849556583
+307,307,Trade Tariff (%),Rest of Asia,Thailand,0.331261809711576
+307,307,Trade Tariff (%),Rest of Asia,Rest of World,0.14803222781841696
+307,307,Trade Tariff (%),Rest of World,China,0.4287570850807688
+307,307,Trade Tariff (%),Rest of World,Europe,0.15971049525723147
+307,307,Trade Tariff (%),Rest of World,North America,0.3309179554841088
+307,307,Trade Tariff (%),Rest of World,Malaysia,0.07351350517686572
+307,307,Trade Tariff (%),Rest of World,Vietnam,0.2122362606352483
+307,307,Trade Tariff (%),Rest of World,South Korea,0.297116723403463
+307,307,Trade Tariff (%),Rest of World,India,0.005774616273650668
+307,307,Trade Tariff (%),Rest of World,Thailand,0.18208399124876662
+307,307,Trade Tariff (%),Rest of World,Rest of Asia,0.20918230888922035
+307,307,Max Premium (USD/W),,China,0.1427847691676768
+307,307,Max Premium (USD/W),,Europe,0.14456229015350683
+307,307,Max Premium (USD/W),,North America,0.03196901956773689
+307,307,Max Premium (USD/W),,Malaysia,0.06703460822770957
+307,307,Max Premium (USD/W),,Vietnam,0.06047840462712874
+307,307,Max Premium (USD/W),,South Korea,0.1195762911593687
+307,307,Max Premium (USD/W),,India,0.13457251927581773
+307,307,Max Premium (USD/W),,Thailand,0.11759368513483262
+307,307,Max Premium (USD/W),,Rest of Asia,0.09421514146513378
+307,307,Max Premium (USD/W),,Rest of World,0.056747106014993665
+307,307,Production Capacity Module (GW),China,,989.2446284014594
+307,307,Production Capacity Module (GW),Europe,,29.969002677304633
+307,307,Production Capacity Module (GW),North America,,25.58786267357139
+307,307,Production Capacity Module (GW),Malaysia,,17.448894794052585
+307,307,Production Capacity Module (GW),Vietnam,,41.047981539646116
+307,307,Production Capacity Module (GW),South Korea,,6.240804051152496
+307,307,Production Capacity Module (GW),India,,48.23127077964146
+307,307,Production Capacity Module (GW),Thailand,,24.32808724655097
+307,307,Production Capacity Module (GW),Rest of Asia,,0.0
+307,307,Production Capacity Module (GW),Rest of World,,280.8360651545395
+307,307,Utilization Rate Max,China,,0.9292931303392864
+307,307,Utilization Rate Max,Europe,,0.8276725802560728
+307,307,Utilization Rate Max,North America,,0.9648957344299951
+307,307,Utilization Rate Max,Malaysia,,0.9813101352708957
+307,307,Utilization Rate Max,Vietnam,,0.8746915839254524
+307,307,Utilization Rate Max,South Korea,,0.880094071923944
+307,307,Utilization Rate Max,India,,0.9236718473285515
+307,307,Utilization Rate Max,Thailand,,0.9712651149846034
+307,307,Utilization Rate Max,Rest of Asia,,0.8501599994822194
+307,307,Utilization Rate Max,Rest of World,,0.9070217410493022
+307,307,U1,,China,0.2805315036882736
+307,307,U1,,Europe,0.5247732787747793
+307,307,U1,,North America,0.3273832023059211
+307,307,U1,,Malaysia,0.33248225486428457
+307,307,U1,,Vietnam,0.27900468331162254
+307,307,U1,,South Korea,0.20645930832445686
+307,307,U1,,India,0.10500346718997922
+307,307,U1,,Thailand,0.5178721351066096
+307,307,U1,,Rest of Asia,0.6036876888931607
+307,307,U1,,Rest of World,0.36444883179505
+307,307,U2,,China,0.3662641999892373
+307,307,U2,,Europe,0.4608207358981955
+307,307,U2,,North America,0.3371697962670264
+307,307,U2,,Malaysia,0.27157231739685533
+307,307,U2,,Vietnam,0.26977570632943565
+307,307,U2,,South Korea,0.39888480314440955
+307,307,U2,,India,0.34893679382611215
+307,307,U2,,Thailand,0.33242255374091595
+307,307,U2,,Rest of Asia,0.273284323744822
+307,307,U2,,Rest of World,0.3271047963497079
+307,307,U3,,China,0.3532042963224891
+307,307,U3,,Europe,0.014405985327025014
+307,307,U3,,North America,0.33544700142705236
+307,307,U3,,Malaysia,0.39594542773886005
+307,307,U3,,Vietnam,0.45121961035894176
+307,307,U3,,South Korea,0.3946558885311335
+307,307,U3,,India,0.5460597389839087
+307,307,U3,,Thailand,0.1497053111524744
+307,307,U3,,Rest of Asia,0.12302798736201741
+307,307,U3,,Rest of World,0.3084463718552421
+307,307,Assembly Cost - Electricity,Europe,,0.0066851924829540625
+307,307,Assembly Cost - Labor,Europe,,0.028363927191439497
+307,307,Assembly Cost - Depreciation,Europe,,0.008789964830588052
+307,307,Assembly Cost - Operating Margin,Europe,,0.012953939954459199
+307,307,Assembly Cost - Maintenance,Europe,,0.0024187340076491544
+307,307,Assembly Cost - RD SGA,Europe,,0.015463132574200745

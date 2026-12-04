@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+49,49,Trade Tariff (%),China,Europe,0.009865171909349102
+49,49,Trade Tariff (%),China,North America,0.2308339484075424
+49,49,Trade Tariff (%),China,Malaysia,0.33479328813287035
+49,49,Trade Tariff (%),China,Vietnam,0.336521933099702
+49,49,Trade Tariff (%),China,South Korea,0.3984829519176649
+49,49,Trade Tariff (%),China,India,0.04186012162271696
+49,49,Trade Tariff (%),China,Thailand,0.44743697087051265
+49,49,Trade Tariff (%),China,Rest of Asia,0.39335362781623234
+49,49,Trade Tariff (%),China,Rest of World,0.33201205535068096
+49,49,Trade Tariff (%),Europe,China,0.4263394739600073
+49,49,Trade Tariff (%),Europe,North America,0.2721939688034521
+49,49,Trade Tariff (%),Europe,Malaysia,0.09873570389180542
+49,49,Trade Tariff (%),Europe,Vietnam,0.2693546658827181
+49,49,Trade Tariff (%),Europe,South Korea,0.2536449953121974
+49,49,Trade Tariff (%),Europe,India,0.13867852279578524
+49,49,Trade Tariff (%),Europe,Thailand,0.3342421143909526
+49,49,Trade Tariff (%),Europe,Rest of Asia,0.36567866678648125
+49,49,Trade Tariff (%),Europe,Rest of World,0.3463570003840383
+49,49,Trade Tariff (%),North America,China,0.29963212785929255
+49,49,Trade Tariff (%),North America,Europe,0.09811889746856589
+49,49,Trade Tariff (%),North America,Malaysia,0.32962068139865486
+49,49,Trade Tariff (%),North America,Vietnam,0.15430428157484866
+49,49,Trade Tariff (%),North America,South Korea,0.1846854728807767
+49,49,Trade Tariff (%),North America,India,0.14239207939475973
+49,49,Trade Tariff (%),North America,Thailand,0.46355857592128097
+49,49,Trade Tariff (%),North America,Rest of Asia,0.387760840623412
+49,49,Trade Tariff (%),North America,Rest of World,0.3206577225446882
+49,49,Trade Tariff (%),Malaysia,China,0.14303142207767494
+49,49,Trade Tariff (%),Malaysia,Europe,0.33236768983483683
+49,49,Trade Tariff (%),Malaysia,North America,0.06728415722532533
+49,49,Trade Tariff (%),Malaysia,Vietnam,0.24733142229774974
+49,49,Trade Tariff (%),Malaysia,South Korea,0.32337446878724463
+49,49,Trade Tariff (%),Malaysia,India,0.46902255187993075
+49,49,Trade Tariff (%),Malaysia,Thailand,0.4987638607511894
+49,49,Trade Tariff (%),Malaysia,Rest of Asia,0.4044023750187311
+49,49,Trade Tariff (%),Malaysia,Rest of World,0.22774075769783153
+49,49,Trade Tariff (%),Vietnam,China,0.3455016365661471
+49,49,Trade Tariff (%),Vietnam,Europe,0.3537789479943942
+49,49,Trade Tariff (%),Vietnam,North America,0.1890670400600375
+49,49,Trade Tariff (%),Vietnam,Malaysia,0.2907278210789594
+49,49,Trade Tariff (%),Vietnam,South Korea,0.31405321244524353
+49,49,Trade Tariff (%),Vietnam,India,0.05527799248391302
+49,49,Trade Tariff (%),Vietnam,Thailand,0.330999609565302
+49,49,Trade Tariff (%),Vietnam,Rest of Asia,0.2893457488721084
+49,49,Trade Tariff (%),Vietnam,Rest of World,0.15531893915954625
+49,49,Trade Tariff (%),South Korea,China,0.19560576480905156
+49,49,Trade Tariff (%),South Korea,Europe,0.2065709646634583
+49,49,Trade Tariff (%),South Korea,North America,0.4641687273436168
+49,49,Trade Tariff (%),South Korea,Malaysia,0.15430642363365749
+49,49,Trade Tariff (%),South Korea,Vietnam,0.33953040181858085
+49,49,Trade Tariff (%),South Korea,India,0.12972932912206975
+49,49,Trade Tariff (%),South Korea,Thailand,0.061628969610989515
+49,49,Trade Tariff (%),South Korea,Rest of Asia,0.09838973214694069
+49,49,Trade Tariff (%),South Korea,Rest of World,0.4267453854289055
+49,49,Trade Tariff (%),India,China,0.15305539242723276
+49,49,Trade Tariff (%),India,Europe,0.27521588967261584
+49,49,Trade Tariff (%),India,North America,0.4797200631500782
+49,49,Trade Tariff (%),India,Malaysia,0.44292816448390987
+49,49,Trade Tariff (%),India,Vietnam,0.22588379759858568
+49,49,Trade Tariff (%),India,South Korea,0.08467697451493983
+49,49,Trade Tariff (%),India,Thailand,0.14813606132315582
+49,49,Trade Tariff (%),India,Rest of Asia,0.26977578540753977
+49,49,Trade Tariff (%),India,Rest of World,0.38057459533945576
+49,49,Trade Tariff (%),Thailand,China,0.4446663125025677
+49,49,Trade Tariff (%),Thailand,Europe,0.283898709863057
+49,49,Trade Tariff (%),Thailand,North America,0.23721897829266586
+49,49,Trade Tariff (%),Thailand,Malaysia,0.3819468016598929
+49,49,Trade Tariff (%),Thailand,Vietnam,0.4082908242124309
+49,49,Trade Tariff (%),Thailand,South Korea,0.07406249939195586
+49,49,Trade Tariff (%),Thailand,India,0.33693181199828404
+49,49,Trade Tariff (%),Thailand,Rest of Asia,0.2901425045510577
+49,49,Trade Tariff (%),Thailand,Rest of World,0.18477889518617302
+49,49,Trade Tariff (%),Rest of Asia,China,0.06850018395266044
+49,49,Trade Tariff (%),Rest of Asia,Europe,0.4292328156525233
+49,49,Trade Tariff (%),Rest of Asia,North America,0.1389058497792669
+49,49,Trade Tariff (%),Rest of Asia,Malaysia,0.2128229260883452
+49,49,Trade Tariff (%),Rest of Asia,Vietnam,0.36701275913673054
+49,49,Trade Tariff (%),Rest of Asia,South Korea,0.49583903568090165
+49,49,Trade Tariff (%),Rest of Asia,India,0.4793158081553975
+49,49,Trade Tariff (%),Rest of Asia,Thailand,0.1782950420280796
+49,49,Trade Tariff (%),Rest of Asia,Rest of World,0.23799745839659225
+49,49,Trade Tariff (%),Rest of World,China,0.31258044192216256
+49,49,Trade Tariff (%),Rest of World,Europe,0.10777815506974359
+49,49,Trade Tariff (%),Rest of World,North America,0.4596127787841963
+49,49,Trade Tariff (%),Rest of World,Malaysia,0.35654636866201694
+49,49,Trade Tariff (%),Rest of World,Vietnam,0.2934426974053931
+49,49,Trade Tariff (%),Rest of World,South Korea,0.25175863803856596
+49,49,Trade Tariff (%),Rest of World,India,0.245731095769414
+49,49,Trade Tariff (%),Rest of World,Thailand,0.3601856870848106
+49,49,Trade Tariff (%),Rest of World,Rest of Asia,0.33460318514978366
+49,49,Max Premium (USD/W),,China,0.0336691510597044
+49,49,Max Premium (USD/W),,Europe,0.0722586808687985
+49,49,Max Premium (USD/W),,North America,0.02933875207733039
+49,49,Max Premium (USD/W),,Malaysia,0.022495094903805066
+49,49,Max Premium (USD/W),,Vietnam,0.11377083909416305
+49,49,Max Premium (USD/W),,South Korea,0.02539056247349339
+49,49,Max Premium (USD/W),,India,0.022424569716363446
+49,49,Max Premium (USD/W),,Thailand,0.030781906063260877
+49,49,Max Premium (USD/W),,Rest of Asia,0.05651759200162032
+49,49,Max Premium (USD/W),,Rest of World,0.07578842201164823
+49,49,Production Capacity Module (GW),China,,987.1663688248692
+49,49,Production Capacity Module (GW),Europe,,25.659558907615054
+49,49,Production Capacity Module (GW),North America,,26.875872711957456
+49,49,Production Capacity Module (GW),Malaysia,,23.1863564130639
+49,49,Production Capacity Module (GW),Vietnam,,40.17277487793461
+49,49,Production Capacity Module (GW),South Korea,,5.786725991296153
+49,49,Production Capacity Module (GW),India,,38.98897116312362
+49,49,Production Capacity Module (GW),Thailand,,20.915754846742743
+49,49,Production Capacity Module (GW),Rest of Asia,,0.0
+49,49,Production Capacity Module (GW),Rest of World,,325.66561221275003
+49,49,Utilization Rate Max,China,,0.9164339575876791
+49,49,Utilization Rate Max,Europe,,0.8428307071750907
+49,49,Utilization Rate Max,North America,,0.8894971359566146
+49,49,Utilization Rate Max,Malaysia,,0.8935727608770664
+49,49,Utilization Rate Max,Vietnam,,0.8201274313873961
+49,49,Utilization Rate Max,South Korea,,0.9854575789604418
+49,49,Utilization Rate Max,India,,0.8321973688685065
+49,49,Utilization Rate Max,Thailand,,0.9749188361423937
+49,49,Utilization Rate Max,Rest of Asia,,0.8104320113716517
+49,49,Utilization Rate Max,Rest of World,,0.9984559140022127
+49,49,U1,,China,0.20413207452799875
+49,49,U1,,Europe,0.5056456164157872
+49,49,U1,,North America,0.6352368033295359
+49,49,U1,,Malaysia,0.7765199495978209
+49,49,U1,,Vietnam,0.4545342162316181
+49,49,U1,,South Korea,0.43393920807477143
+49,49,U1,,India,0.06012322902220374
+49,49,U1,,Thailand,0.49424446993079596
+49,49,U1,,Rest of Asia,0.11983962597965958
+49,49,U1,,Rest of World,0.27820284598992384
+49,49,U2,,China,0.16757209469013742
+49,49,U2,,Europe,0.23317597703876886
+49,49,U2,,North America,0.042032711578640365
+49,49,U2,,Malaysia,0.02463962937792907
+49,49,U2,,Vietnam,0.30126404201769885
+49,49,U2,,South Korea,0.37513148314195915
+49,49,U2,,India,0.627431708782407
+49,49,U2,,Thailand,0.1674339902265926
+49,49,U2,,Rest of Asia,0.31620380449738605
+49,49,U2,,Rest of World,0.3438095054306919
+49,49,U3,,China,0.6282958307818638
+49,49,U3,,Europe,0.261178406545444
+49,49,U3,,North America,0.3227304850918237
+49,49,U3,,Malaysia,0.19884042102424995
+49,49,U3,,Vietnam,0.24420174175068304
+49,49,U3,,South Korea,0.19092930878326939
+49,49,U3,,India,0.3124450621953894
+49,49,U3,,Thailand,0.3383215398426115
+49,49,U3,,Rest of Asia,0.5639565695229544
+49,49,U3,,Rest of World,0.37798764857938427
+49,49,Assembly Cost - Electricity,Europe,,0.004538301593522827
+49,49,Assembly Cost - Labor,Europe,,0.02507938525267765
+49,49,Assembly Cost - Depreciation,Europe,,0.0069573021097955705
+49,49,Assembly Cost - Operating Margin,Europe,,0.009395229204374328
+49,49,Assembly Cost - Maintenance,Europe,,0.0028700382204702012
+49,49,Assembly Cost - RD SGA,Europe,,0.016215283645619503

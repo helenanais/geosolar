@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+41,41,Trade Tariff (%),China,Europe,0.3185972191400624
+41,41,Trade Tariff (%),China,North America,0.4950535705849979
+41,41,Trade Tariff (%),China,Malaysia,0.4699597679221532
+41,41,Trade Tariff (%),China,Vietnam,0.4274689207973493
+41,41,Trade Tariff (%),China,South Korea,0.4605727531292593
+41,41,Trade Tariff (%),China,India,0.33287835851695363
+41,41,Trade Tariff (%),China,Thailand,0.1965276925025231
+41,41,Trade Tariff (%),China,Rest of Asia,0.29138705851547453
+41,41,Trade Tariff (%),China,Rest of World,0.18870595431442333
+41,41,Trade Tariff (%),Europe,China,0.24017589454261967
+41,41,Trade Tariff (%),Europe,North America,0.1807189178867868
+41,41,Trade Tariff (%),Europe,Malaysia,0.08330373249069001
+41,41,Trade Tariff (%),Europe,Vietnam,0.4474706575455055
+41,41,Trade Tariff (%),Europe,South Korea,0.27153286706016566
+41,41,Trade Tariff (%),Europe,India,0.4116506200807929
+41,41,Trade Tariff (%),Europe,Thailand,0.2839179175850775
+41,41,Trade Tariff (%),Europe,Rest of Asia,0.0033357370796343044
+41,41,Trade Tariff (%),Europe,Rest of World,0.31391069125268123
+41,41,Trade Tariff (%),North America,China,0.38430746344348143
+41,41,Trade Tariff (%),North America,Europe,0.15993490025617807
+41,41,Trade Tariff (%),North America,Malaysia,0.013729578344467641
+41,41,Trade Tariff (%),North America,Vietnam,0.04539235275018605
+41,41,Trade Tariff (%),North America,South Korea,0.12790665298460402
+41,41,Trade Tariff (%),North America,India,0.3085883633946295
+41,41,Trade Tariff (%),North America,Thailand,0.41561336732288334
+41,41,Trade Tariff (%),North America,Rest of Asia,0.005083783109305351
+41,41,Trade Tariff (%),North America,Rest of World,0.3425527793238056
+41,41,Trade Tariff (%),Malaysia,China,0.06853578732832583
+41,41,Trade Tariff (%),Malaysia,Europe,0.4643244572060379
+41,41,Trade Tariff (%),Malaysia,North America,0.31088120459579816
+41,41,Trade Tariff (%),Malaysia,Vietnam,0.4948153560247058
+41,41,Trade Tariff (%),Malaysia,South Korea,0.1356696067804567
+41,41,Trade Tariff (%),Malaysia,India,0.297152507622232
+41,41,Trade Tariff (%),Malaysia,Thailand,0.26137847877416204
+41,41,Trade Tariff (%),Malaysia,Rest of Asia,0.3671605577306277
+41,41,Trade Tariff (%),Malaysia,Rest of World,0.3138618997673615
+41,41,Trade Tariff (%),Vietnam,China,0.30034477564260126
+41,41,Trade Tariff (%),Vietnam,Europe,0.4849499252056237
+41,41,Trade Tariff (%),Vietnam,North America,0.30490184302146955
+41,41,Trade Tariff (%),Vietnam,Malaysia,0.33285434137015824
+41,41,Trade Tariff (%),Vietnam,South Korea,0.38072836974758334
+41,41,Trade Tariff (%),Vietnam,India,0.03289207772142699
+41,41,Trade Tariff (%),Vietnam,Thailand,0.4377076926279944
+41,41,Trade Tariff (%),Vietnam,Rest of Asia,0.35565827195552197
+41,41,Trade Tariff (%),Vietnam,Rest of World,0.4499260299441376
+41,41,Trade Tariff (%),South Korea,China,0.26514555715744775
+41,41,Trade Tariff (%),South Korea,Europe,0.0026484767484232785
+41,41,Trade Tariff (%),South Korea,North America,0.40215853807077045
+41,41,Trade Tariff (%),South Korea,Malaysia,0.2831771576512959
+41,41,Trade Tariff (%),South Korea,Vietnam,0.4626232736806427
+41,41,Trade Tariff (%),South Korea,India,0.06426062465659577
+41,41,Trade Tariff (%),South Korea,Thailand,0.12582490136612057
+41,41,Trade Tariff (%),South Korea,Rest of Asia,0.37091005609213124
+41,41,Trade Tariff (%),South Korea,Rest of World,0.03596882833204146
+41,41,Trade Tariff (%),India,China,0.3330044616575463
+41,41,Trade Tariff (%),India,Europe,0.12709321676443286
+41,41,Trade Tariff (%),India,North America,0.22706669321951312
+41,41,Trade Tariff (%),India,Malaysia,0.254564858231989
+41,41,Trade Tariff (%),India,Vietnam,0.47149529922476546
+41,41,Trade Tariff (%),India,South Korea,0.2775837870826479
+41,41,Trade Tariff (%),India,Thailand,0.44840855699788756
+41,41,Trade Tariff (%),India,Rest of Asia,0.3320685507769345
+41,41,Trade Tariff (%),India,Rest of World,0.24507100914555746
+41,41,Trade Tariff (%),Thailand,China,0.303336319497037
+41,41,Trade Tariff (%),Thailand,Europe,0.00556174317914776
+41,41,Trade Tariff (%),Thailand,North America,0.19055392522198084
+41,41,Trade Tariff (%),Thailand,Malaysia,0.17970989047743408
+41,41,Trade Tariff (%),Thailand,Vietnam,0.34851187325820254
+41,41,Trade Tariff (%),Thailand,South Korea,0.4050712612624396
+41,41,Trade Tariff (%),Thailand,India,0.19153452712839214
+41,41,Trade Tariff (%),Thailand,Rest of Asia,0.19160818344941882
+41,41,Trade Tariff (%),Thailand,Rest of World,0.4355724355869869
+41,41,Trade Tariff (%),Rest of Asia,China,0.41791112531444546
+41,41,Trade Tariff (%),Rest of Asia,Europe,0.3869390068964056
+41,41,Trade Tariff (%),Rest of Asia,North America,0.1733515016640843
+41,41,Trade Tariff (%),Rest of Asia,Malaysia,0.42751908656246895
+41,41,Trade Tariff (%),Rest of Asia,Vietnam,0.2783079542237919
+41,41,Trade Tariff (%),Rest of Asia,South Korea,0.46513121498163246
+41,41,Trade Tariff (%),Rest of Asia,India,0.21180257478586068
+41,41,Trade Tariff (%),Rest of Asia,Thailand,0.20657302607604078
+41,41,Trade Tariff (%),Rest of Asia,Rest of World,0.15065856522669346
+41,41,Trade Tariff (%),Rest of World,China,0.39858093078901724
+41,41,Trade Tariff (%),Rest of World,Europe,0.02891536673086481
+41,41,Trade Tariff (%),Rest of World,North America,0.2820582949553993
+41,41,Trade Tariff (%),Rest of World,Malaysia,0.17093995807613316
+41,41,Trade Tariff (%),Rest of World,Vietnam,0.15852790399695532
+41,41,Trade Tariff (%),Rest of World,South Korea,0.26078160621492336
+41,41,Trade Tariff (%),Rest of World,India,0.20516188255597057
+41,41,Trade Tariff (%),Rest of World,Thailand,0.09073618395465022
+41,41,Trade Tariff (%),Rest of World,Rest of Asia,0.09404632320165435
+41,41,Max Premium (USD/W),,China,0.09882981168939195
+41,41,Max Premium (USD/W),,Europe,0.06617954767745139
+41,41,Max Premium (USD/W),,North America,0.0747039005323411
+41,41,Max Premium (USD/W),,Malaysia,0.1378449445092021
+41,41,Max Premium (USD/W),,Vietnam,0.05275077032499251
+41,41,Max Premium (USD/W),,South Korea,0.059379657030145874
+41,41,Max Premium (USD/W),,India,0.029886191684630477
+41,41,Max Premium (USD/W),,Thailand,0.05269409497544854
+41,41,Max Premium (USD/W),,Rest of Asia,0.13838262676082905
+41,41,Max Premium (USD/W),,Rest of World,0.12967363305933807
+41,41,Production Capacity Module (GW),China,,1235.2929888322608
+41,41,Production Capacity Module (GW),Europe,,26.832767599749868
+41,41,Production Capacity Module (GW),North America,,27.10630200431654
+41,41,Production Capacity Module (GW),Malaysia,,21.037679595591175
+41,41,Production Capacity Module (GW),Vietnam,,30.429794127899033
+41,41,Production Capacity Module (GW),South Korea,,6.354969642740189
+41,41,Production Capacity Module (GW),India,,46.57138002338814
+41,41,Production Capacity Module (GW),Thailand,,27.47623567522033
+41,41,Production Capacity Module (GW),Rest of Asia,,0.0
+41,41,Production Capacity Module (GW),Rest of World,,328.58507666171636
+41,41,Utilization Rate Max,China,,0.9604861055608851
+41,41,Utilization Rate Max,Europe,,0.9689662611479839
+41,41,Utilization Rate Max,North America,,0.8458276408825456
+41,41,Utilization Rate Max,Malaysia,,0.9924335082808499
+41,41,Utilization Rate Max,Vietnam,,0.8117836671091347
+41,41,Utilization Rate Max,South Korea,,0.8579675773001584
+41,41,Utilization Rate Max,India,,0.8624328284221935
+41,41,Utilization Rate Max,Thailand,,0.9403812535041991
+41,41,Utilization Rate Max,Rest of Asia,,0.9415217722369706
+41,41,Utilization Rate Max,Rest of World,,0.9886057533231448
+41,41,U1,,China,0.2576652585994161
+41,41,U1,,Europe,0.18205877561639985
+41,41,U1,,North America,0.1341725328824825
+41,41,U1,,Malaysia,0.49566745186443045
+41,41,U1,,Vietnam,0.5434118618467781
+41,41,U1,,South Korea,0.47000542724723404
+41,41,U1,,India,0.06246935905442144
+41,41,U1,,Thailand,0.014649391916702077
+41,41,U1,,Rest of Asia,0.20413207452799875
+41,41,U1,,Rest of World,0.5056456164157872
+41,41,U2,,China,0.047334289919365634
+41,41,U2,,Europe,0.46212908544657766
+41,41,U2,,North America,0.7102716809365659
+41,41,U2,,Malaysia,0.0622201671314221
+41,41,U2,,Vietnam,0.30194706443135744
+41,41,U2,,South Korea,0.38066212365123697
+41,41,U2,,India,0.5364010397096649
+41,41,U2,,Thailand,0.7467583701127609
+41,41,U2,,Rest of Asia,0.16757209469013742
+41,41,U2,,Rest of World,0.23317597703876886
+41,41,U3,,China,0.6950004514812184
+41,41,U3,,Europe,0.35581213893702246
+41,41,U3,,North America,0.1555557861809516
+41,41,U3,,Malaysia,0.44211238100414746
+41,41,U3,,Vietnam,0.15464107372186447
+41,41,U3,,South Korea,0.14933244910152899
+41,41,U3,,India,0.4011296012359136
+41,41,U3,,Thailand,0.2385922379705371
+41,41,U3,,Rest of Asia,0.6282958307818638
+41,41,U3,,Rest of World,0.261178406545444
+41,41,Assembly Cost - Electricity,Europe,,0.0066292852352427345
+41,41,Assembly Cost - Labor,Europe,,0.02786093743921517
+41,41,Assembly Cost - Depreciation,Europe,,0.008948208925898139
+41,41,Assembly Cost - Operating Margin,Europe,,0.012722390504364443
+41,41,Assembly Cost - Maintenance,Europe,,0.0031953817287638897
+41,41,Assembly Cost - RD SGA,Europe,,0.01785399726014546

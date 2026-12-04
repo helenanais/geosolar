@@ -1,0 +1,4 @@
+# keep the published result files byte for byte (no line-ending conversion)
+*.csv -text
+*.xlsx binary
+*.png binary

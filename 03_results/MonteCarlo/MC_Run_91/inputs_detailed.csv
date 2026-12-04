@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+91,91,Trade Tariff (%),China,Europe,0.03880691830000743
+91,91,Trade Tariff (%),China,North America,0.11752189076226732
+91,91,Trade Tariff (%),China,Malaysia,0.0032765013405820498
+91,91,Trade Tariff (%),China,Vietnam,0.4493220935361999
+91,91,Trade Tariff (%),China,South Korea,0.2761172134388316
+91,91,Trade Tariff (%),China,India,0.08377331385715175
+91,91,Trade Tariff (%),China,Thailand,0.46443909174786796
+91,91,Trade Tariff (%),China,Rest of Asia,0.27104384940896104
+91,91,Trade Tariff (%),China,Rest of World,0.02087926564711995
+91,91,Trade Tariff (%),Europe,China,0.2624384199810065
+91,91,Trade Tariff (%),Europe,North America,0.3200712702571624
+91,91,Trade Tariff (%),Europe,Malaysia,0.4003290818232053
+91,91,Trade Tariff (%),Europe,Vietnam,0.41745942584530515
+91,91,Trade Tariff (%),Europe,South Korea,0.12631611507619128
+91,91,Trade Tariff (%),Europe,India,0.484136756387642
+91,91,Trade Tariff (%),Europe,Thailand,0.2331190673549211
+91,91,Trade Tariff (%),Europe,Rest of Asia,0.132045584927436
+91,91,Trade Tariff (%),Europe,Rest of World,0.27468920890803594
+91,91,Trade Tariff (%),North America,China,0.1886668936226984
+91,91,Trade Tariff (%),North America,Europe,0.1018641739915972
+91,91,Trade Tariff (%),North America,Malaysia,0.4577312494899225
+91,91,Trade Tariff (%),North America,Vietnam,0.46958871144265585
+91,91,Trade Tariff (%),North America,South Korea,0.41874679628762734
+91,91,Trade Tariff (%),North America,India,0.21639466759555354
+91,91,Trade Tariff (%),North America,Thailand,0.35805647596113344
+91,91,Trade Tariff (%),North America,Rest of Asia,0.4256719953358928
+91,91,Trade Tariff (%),North America,Rest of World,0.03952334265566715
+91,91,Trade Tariff (%),Malaysia,China,0.20497926807102723
+91,91,Trade Tariff (%),Malaysia,Europe,0.32078505038673183
+91,91,Trade Tariff (%),Malaysia,North America,0.4882256611084301
+91,91,Trade Tariff (%),Malaysia,Vietnam,0.3526441796234286
+91,91,Trade Tariff (%),Malaysia,South Korea,0.3183100513557293
+91,91,Trade Tariff (%),Malaysia,India,0.10269335543332253
+91,91,Trade Tariff (%),Malaysia,Thailand,0.14653255646694519
+91,91,Trade Tariff (%),Malaysia,Rest of Asia,0.08000503701575157
+91,91,Trade Tariff (%),Malaysia,Rest of World,0.1519666018918081
+91,91,Trade Tariff (%),Vietnam,China,0.35925318988891325
+91,91,Trade Tariff (%),Vietnam,Europe,0.4789899994695429
+91,91,Trade Tariff (%),Vietnam,North America,0.007891110176583949
+91,91,Trade Tariff (%),Vietnam,Malaysia,0.15629722887479797
+91,91,Trade Tariff (%),Vietnam,South Korea,0.02445634348801945
+91,91,Trade Tariff (%),Vietnam,India,0.4373854462266656
+91,91,Trade Tariff (%),Vietnam,Thailand,0.3468789497414001
+91,91,Trade Tariff (%),Vietnam,Rest of Asia,0.4132792619855745
+91,91,Trade Tariff (%),Vietnam,Rest of World,0.4591740743542512
+91,91,Trade Tariff (%),South Korea,China,0.07655922739889864
+91,91,Trade Tariff (%),South Korea,Europe,0.23501431037744897
+91,91,Trade Tariff (%),South Korea,North America,0.2731343176852605
+91,91,Trade Tariff (%),South Korea,Malaysia,0.25812645415334146
+91,91,Trade Tariff (%),South Korea,Vietnam,0.36020877886854985
+91,91,Trade Tariff (%),South Korea,India,0.4112625745034098
+91,91,Trade Tariff (%),South Korea,Thailand,0.11763326971393628
+91,91,Trade Tariff (%),South Korea,Rest of Asia,0.052770004524690994
+91,91,Trade Tariff (%),South Korea,Rest of World,0.3069400209145444
+91,91,Trade Tariff (%),India,China,0.12182815201508329
+91,91,Trade Tariff (%),India,Europe,0.4134732307353241
+91,91,Trade Tariff (%),India,North America,0.23276460753279044
+91,91,Trade Tariff (%),India,Malaysia,0.34551493932421323
+91,91,Trade Tariff (%),India,Vietnam,0.17740150714640468
+91,91,Trade Tariff (%),India,South Korea,0.05173316527459548
+91,91,Trade Tariff (%),India,Thailand,0.1494396992976214
+91,91,Trade Tariff (%),India,Rest of Asia,0.08160443823460245
+91,91,Trade Tariff (%),India,Rest of World,0.11641207230837397
+91,91,Trade Tariff (%),Thailand,China,0.2722087063622512
+91,91,Trade Tariff (%),Thailand,Europe,0.17745560837003999
+91,91,Trade Tariff (%),Thailand,North America,0.3723236259978936
+91,91,Trade Tariff (%),Thailand,Malaysia,0.3240794101985321
+91,91,Trade Tariff (%),Thailand,Vietnam,0.38501881527174026
+91,91,Trade Tariff (%),Thailand,South Korea,0.39516587820600174
+91,91,Trade Tariff (%),Thailand,India,0.263293169520499
+91,91,Trade Tariff (%),Thailand,Rest of Asia,0.12814631507413848
+91,91,Trade Tariff (%),Thailand,Rest of World,0.49768244030429826
+91,91,Trade Tariff (%),Rest of Asia,China,0.053311684940916315
+91,91,Trade Tariff (%),Rest of Asia,Europe,0.20747064208070598
+91,91,Trade Tariff (%),Rest of Asia,North America,0.07731006657456546
+91,91,Trade Tariff (%),Rest of Asia,Malaysia,0.25353975823882263
+91,91,Trade Tariff (%),Rest of Asia,Vietnam,0.4034383069195161
+91,91,Trade Tariff (%),Rest of Asia,South Korea,0.23738128138482517
+91,91,Trade Tariff (%),Rest of Asia,India,0.21707090011008567
+91,91,Trade Tariff (%),Rest of Asia,Thailand,0.16585174186031987
+91,91,Trade Tariff (%),Rest of Asia,Rest of World,0.03837419195772929
+91,91,Trade Tariff (%),Rest of World,China,0.3621127174746546
+91,91,Trade Tariff (%),Rest of World,Europe,0.37567685572609677
+91,91,Trade Tariff (%),Rest of World,North America,0.30751970510532045
+91,91,Trade Tariff (%),Rest of World,Malaysia,0.4510897054499051
+91,91,Trade Tariff (%),Rest of World,Vietnam,0.06656803021777297
+91,91,Trade Tariff (%),Rest of World,South Korea,0.10032962895963066
+91,91,Trade Tariff (%),Rest of World,India,0.42411634276642385
+91,91,Trade Tariff (%),Rest of World,Thailand,0.33055849657237674
+91,91,Trade Tariff (%),Rest of World,Rest of Asia,0.25821826633805867
+91,91,Max Premium (USD/W),,China,0.12609850679833448
+91,91,Max Premium (USD/W),,Europe,0.1276455336068855
+91,91,Max Premium (USD/W),,North America,0.0488050583248451
+91,91,Max Premium (USD/W),,Malaysia,0.10382851120843051
+91,91,Max Premium (USD/W),,Vietnam,0.03237361085135895
+91,91,Max Premium (USD/W),,South Korea,0.073516221049582
+91,91,Max Premium (USD/W),,India,0.032592483964146726
+91,91,Max Premium (USD/W),,Thailand,0.03872142985799901
+91,91,Max Premium (USD/W),,Rest of Asia,0.047585502791022416
+91,91,Max Premium (USD/W),,Rest of World,0.0819653000792618
+91,91,Production Capacity Module (GW),China,,867.8338967939546
+91,91,Production Capacity Module (GW),Europe,,28.080499633648476
+91,91,Production Capacity Module (GW),North America,,27.092919951087204
+91,91,Production Capacity Module (GW),Malaysia,,18.978128578127198
+91,91,Production Capacity Module (GW),Vietnam,,28.175831441699785
+91,91,Production Capacity Module (GW),South Korea,,6.861744084064974
+91,91,Production Capacity Module (GW),India,,32.26975778734198
+91,91,Production Capacity Module (GW),Thailand,,27.96225570793986
+91,91,Production Capacity Module (GW),Rest of Asia,,0.0
+91,91,Production Capacity Module (GW),Rest of World,,319.8701442502515
+91,91,Utilization Rate Max,China,,0.8988294904481952
+91,91,Utilization Rate Max,Europe,,0.9857896784191158
+91,91,Utilization Rate Max,North America,,0.8790908088691641
+91,91,Utilization Rate Max,Malaysia,,0.9947912593657919
+91,91,Utilization Rate Max,Vietnam,,0.904882943075048
+91,91,Utilization Rate Max,South Korea,,0.8187226186595505
+91,91,Utilization Rate Max,India,,0.9626616825564258
+91,91,Utilization Rate Max,Thailand,,0.8423373571178727
+91,91,Utilization Rate Max,Rest of Asia,,0.9108691569181371
+91,91,Utilization Rate Max,Rest of World,,0.8584538231918324
+91,91,U1,,China,0.2431915547485409
+91,91,U1,,Europe,0.42201059265678004
+91,91,U1,,North America,0.3859408495390046
+91,91,U1,,Malaysia,0.35675526742515684
+91,91,U1,,Vietnam,0.17521406080430918
+91,91,U1,,South Korea,0.11058213917238817
+91,91,U1,,India,0.3712600762897331
+91,91,U1,,Thailand,0.4574725602961957
+91,91,U1,,Rest of Asia,0.33853404683515653
+91,91,U1,,Rest of World,0.43601738413150304
+91,91,U2,,China,0.3980774490390768
+91,91,U2,,Europe,0.37565989383027787
+91,91,U2,,North America,0.41850211594862674
+91,91,U2,,Malaysia,0.30113098845933767
+91,91,U2,,Vietnam,0.14602584272917515
+91,91,U2,,South Korea,0.46847163450879437
+91,91,U2,,India,0.43038695889876816
+91,91,U2,,Thailand,0.35434250508196646
+91,91,U2,,Rest of Asia,0.24577781567846074
+91,91,U2,,Rest of World,0.22335809223755934
+91,91,U3,,China,0.3587309962123823
+91,91,U3,,Europe,0.20232951351294204
+91,91,U3,,North America,0.1955570345123686
+91,91,U3,,Malaysia,0.3421137441155055
+91,91,U3,,Vietnam,0.6787600964665158
+91,91,U3,,South Korea,0.4209462263188175
+91,91,U3,,India,0.1983529648114987
+91,91,U3,,Thailand,0.18818493462183788
+91,91,U3,,Rest of Asia,0.4156881374863828
+91,91,U3,,Rest of World,0.3406245236309376
+91,91,Assembly Cost - Electricity,Europe,,0.006270468104766928
+91,91,Assembly Cost - Labor,Europe,,0.02825621308497225
+91,91,Assembly Cost - Depreciation,Europe,,0.008667120619386518
+91,91,Assembly Cost - Operating Margin,Europe,,0.010173298026060516
+91,91,Assembly Cost - Maintenance,Europe,,0.0030413223371336907
+91,91,Assembly Cost - RD SGA,Europe,,0.018341789853112772

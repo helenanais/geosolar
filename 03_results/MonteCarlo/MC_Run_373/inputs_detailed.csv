@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+373,373,Trade Tariff (%),China,Europe,0.4099101834365173
+373,373,Trade Tariff (%),China,North America,0.43317067708700874
+373,373,Trade Tariff (%),China,Malaysia,0.2569590990288567
+373,373,Trade Tariff (%),China,Vietnam,0.07369371431095051
+373,373,Trade Tariff (%),China,South Korea,0.1457281421808766
+373,373,Trade Tariff (%),China,India,0.2725005384225587
+373,373,Trade Tariff (%),China,Thailand,0.3293198006486403
+373,373,Trade Tariff (%),China,Rest of Asia,0.4151507888092537
+373,373,Trade Tariff (%),China,Rest of World,0.2457844591290939
+373,373,Trade Tariff (%),Europe,China,0.39203773959854527
+373,373,Trade Tariff (%),Europe,North America,0.4913787324845937
+373,373,Trade Tariff (%),Europe,Malaysia,0.2882547878960816
+373,373,Trade Tariff (%),Europe,Vietnam,0.14797387887033014
+373,373,Trade Tariff (%),Europe,South Korea,0.32852031576615953
+373,373,Trade Tariff (%),Europe,India,0.2473013329156979
+373,373,Trade Tariff (%),Europe,Thailand,0.1482977139405784
+373,373,Trade Tariff (%),Europe,Rest of Asia,0.07297997456864042
+373,373,Trade Tariff (%),Europe,Rest of World,0.059795476155913296
+373,373,Trade Tariff (%),North America,China,0.015931381891771568
+373,373,Trade Tariff (%),North America,Europe,0.2777624650459864
+373,373,Trade Tariff (%),North America,Malaysia,0.2075253070944003
+373,373,Trade Tariff (%),North America,Vietnam,0.23996638580064134
+373,373,Trade Tariff (%),North America,South Korea,0.255605011084366
+373,373,Trade Tariff (%),North America,India,0.37302475498672877
+373,373,Trade Tariff (%),North America,Thailand,0.23949726552385414
+373,373,Trade Tariff (%),North America,Rest of Asia,0.41539309144183645
+373,373,Trade Tariff (%),North America,Rest of World,0.4268965657795146
+373,373,Trade Tariff (%),Malaysia,China,0.1389728401395227
+373,373,Trade Tariff (%),Malaysia,Europe,0.012377176400174716
+373,373,Trade Tariff (%),Malaysia,North America,0.28111125188958025
+373,373,Trade Tariff (%),Malaysia,Vietnam,0.23670172050799826
+373,373,Trade Tariff (%),Malaysia,South Korea,0.2809089043682627
+373,373,Trade Tariff (%),Malaysia,India,0.09896469680053671
+373,373,Trade Tariff (%),Malaysia,Thailand,0.4633187013232574
+373,373,Trade Tariff (%),Malaysia,Rest of Asia,0.4858885424695815
+373,373,Trade Tariff (%),Malaysia,Rest of World,0.2771544061045659
+373,373,Trade Tariff (%),Vietnam,China,0.008353774079222831
+373,373,Trade Tariff (%),Vietnam,Europe,0.14225036160108517
+373,373,Trade Tariff (%),Vietnam,North America,0.2983538512306695
+373,373,Trade Tariff (%),Vietnam,Malaysia,0.4620188530723298
+373,373,Trade Tariff (%),Vietnam,South Korea,0.31294714357187686
+373,373,Trade Tariff (%),Vietnam,India,0.3156104788226331
+373,373,Trade Tariff (%),Vietnam,Thailand,0.42341666258518706
+373,373,Trade Tariff (%),Vietnam,Rest of Asia,0.3706784439401896
+373,373,Trade Tariff (%),Vietnam,Rest of World,0.34448345214152615
+373,373,Trade Tariff (%),South Korea,China,0.24772403939176046
+373,373,Trade Tariff (%),South Korea,Europe,0.28316283657469415
+373,373,Trade Tariff (%),South Korea,North America,0.4773975059580228
+373,373,Trade Tariff (%),South Korea,Malaysia,0.2850301954515726
+373,373,Trade Tariff (%),South Korea,Vietnam,0.15699970839252025
+373,373,Trade Tariff (%),South Korea,India,0.08432988621950699
+373,373,Trade Tariff (%),South Korea,Thailand,0.164203870226528
+373,373,Trade Tariff (%),South Korea,Rest of Asia,0.2679546554041636
+373,373,Trade Tariff (%),South Korea,Rest of World,0.2383487901493257
+373,373,Trade Tariff (%),India,China,0.07028699793729759
+373,373,Trade Tariff (%),India,Europe,0.08824277143214104
+373,373,Trade Tariff (%),India,North America,0.34004566552352294
+373,373,Trade Tariff (%),India,Malaysia,0.06544364198351249
+373,373,Trade Tariff (%),India,Vietnam,0.14304342161589384
+373,373,Trade Tariff (%),India,South Korea,0.17184319349575372
+373,373,Trade Tariff (%),India,Thailand,0.1691409199093814
+373,373,Trade Tariff (%),India,Rest of Asia,0.43610942797696184
+373,373,Trade Tariff (%),India,Rest of World,0.4325896492394768
+373,373,Trade Tariff (%),Thailand,China,0.30321189369498236
+373,373,Trade Tariff (%),Thailand,Europe,0.20327984978749675
+373,373,Trade Tariff (%),Thailand,North America,0.19234374527272918
+373,373,Trade Tariff (%),Thailand,Malaysia,0.15701592726704316
+373,373,Trade Tariff (%),Thailand,Vietnam,0.1048425649529045
+373,373,Trade Tariff (%),Thailand,South Korea,0.47851991322654414
+373,373,Trade Tariff (%),Thailand,India,0.019012357965658422
+373,373,Trade Tariff (%),Thailand,Rest of Asia,0.4486246956126183
+373,373,Trade Tariff (%),Thailand,Rest of World,0.39126416774885076
+373,373,Trade Tariff (%),Rest of Asia,China,0.22494223457361173
+373,373,Trade Tariff (%),Rest of Asia,Europe,0.22164808201209413
+373,373,Trade Tariff (%),Rest of Asia,North America,0.35528222928346714
+373,373,Trade Tariff (%),Rest of Asia,Malaysia,0.11061225965812571
+373,373,Trade Tariff (%),Rest of Asia,Vietnam,0.24829954518153374
+373,373,Trade Tariff (%),Rest of Asia,South Korea,0.3411420738961479
+373,373,Trade Tariff (%),Rest of Asia,India,0.02830151947812659
+373,373,Trade Tariff (%),Rest of Asia,Thailand,0.18827812542422662
+373,373,Trade Tariff (%),Rest of Asia,Rest of World,0.13692594042893086
+373,373,Trade Tariff (%),Rest of World,China,0.49438584065548646
+373,373,Trade Tariff (%),Rest of World,Europe,0.0031362924042413476
+373,373,Trade Tariff (%),Rest of World,North America,0.30003351912039095
+373,373,Trade Tariff (%),Rest of World,Malaysia,0.3138382127835626
+373,373,Trade Tariff (%),Rest of World,Vietnam,0.2978321806289764
+373,373,Trade Tariff (%),Rest of World,South Korea,0.11528160657949488
+373,373,Trade Tariff (%),Rest of World,India,0.3351397160180739
+373,373,Trade Tariff (%),Rest of World,Thailand,0.28687576967519335
+373,373,Trade Tariff (%),Rest of World,Rest of Asia,0.3744579792110739
+373,373,Max Premium (USD/W),,China,0.1422529203602032
+373,373,Max Premium (USD/W),,Europe,0.04693632851327595
+373,373,Max Premium (USD/W),,North America,0.11052886239963786
+373,373,Max Premium (USD/W),,Malaysia,0.1494370909812654
+373,373,Max Premium (USD/W),,Vietnam,0.08439900117509422
+373,373,Max Premium (USD/W),,South Korea,0.10379222403294501
+373,373,Max Premium (USD/W),,India,0.08091300088872377
+373,373,Max Premium (USD/W),,Thailand,0.1240653344730138
+373,373,Max Premium (USD/W),,Rest of Asia,0.137723886651659
+373,373,Max Premium (USD/W),,Rest of World,0.11858101789552208
+373,373,Production Capacity Module (GW),China,,1082.3669686951
+373,373,Production Capacity Module (GW),Europe,,23.305663775583948
+373,373,Production Capacity Module (GW),North America,,25.1732600476703
+373,373,Production Capacity Module (GW),Malaysia,,22.186053368150333
+373,373,Production Capacity Module (GW),Vietnam,,31.128039306152935
+373,373,Production Capacity Module (GW),South Korea,,5.918442805054845
+373,373,Production Capacity Module (GW),India,,43.123985398465116
+373,373,Production Capacity Module (GW),Thailand,,20.7052875921369
+373,373,Production Capacity Module (GW),Rest of Asia,,0.0
+373,373,Production Capacity Module (GW),Rest of World,,320.953542555099
+373,373,Utilization Rate Max,China,,0.9991760109165796
+373,373,Utilization Rate Max,Europe,,0.8511590816128866
+373,373,Utilization Rate Max,North America,,0.873344929657745
+373,373,Utilization Rate Max,Malaysia,,0.8005013086542155
+373,373,Utilization Rate Max,Vietnam,,0.9790174300461644
+373,373,Utilization Rate Max,South Korea,,0.8710574923545427
+373,373,Utilization Rate Max,India,,0.9050193667693167
+373,373,Utilization Rate Max,Thailand,,0.9773844103279798
+373,373,Utilization Rate Max,Rest of Asia,,0.9532678925317979
+373,373,Utilization Rate Max,Rest of World,,0.9295292109469486
+373,373,U1,,China,0.3412097371375727
+373,373,U1,,Europe,0.1797287857449779
+373,373,U1,,North America,0.5992205676824698
+373,373,U1,,Malaysia,0.18822735174924288
+373,373,U1,,Vietnam,0.10202663650007204
+373,373,U1,,South Korea,0.8545084643109581
+373,373,U1,,India,0.5116943626848219
+373,373,U1,,Thailand,0.11000463215319385
+373,373,U1,,Rest of Asia,0.453478397704682
+373,373,U1,,Rest of World,0.571644037527022
+373,373,U2,,China,0.28662437210250485
+373,373,U2,,Europe,0.6095704174615927
+373,373,U2,,North America,0.24239975297021324
+373,373,U2,,Malaysia,0.37107629352422555
+373,373,U2,,Vietnam,0.4485889450797101
+373,373,U2,,South Korea,0.07340898799784641
+373,373,U2,,India,0.1032056214140533
+373,373,U2,,Thailand,0.4266307702042945
+373,373,U2,,Rest of Asia,0.34197941984746966
+373,373,U2,,Rest of World,0.24926108142552655
+373,373,U3,,China,0.37216589075992235
+373,373,U3,,Europe,0.21070079679342946
+373,373,U3,,North America,0.15837967934731698
+373,373,U3,,Malaysia,0.44069635472653157
+373,373,U3,,Vietnam,0.44938441842021776
+373,373,U3,,South Korea,0.0720825476911955
+373,373,U3,,India,0.3851000159011248
+373,373,U3,,Thailand,0.4633645976425117
+373,373,U3,,Rest of Asia,0.20454218244784828
+373,373,U3,,Rest of World,0.17909488104745147
+373,373,Assembly Cost - Electricity,Europe,,0.005447423797565364
+373,373,Assembly Cost - Labor,Europe,,0.028357739818082994
+373,373,Assembly Cost - Depreciation,Europe,,0.008625417568761992
+373,373,Assembly Cost - Operating Margin,Europe,,0.010032925497197613
+373,373,Assembly Cost - Maintenance,Europe,,0.0026896678696797425
+373,373,Assembly Cost - RD SGA,Europe,,0.02029220883193979

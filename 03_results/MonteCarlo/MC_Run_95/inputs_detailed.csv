@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+95,95,Trade Tariff (%),China,Europe,0.08336269868154
+95,95,Trade Tariff (%),China,North America,0.174047690950425
+95,95,Trade Tariff (%),China,Malaysia,0.21094955932579046
+95,95,Trade Tariff (%),China,Vietnam,0.12473693480258108
+95,95,Trade Tariff (%),China,South Korea,0.38497640104702485
+95,95,Trade Tariff (%),China,India,0.2756551077760331
+95,95,Trade Tariff (%),China,Thailand,0.013146027754418033
+95,95,Trade Tariff (%),China,Rest of Asia,0.3854879078429787
+95,95,Trade Tariff (%),China,Rest of World,0.04660875679766863
+95,95,Trade Tariff (%),Europe,China,0.35139810169694136
+95,95,Trade Tariff (%),Europe,North America,0.2897694160466799
+95,95,Trade Tariff (%),Europe,Malaysia,0.29960890371314314
+95,95,Trade Tariff (%),Europe,Vietnam,0.42863498586393023
+95,95,Trade Tariff (%),Europe,South Korea,0.27558482336083284
+95,95,Trade Tariff (%),Europe,India,0.04117200116396569
+95,95,Trade Tariff (%),Europe,Thailand,0.3667478985966782
+95,95,Trade Tariff (%),Europe,Rest of Asia,0.26692881352550296
+95,95,Trade Tariff (%),Europe,Rest of World,0.17104453052878194
+95,95,Trade Tariff (%),North America,China,0.2358055556036301
+95,95,Trade Tariff (%),North America,Europe,0.11078603594168734
+95,95,Trade Tariff (%),North America,Malaysia,0.0882377253418638
+95,95,Trade Tariff (%),North America,Vietnam,0.23726801401942904
+95,95,Trade Tariff (%),North America,South Korea,0.18061861976698496
+95,95,Trade Tariff (%),North America,India,0.412219886549633
+95,95,Trade Tariff (%),North America,Thailand,0.07300006670567333
+95,95,Trade Tariff (%),North America,Rest of Asia,0.4097845813794932
+95,95,Trade Tariff (%),North America,Rest of World,0.09193448509216717
+95,95,Trade Tariff (%),Malaysia,China,0.2815066264939957
+95,95,Trade Tariff (%),Malaysia,Europe,0.06204399524481552
+95,95,Trade Tariff (%),Malaysia,North America,0.3469593920949098
+95,95,Trade Tariff (%),Malaysia,Vietnam,0.018982892595648393
+95,95,Trade Tariff (%),Malaysia,South Korea,0.14701667233077048
+95,95,Trade Tariff (%),Malaysia,India,0.44840875604700725
+95,95,Trade Tariff (%),Malaysia,Thailand,0.14191030448089487
+95,95,Trade Tariff (%),Malaysia,Rest of Asia,0.10793029718609426
+95,95,Trade Tariff (%),Malaysia,Rest of World,0.014253479509295564
+95,95,Trade Tariff (%),Vietnam,China,0.01768074096407829
+95,95,Trade Tariff (%),Vietnam,Europe,0.4367268228211475
+95,95,Trade Tariff (%),Vietnam,North America,0.4886497777495637
+95,95,Trade Tariff (%),Vietnam,Malaysia,0.1322572008359832
+95,95,Trade Tariff (%),Vietnam,South Korea,0.4718653320428867
+95,95,Trade Tariff (%),Vietnam,India,0.020059788198954376
+95,95,Trade Tariff (%),Vietnam,Thailand,0.14413584228648746
+95,95,Trade Tariff (%),Vietnam,Rest of Asia,0.33987025174081253
+95,95,Trade Tariff (%),Vietnam,Rest of World,0.309582465522623
+95,95,Trade Tariff (%),South Korea,China,0.359174875188629
+95,95,Trade Tariff (%),South Korea,Europe,0.2840088557492587
+95,95,Trade Tariff (%),South Korea,North America,0.4594802192289192
+95,95,Trade Tariff (%),South Korea,Malaysia,0.2531300896455153
+95,95,Trade Tariff (%),South Korea,Vietnam,0.44041501888146567
+95,95,Trade Tariff (%),South Korea,India,0.233248463576693
+95,95,Trade Tariff (%),South Korea,Thailand,0.10763674464279882
+95,95,Trade Tariff (%),South Korea,Rest of Asia,0.42677114140855293
+95,95,Trade Tariff (%),South Korea,Rest of World,0.07850207491568684
+95,95,Trade Tariff (%),India,China,0.006836843169592377
+95,95,Trade Tariff (%),India,Europe,0.3560429118888056
+95,95,Trade Tariff (%),India,North America,0.24414668335698086
+95,95,Trade Tariff (%),India,Malaysia,0.12636407333085625
+95,95,Trade Tariff (%),India,Vietnam,0.3098843240692966
+95,95,Trade Tariff (%),India,South Korea,0.1607133905362097
+95,95,Trade Tariff (%),India,Thailand,0.041970975398658406
+95,95,Trade Tariff (%),India,Rest of Asia,0.4779513195016574
+95,95,Trade Tariff (%),India,Rest of World,0.1266613626461069
+95,95,Trade Tariff (%),Thailand,China,0.4498730260037014
+95,95,Trade Tariff (%),Thailand,Europe,0.4769407230906852
+95,95,Trade Tariff (%),Thailand,North America,0.397674603876824
+95,95,Trade Tariff (%),Thailand,Malaysia,0.08567015947029205
+95,95,Trade Tariff (%),Thailand,Vietnam,0.025100346803239137
+95,95,Trade Tariff (%),Thailand,South Korea,0.41643996583085313
+95,95,Trade Tariff (%),Thailand,India,0.2433618893549671
+95,95,Trade Tariff (%),Thailand,Rest of Asia,0.047870762086484886
+95,95,Trade Tariff (%),Thailand,Rest of World,0.4403002497520924
+95,95,Trade Tariff (%),Rest of Asia,China,0.26500771489477115
+95,95,Trade Tariff (%),Rest of Asia,Europe,0.47779181242877067
+95,95,Trade Tariff (%),Rest of Asia,North America,0.1145312633924993
+95,95,Trade Tariff (%),Rest of Asia,Malaysia,0.23690854657689692
+95,95,Trade Tariff (%),Rest of Asia,Vietnam,0.08053153008563074
+95,95,Trade Tariff (%),Rest of Asia,South Korea,0.1149906415892703
+95,95,Trade Tariff (%),Rest of Asia,India,0.46450924863105425
+95,95,Trade Tariff (%),Rest of Asia,Thailand,0.46035711997745166
+95,95,Trade Tariff (%),Rest of Asia,Rest of World,0.4161892310927006
+95,95,Trade Tariff (%),Rest of World,China,0.2898117282532608
+95,95,Trade Tariff (%),Rest of World,Europe,0.14787163056156305
+95,95,Trade Tariff (%),Rest of World,North America,0.2894407135774157
+95,95,Trade Tariff (%),Rest of World,Malaysia,0.4883070641040148
+95,95,Trade Tariff (%),Rest of World,Vietnam,0.14506049470196714
+95,95,Trade Tariff (%),Rest of World,South Korea,0.28411012132559904
+95,95,Trade Tariff (%),Rest of World,India,0.46440413163937
+95,95,Trade Tariff (%),Rest of World,Thailand,0.48384568135481093
+95,95,Trade Tariff (%),Rest of World,Rest of Asia,0.06856589773228627
+95,95,Max Premium (USD/W),,China,0.09672100728535842
+95,95,Max Premium (USD/W),,Europe,0.11585273670034457
+95,95,Max Premium (USD/W),,North America,0.09749903869915469
+95,95,Max Premium (USD/W),,Malaysia,0.03202235221564663
+95,95,Max Premium (USD/W),,Vietnam,0.07229522455758682
+95,95,Max Premium (USD/W),,South Korea,0.0966592449521219
+95,95,Max Premium (USD/W),,India,0.03500367479238177
+95,95,Max Premium (USD/W),,Thailand,0.07046525344551895
+95,95,Max Premium (USD/W),,Rest of Asia,0.027768988462896594
+95,95,Max Premium (USD/W),,Rest of World,0.0959145201843837
+95,95,Production Capacity Module (GW),China,,1207.964496183538
+95,95,Production Capacity Module (GW),Europe,,25.87171260125725
+95,95,Production Capacity Module (GW),North America,,25.970775554008156
+95,95,Production Capacity Module (GW),Malaysia,,23.315089534247015
+95,95,Production Capacity Module (GW),Vietnam,,38.842834906974616
+95,95,Production Capacity Module (GW),South Korea,,5.293494181100035
+95,95,Production Capacity Module (GW),India,,35.390381562137755
+95,95,Production Capacity Module (GW),Thailand,,24.261668589842927
+95,95,Production Capacity Module (GW),Rest of Asia,,0.0
+95,95,Production Capacity Module (GW),Rest of World,,360.2475378562953
+95,95,Utilization Rate Max,China,,0.9217950208232374
+95,95,Utilization Rate Max,Europe,,0.9344726736103396
+95,95,Utilization Rate Max,North America,,0.8015965222212083
+95,95,Utilization Rate Max,Malaysia,,0.8673119832345224
+95,95,Utilization Rate Max,Vietnam,,0.8714544668477917
+95,95,Utilization Rate Max,South Korea,,0.8972119974923625
+95,95,Utilization Rate Max,India,,0.9756564837068168
+95,95,Utilization Rate Max,Thailand,,0.9509817380622392
+95,95,Utilization Rate Max,Rest of Asia,,0.9260929888714677
+95,95,Utilization Rate Max,Rest of World,,0.8752967371913237
+95,95,U1,,China,0.17521406080430918
+95,95,U1,,Europe,0.11058213917238817
+95,95,U1,,North America,0.3712600762897331
+95,95,U1,,Malaysia,0.4574725602961957
+95,95,U1,,Vietnam,0.33853404683515653
+95,95,U1,,South Korea,0.43601738413150304
+95,95,U1,,India,0.46291340833596034
+95,95,U1,,Thailand,0.3799748863097928
+95,95,U1,,Rest of Asia,0.5559343856627291
+95,95,U1,,Rest of World,0.12496331999327295
+95,95,U2,,China,0.14602584272917515
+95,95,U2,,Europe,0.46847163450879437
+95,95,U2,,North America,0.43038695889876816
+95,95,U2,,Malaysia,0.35434250508196646
+95,95,U2,,Vietnam,0.24577781567846074
+95,95,U2,,South Korea,0.22335809223755934
+95,95,U2,,India,0.5115615408184342
+95,95,U2,,Thailand,0.4297573383714754
+95,95,U2,,Rest of Asia,0.22413733794481877
+95,95,U2,,Rest of World,0.19286641579196842
+95,95,U3,,China,0.6787600964665158
+95,95,U3,,Europe,0.4209462263188175
+95,95,U3,,North America,0.1983529648114987
+95,95,U3,,Malaysia,0.18818493462183788
+95,95,U3,,Vietnam,0.4156881374863828
+95,95,U3,,South Korea,0.3406245236309376
+95,95,U3,,India,0.025525050845605617
+95,95,U3,,Thailand,0.19026777531873168
+95,95,U3,,Rest of Asia,0.21992827639245213
+95,95,U3,,Rest of World,0.6821702642147587
+95,95,Assembly Cost - Electricity,Europe,,0.006199914550635246
+95,95,Assembly Cost - Labor,Europe,,0.03012419002320643
+95,95,Assembly Cost - Depreciation,Europe,,0.009356515249941386
+95,95,Assembly Cost - Operating Margin,Europe,,0.012448493221612459
+95,95,Assembly Cost - Maintenance,Europe,,0.002871238534378084
+95,95,Assembly Cost - RD SGA,Europe,,0.017468882506397814

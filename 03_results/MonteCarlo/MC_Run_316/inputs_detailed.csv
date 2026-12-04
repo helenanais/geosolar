@@ -1,0 +1,157 @@
+Run_ID,Seed,Parameter,Export Country,Import Country,Value
+316,316,Trade Tariff (%),China,Europe,0.06389186489064452
+316,316,Trade Tariff (%),China,North America,0.2957318318393121
+316,316,Trade Tariff (%),China,Malaysia,0.2934390302837488
+316,316,Trade Tariff (%),China,Vietnam,0.020580782906948925
+316,316,Trade Tariff (%),China,South Korea,0.42877044112194035
+316,316,Trade Tariff (%),China,India,0.27201804064194046
+316,316,Trade Tariff (%),China,Thailand,0.27524289094885784
+316,316,Trade Tariff (%),China,Rest of Asia,0.44326864509460023
+316,316,Trade Tariff (%),China,Rest of World,0.06441437758790092
+316,316,Trade Tariff (%),Europe,China,0.4021920531535663
+316,316,Trade Tariff (%),Europe,North America,0.27446597380235904
+316,316,Trade Tariff (%),Europe,Malaysia,0.4993633017503821
+316,316,Trade Tariff (%),Europe,Vietnam,0.18949120731851887
+316,316,Trade Tariff (%),Europe,South Korea,0.43310596472051743
+316,316,Trade Tariff (%),Europe,India,0.13768992111526768
+316,316,Trade Tariff (%),Europe,Thailand,0.2585987011919051
+316,316,Trade Tariff (%),Europe,Rest of Asia,0.3387980852514546
+316,316,Trade Tariff (%),Europe,Rest of World,0.44011260137774766
+316,316,Trade Tariff (%),North America,China,0.13951803013892955
+316,316,Trade Tariff (%),North America,Europe,0.26341050034311997
+316,316,Trade Tariff (%),North America,Malaysia,0.4997818939655779
+316,316,Trade Tariff (%),North America,Vietnam,0.18862861264089842
+316,316,Trade Tariff (%),North America,South Korea,0.2755113292457311
+316,316,Trade Tariff (%),North America,India,0.17604740672062813
+316,316,Trade Tariff (%),North America,Thailand,0.46454531411478517
+316,316,Trade Tariff (%),North America,Rest of Asia,0.43596920212580936
+316,316,Trade Tariff (%),North America,Rest of World,0.22404403872653728
+316,316,Trade Tariff (%),Malaysia,China,0.2053117544207561
+316,316,Trade Tariff (%),Malaysia,Europe,0.46673483626983947
+316,316,Trade Tariff (%),Malaysia,North America,0.12083556209322793
+316,316,Trade Tariff (%),Malaysia,Vietnam,0.1074474314698517
+316,316,Trade Tariff (%),Malaysia,South Korea,0.008417347569888434
+316,316,Trade Tariff (%),Malaysia,India,0.15285309802056174
+316,316,Trade Tariff (%),Malaysia,Thailand,0.1809312968474111
+316,316,Trade Tariff (%),Malaysia,Rest of Asia,0.2090480399434838
+316,316,Trade Tariff (%),Malaysia,Rest of World,0.05420291219289364
+316,316,Trade Tariff (%),Vietnam,China,0.2784147466417581
+316,316,Trade Tariff (%),Vietnam,Europe,0.18249247472737973
+316,316,Trade Tariff (%),Vietnam,North America,0.3693191941651109
+316,316,Trade Tariff (%),Vietnam,Malaysia,0.18783358582578413
+316,316,Trade Tariff (%),Vietnam,South Korea,0.08046527864862668
+316,316,Trade Tariff (%),Vietnam,India,0.04874904836443528
+316,316,Trade Tariff (%),Vietnam,Thailand,0.3459009617456399
+316,316,Trade Tariff (%),Vietnam,Rest of Asia,0.164136839455145
+316,316,Trade Tariff (%),Vietnam,Rest of World,0.06574548233426536
+316,316,Trade Tariff (%),South Korea,China,0.4166228772014523
+316,316,Trade Tariff (%),South Korea,Europe,0.058049551243735675
+316,316,Trade Tariff (%),South Korea,North America,0.01012186832616363
+316,316,Trade Tariff (%),South Korea,Malaysia,0.34903875954747543
+316,316,Trade Tariff (%),South Korea,Vietnam,0.051976279233822476
+316,316,Trade Tariff (%),South Korea,India,0.44519841182874187
+316,316,Trade Tariff (%),South Korea,Thailand,0.01700993265314482
+316,316,Trade Tariff (%),South Korea,Rest of Asia,0.13715719419411632
+316,316,Trade Tariff (%),South Korea,Rest of World,0.1263733859395927
+316,316,Trade Tariff (%),India,China,0.2677736061309344
+316,316,Trade Tariff (%),India,Europe,0.30682715877753153
+316,316,Trade Tariff (%),India,North America,0.13508667362572746
+316,316,Trade Tariff (%),India,Malaysia,0.11360827655965394
+316,316,Trade Tariff (%),India,Vietnam,0.14031725482548263
+316,316,Trade Tariff (%),India,South Korea,0.19985920264872897
+316,316,Trade Tariff (%),India,Thailand,0.16281123465156677
+316,316,Trade Tariff (%),India,Rest of Asia,0.37636533324074684
+316,316,Trade Tariff (%),India,Rest of World,0.3073933900047796
+316,316,Trade Tariff (%),Thailand,China,0.10922732806328084
+316,316,Trade Tariff (%),Thailand,Europe,0.27538882825897687
+316,316,Trade Tariff (%),Thailand,North America,0.03790843697049723
+316,316,Trade Tariff (%),Thailand,Malaysia,0.10282402751603281
+316,316,Trade Tariff (%),Thailand,Vietnam,0.2749966004376585
+316,316,Trade Tariff (%),Thailand,South Korea,0.4074616788211192
+316,316,Trade Tariff (%),Thailand,India,0.24537833263495973
+316,316,Trade Tariff (%),Thailand,Rest of Asia,0.2712641821560344
+316,316,Trade Tariff (%),Thailand,Rest of World,0.07552634325483432
+316,316,Trade Tariff (%),Rest of Asia,China,0.2354133807772898
+316,316,Trade Tariff (%),Rest of Asia,Europe,0.1243647262682776
+316,316,Trade Tariff (%),Rest of Asia,North America,0.06230804362600595
+316,316,Trade Tariff (%),Rest of Asia,Malaysia,0.3169288246240159
+316,316,Trade Tariff (%),Rest of Asia,Vietnam,0.37232081379000775
+316,316,Trade Tariff (%),Rest of Asia,South Korea,0.2437358391944886
+316,316,Trade Tariff (%),Rest of Asia,India,0.1705354170398577
+316,316,Trade Tariff (%),Rest of Asia,Thailand,0.3861448871367293
+316,316,Trade Tariff (%),Rest of Asia,Rest of World,0.11305222765206002
+316,316,Trade Tariff (%),Rest of World,China,0.21805325943196197
+316,316,Trade Tariff (%),Rest of World,Europe,0.29460618885385925
+316,316,Trade Tariff (%),Rest of World,North America,0.0762462251801736
+316,316,Trade Tariff (%),Rest of World,Malaysia,0.27752883971456593
+316,316,Trade Tariff (%),Rest of World,Vietnam,0.040188020136956326
+316,316,Trade Tariff (%),Rest of World,South Korea,0.08998935431493571
+316,316,Trade Tariff (%),Rest of World,India,0.13231790422753875
+316,316,Trade Tariff (%),Rest of World,Thailand,0.1014058984953628
+316,316,Trade Tariff (%),Rest of World,Rest of Asia,0.4157920556497942
+316,316,Max Premium (USD/W),,China,0.1268833154852077
+316,316,Max Premium (USD/W),,Europe,0.07516013865275252
+316,316,Max Premium (USD/W),,North America,0.04452488418560922
+316,316,Max Premium (USD/W),,Malaysia,0.04418941847501273
+316,316,Max Premium (USD/W),,Vietnam,0.11260983891799839
+316,316,Max Premium (USD/W),,South Korea,0.1270513108042215
+316,316,Max Premium (USD/W),,India,0.09638841905766063
+316,316,Max Premium (USD/W),,Thailand,0.04927306523906637
+316,316,Max Premium (USD/W),,Rest of Asia,0.13856128235312354
+316,316,Max Premium (USD/W),,Rest of World,0.059480898007940486
+316,316,Production Capacity Module (GW),China,,997.888131001819
+316,316,Production Capacity Module (GW),Europe,,25.281719389201303
+316,316,Production Capacity Module (GW),North America,,31.06307039991204
+316,316,Production Capacity Module (GW),Malaysia,,18.533082767819995
+316,316,Production Capacity Module (GW),Vietnam,,35.780159919419496
+316,316,Production Capacity Module (GW),South Korea,,5.161532054614924
+316,316,Production Capacity Module (GW),India,,43.1552107421086
+316,316,Production Capacity Module (GW),Thailand,,20.355382869431406
+316,316,Production Capacity Module (GW),Rest of Asia,,0.0
+316,316,Production Capacity Module (GW),Rest of World,,331.58141815511755
+316,316,Utilization Rate Max,China,,0.9480720620197058
+316,316,Utilization Rate Max,Europe,,0.910148506432044
+316,316,Utilization Rate Max,North America,,0.8091539658516913
+316,316,Utilization Rate Max,Malaysia,,0.8896906183606305
+316,316,Utilization Rate Max,Vietnam,,0.8639937943073076
+316,316,Utilization Rate Max,South Korea,,0.9664034950085256
+316,316,Utilization Rate Max,India,,0.9302117838638947
+316,316,Utilization Rate Max,Thailand,,0.9852901240608012
+316,316,Utilization Rate Max,Rest of Asia,,0.8147305176591393
+316,316,Utilization Rate Max,Rest of World,,0.9057690442903511
+316,316,U1,,China,0.36444883179505
+316,316,U1,,Europe,0.15261969967671365
+316,316,U1,,North America,0.48468308079294636
+316,316,U1,,Malaysia,0.48519463463114354
+316,316,U1,,Vietnam,0.3637925818385915
+316,316,U1,,South Korea,0.4558502689483895
+316,316,U1,,India,0.4968912171879257
+316,316,U1,,Thailand,0.4897342388297785
+316,316,U1,,Rest of Asia,0.09542991899246367
+316,316,U1,,Rest of World,0.3958910686339629
+316,316,U2,,China,0.3271047963497079
+316,316,U2,,Europe,0.3642119446558796
+316,316,U2,,North America,0.281012210469204
+316,316,U2,,Malaysia,0.44492623822990535
+316,316,U2,,Vietnam,0.13035379360706878
+316,316,U2,,South Korea,0.04008855150653035
+316,316,U2,,India,0.17064932439251393
+316,316,U2,,Thailand,0.05551802801274396
+316,316,U2,,Rest of Asia,0.8131937171950734
+316,316,U2,,Rest of World,0.4186416601257255
+316,316,U3,,China,0.3084463718552421
+316,316,U3,,Europe,0.4831683556674067
+316,316,U3,,North America,0.23430470873784962
+316,316,U3,,Malaysia,0.06987912713895121
+316,316,U3,,Vietnam,0.5058536245543397
+316,316,U3,,South Korea,0.5040611795450801
+316,316,U3,,India,0.33245945841956037
+316,316,U3,,Thailand,0.4547477331574774
+316,316,U3,,Rest of Asia,0.09137636381246297
+316,316,U3,,Rest of World,0.18546727124031165
+316,316,Assembly Cost - Electricity,Europe,,0.005177279121945937
+316,316,Assembly Cost - Labor,Europe,,0.02959461944031421
+316,316,Assembly Cost - Depreciation,Europe,,0.009505677904691664
+316,316,Assembly Cost - Operating Margin,Europe,,0.011562780161212143
+316,316,Assembly Cost - Maintenance,Europe,,0.002719194593857907
+316,316,Assembly Cost - RD SGA,Europe,,0.014004921080626348
